@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-27T21:28:50Z",
+  "run_time": "2026-11-28T17:58:54Z",
   "first_run_date": "2026-11-23",
-  "days_with_success": 5,
-  "open": 11989,
-  "new_today": 89,
-  "removed_today": 106,
+  "days_with_success": 6,
+  "open": 11977,
+  "new_today": 5,
+  "removed_today": 18,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 161
+      "count": 162
     },
     {
       "name": "coinbase",
@@ -59,7 +59,7 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 86
+      "count": 85
     },
     {
       "name": "toast",
@@ -79,17 +79,17 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 889
+      "count": 888
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 390
+      "count": 392
     },
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 533
+      "count": 532
     },
     {
       "name": "okta",
@@ -124,7 +124,7 @@
     {
       "name": "monzo",
       "ok": true,
-      "count": 56
+      "count": 55
     },
     {
       "name": "betterment",
@@ -169,7 +169,7 @@
     {
       "name": "oportun",
       "ok": true,
-      "count": 39
+      "count": 38
     },
     {
       "name": "upgrade",
@@ -244,17 +244,17 @@
     {
       "name": "servicenow",
       "ok": true,
-      "count": 969
+      "count": 968
     },
     {
       "name": "equinox",
       "ok": true,
-      "count": 791
+      "count": 789
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 961
+      "count": 954
     }
   ]
 }

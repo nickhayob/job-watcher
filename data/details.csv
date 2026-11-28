@@ -4501,7 +4501,7 @@ databricks:8960960002,"Amsterdam, Netherlands",Amsterdam,Netherlands,,,,,,7,ml:2
 databricks:8960967002,"Paris, France",Paris,France,,,,,,7,ml:2;stakeholders:2;excel:1;python:1;sql:1
 databricks:8960976002,"Munich, Germany",Munich,Germany,,,,,,7,ml:2;stakeholders:2;excel:1;python:1;sql:1
 databricks:8961261002,"Mountain View, California",Mountain View,California,,228600,342800,USD,listing,4,leadership:3;excel:1;mna:1;quant:1;stakeholders:1;statistics:1
-databricks:8963204002,Singapore,Singapore,,,,,,,5,stakeholders:4;forecasting:2;excel:1;leadership:1;ml:1
+databricks:8963204002,Singapore,Singapore,,,,,,,5,stakeholders:4;forecasting:3;excel:1;leadership:1;ml:1
 databricks:8963388002,"London, United Kingdom",London,United Kingdom,,,,,,,automation:1;excel:1;leadership:1;stakeholders:1
 databricks:8963506002,"Munich, Germany",Munich,Germany,,,,,,7,leadership:3;forecasting:2;excel:1;stakeholders:1
 databricks:8964086002,"Paris, France",Paris,France,,,,,,,automation:1;excel:1;leadership:1;stakeholders:1
@@ -4902,6 +4902,7 @@ datadog:8403219,"Boston, Massachusetts, USA",Boston,Massachusetts,USA,131000,174
 datadog:8404061,"New York, New York, USA",New York,New York,USA,150000,191000,USD,listing,,automation:5;stakeholders:4;netsuite:2;leadership:1;python:1;sox:1;sql:1
 datadog:8405975,"Paris, France",Paris,France,,,,,,,leadership:2;stakeholders:1
 datadog:8411119,"Riyadh, Saudi Arabia",Riyadh,Saudi Arabia,,,,,,,leadership:1;mna:1;stakeholders:1
+datadog:8413335,"Tokyo, Japan",Tokyo,Japan,,,,,,,
 datadog:8414413,"New York, New York, USA",New York,New York,USA,192000,240000,USD,listing,,forecasting:4;automation:1;leadership:1
 datadog:8414434,"Germany, Remote",Germany,Remote,,,,,,,presenting:2;valuation:2;leadership:1;python:1
 datadog:8414502,"San Francisco, California, USA",San Francisco,California,USA,275000,350000,USD,listing,10,automation:3;stakeholders:3;excel:1;leadership:1;mba:1
@@ -4909,6 +4910,7 @@ datadog:8416965,"New York, New York, USA; San Francisco, California, USA",New Yo
 datadog:8417250,"New York, New York, USA",New York,New York,USA,255000,315000,USD,listing,7,budgeting:2;leadership:1
 datadog:8417469,"California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",California,USA,Remote,255000,315000,USD,listing,7,budgeting:2;leadership:1
 datadog:8418089,"California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",California,USA,Remote,172000,215000,USD,listing,3,leadership:3;presenting:2
+datadog:8421876,"Tokyo, Japan",Tokyo,Japan,,,,,,5,forecasting:1;leadership:1;pricing:1
 drweng:5851712,Tel Aviv,Tel Aviv,,,,,,,2,crypto:1;markets:1;python:1;realestate:1
 drweng:5960295,Tel Aviv,Tel Aviv,,,,,,,5,crypto:1;leadership:1;ml:1;mna:1;python:1;quant:1;realestate:1
 drweng:6242898,Tel Aviv,Tel Aviv,,,,,,,5,ml:6;crypto:1;mna:1;python:1;quant:1;realestate:1
@@ -6405,6 +6407,7 @@ experian:744000164030109,"Nottingham, GB",Nottingham,,GB,,,,,,
 experian:744000164084789,"São Paulo, BR",São Paulo,,BR,,,,,,
 experian:744000164084834,"São Paulo, BR",São Paulo,,BR,,,,,,
 experian:744000164086849,"United States, UNITED STATES, US",United States,UNITED STATES,US,,,,,,
+experian:744000164095359,"Heredia, Heredia, CR",Heredia,Heredia,CR,,,,,,
 gusto:6625049,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,,,,,10,stakeholders:3;leadership:2;automation:1
 gusto:7168696,"San Francisco, CA - Hybrid",San Francisco,CA - Hybrid,,227000,284000,USD,text,5,ml:5;statistics:5;stakeholders:4;quant:2;credit:1;python:1;risk:1
 gusto:7254336,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",Denver,CO - Hybrid; New York,Ontario - Remote,,,,,3,automation:4;leadership:4;stakeholders:4;markets:1
@@ -8483,6 +8486,7 @@ okta:7741663,"Bengaluru, India",Bengaluru,India,,,,,,6,automation:14;stakeholder
 okta:7744555,"Bengaluru, India",Bengaluru,India,,,,,,4,automation:11;ml:2;python:2;sql:2
 okta:7765038,Bengaluru,Bengaluru,,,,,,,4,automation:12;leadership:3;python:2;ml:1;sql:1
 okta:7770733,"Bengaluru, India",Bengaluru,India,,,,,,3,stakeholders:3;automation:2;ml:1
+okta:7780376,Bengaluru,Bengaluru,,,,,,,5,automation:3;stakeholders:3;leadership:1;ml:1
 okta:7780488,"Bengaluru, India",Bengaluru,India,,,,,,5,warehouse:4;automation:3;stakeholders:3;looker:1;ml:1;powerbi:1;python:1;sql:1;tableau:1
 okta:7781674,"Bengaluru, India",Bengaluru,India,,,,,,7,automation:2;leadership:2;ml:1;sql:1;valuation:1
 okta:7821050,"Bengaluru, India",Bengaluru,India,,,,,,,automation:6;oracle:5;presenting:3;sap:3;python:2;stakeholders:2;ml:1
@@ -8837,6 +8841,7 @@ okta:8407531,"Bellevue, WA, United States; Chicago, Illinois, United States; San
 okta:8407533,"Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",Bellevue,WA,Canada,193000,265000,USD,listing,8,presenting:11;automation:2;leadership:1;ml:1;stakeholders:1
 okta:8407829,Bengaluru,Bengaluru,,,,,,,5,automation:6;netsuite:5;oracle:3;stakeholders:3;treasury:2;anaplan:1;ml:1;pricing:1;reconciliation:1;tax:1;warehouse:1
 okta:8411574,Bengaluru,Bengaluru,,,,,,,12,automation:5;netsuite:4;anaplan:3;audit:3;oracle:3;fpa:2;sox:2;stakeholders:2;valuation:2;accounting:1;forecasting:1;ml:1;mna:1;python:1
+okta:8411945,Bengaluru,Bengaluru,,,,,,,15,automation:8;audit:4;mna:2;valuation:2;accounting:1;budgeting:1;forecasting:1;mba:1;ml:1;sox:1;stakeholders:1;tax:1;treasury:1
 okta:8415766,"Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",Bellevue,WA,United States,152000,209000,USD,listing,5,automation:2;leadership:2;ml:1;sql:1
 okta:8416402,Tokyo,Tokyo,,,,,,,2,automation:3;stakeholders:2;crypto:1;ml:1
 okta:8419201,Tokyo,Tokyo,,,,,,,,stakeholders:4;automation:2;ml:1;presenting:1
