@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T17:58:54Z",
+  "run_time": "2026-11-28T20:22:07Z",
   "first_run_date": "2026-11-23",
   "days_with_success": 6,
   "open": 11977,
-  "new_today": 5,
-  "removed_today": 18,
+  "new_today": 6,
+  "removed_today": 19,
   "sources": [
     {
       "name": "stripe",
@@ -79,7 +79,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 888
+      "count": 889
     },
     {
       "name": "datadog",
@@ -254,7 +254,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 954
+      "count": 953
     }
   ]
 }

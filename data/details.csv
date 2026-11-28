@@ -3600,6 +3600,7 @@ databricks:5507088002,"San Francisco, California",San Francisco,California,,1920
 databricks:5634684002,"Mountain View, California; San Francisco, California",Mountain View,California; San Francisco,California,123200,218000,USD,listing,,stakeholders:3;excel:2;forecasting:2;ml:2;python:2;leadership:1;sql:1
 databricks:5646855002,"San Francisco, California",San Francisco,California,,192000,260000,USD,listing,8,sql:2;excel:1;ml:1;warehouse:1
 databricks:5646866002,"San Francisco, California",San Francisco,California,,192000,260000,USD,listing,8,warehouse:2;automation:1;excel:1;ml:1
+databricks:5898477002,"Toronto, Canada",Toronto,Canada,,164500,224000,CAD,listing,,ml:2;python:2;sql:2;excel:1;quant:1;stakeholders:1
 databricks:6049142002,"Atlanta, Georgia; Central - United States; Remote - North Carolina; West Coast - United States",Atlanta,Georgia; Central - United States; Remote - North Carolina; West Coast - United States,,180000,247500,USD,listing,3,ml:2;excel:1;leadership:1;python:1
 databricks:6117756002,United States,United States,,,139700,247300,USD,listing,,ml:3;stakeholders:2;excel:1;presenting:1;python:1;quant:1;sql:1;warehouse:1
 databricks:6318503002,"San Francisco, California",San Francisco,California,,166000,225000,USD,listing,5,automation:1;excel:1;python:1

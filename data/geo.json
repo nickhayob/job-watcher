@@ -105,6 +105,7 @@
 50.72,
 -1.879
 ],
+"Baden-Württemberg, Germany": null,
 "Bangalore": [
 24.872,
 67.084
@@ -275,6 +276,10 @@
 -71.06
 ],
 "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA": [
+42.358,
+-71.06
+],
+"Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA": [
 42.358,
 -71.06
 ],
@@ -552,6 +557,7 @@
 -6.249
 ],
 "Dublin, Ireland; London, United Kingdom": null,
+"Dublin, Ireland; Paris, France": null,
 "Dublin, London": null,
 "Dublin/London": null,
 "Düsseldorf, DE": null,
@@ -652,6 +658,10 @@
 "Herzliya, Tel Aviv District, Israel": [
 32.166,
 34.825
+],
+"Highland Park, TX, US": [
+42.182,
+-87.8
 ],
 "Ho Chi Minh City, Vietnam, Vietnam": [
 10.823,
@@ -849,6 +859,7 @@
 40.416,
 -3.703
 ],
+"Madrid, Spain; Paris, France": null,
 "Malaysia": [
 2.5,
 112.5
@@ -1145,6 +1156,10 @@
 42.337,
 -71.209
 ],
+"North Sydney, AU": [
+-33.839,
+151.207
+],
 "North Sydney, NSW, AU": [
 -33.839,
 151.207
@@ -1160,6 +1175,10 @@
 "Orlando, Florida, US": [
 28.538,
 -81.379
+],
+"Osaka, Japan": [
+34.694,
+135.501
 ],
 "Oslo, NO": [
 59.913,
@@ -1253,6 +1272,10 @@
 "Rancho Palos Verdes, CA, US": [
 33.744,
 -118.387
+],
+"Recife, BR": [
+-8.054,
+-34.881
 ],
 "Remote": null,
 "Remote (Canada)": null,
@@ -1824,6 +1847,10 @@
 -77.036
 ],
 "Washington, District of Columbia, US": [
+38.895,
+-77.036
+],
+"Washington, District of Columbia, USA": [
 38.895,
 -77.036
 ],
