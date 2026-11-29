@@ -15,6 +15,10 @@
 42.653,
 -73.756
 ],
+"Allen, TX, US": [
+33.103,
+-96.671
+],
 "Amsterdam": [
 52.374,
 4.89
@@ -44,6 +48,9 @@
 ],
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid": null,
+"Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, Ontario - Remote": null,
+"Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
+"Atlanta, GA - Hybrid; Denver, CO - Hybrid; Phoenix, AZ - Hybrid": null,
 "Atlanta, GEORGIA, US": [
 33.749,
 -84.388
@@ -453,6 +460,10 @@
 51.898,
 -8.471
 ],
+"Costa Mesa, CA, US": [
+33.641,
+-117.919
+],
 "Costa Rica": [
 10.0,
 -84.0
@@ -505,6 +516,7 @@
 "Denver, CO - Hybrid": null,
 "Denver, CO - Hybrid; New York, NY - Hybrid": null,
 "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid": null,
+"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
 "Denver, CO, United States of America": [
 39.739,
 -104.985
@@ -639,6 +651,10 @@
 28.46,
 77.026
 ],
+"Hamburg, Germany": [
+53.551,
+9.993
+],
 "Hawthorne, CA, US": [
 33.916,
 -118.353
@@ -752,6 +768,10 @@
 "Kuala Lumpur, Selangor, Malaysia": [
 2.746,
 101.71
+],
+"Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia": [
+3.141,
+101.687
 ],
 "Kwun Tong, Kowloon, Hong Kong": null,
 "LOCATION": [
@@ -954,6 +974,7 @@
 -80.194
 ],
 "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote": null,
+"Mid Valley City, Lingkaran Syed Putra,, KUALA LUMPUR, MY": null,
 "Milan": [
 45.464,
 9.19
@@ -1047,6 +1068,10 @@
 -86.784
 ],
 "Nashville, TN, US": [
+36.166,
+-86.784
+],
+"Nashville, TN, United States": [
 36.166,
 -86.784
 ],
@@ -1348,6 +1373,10 @@
 40.761,
 -111.891
 ],
+"San Antonio, TX, United States": [
+29.424,
+-98.494
+],
 "San Diego, CA": [
 32.716,
 -117.165
@@ -1450,6 +1479,10 @@
 "Santa Monica, CA, US": [
 34.019,
 -118.491
+],
+"Santiago, CL": [
+-33.457,
+-70.648
 ],
 "Sao Jose dos Campos": [
 -23.179,
@@ -1581,6 +1614,10 @@
 37.655,
 -122.408
 ],
+"Southbank, VIC, AU": [
+-37.823,
+144.964
+],
 "Staines, GB": [
 51.431,
 -0.506
@@ -1588,6 +1625,10 @@
 "Stamford, CT": [
 41.053,
 -73.539
+],
+"Stellenbosch, ZA": [
+-33.935,
+18.867
 ],
 "Stockholm": [
 59.329,

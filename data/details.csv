@@ -256,6 +256,7 @@ adyen:8393368,Mexico City,Mexico City,,,,,,,7,stakeholders:1
 adyen:8395768,São Paulo,São Paulo,,,,,,,2,stakeholders:2;mna:1
 adyen:8397314,Chicago,Chicago,,,145000,195000,USD,text,8,stakeholders:9
 adyen:8399834,New York,New York,,,205000,275000,USD,text,6,leadership:2
+adyen:8402905,Amsterdam,Amsterdam,,,,,,,3,stakeholders:2
 adyen:8405650,London,London,,,,,,,6,stakeholders:1
 adyen:8408480,San Francisco,San Francisco,,,440000,500000,USD,text,10,stakeholders:2;treasury:2;reconciliation:1
 adyen:8410886,Sydney,Sydney,,,,,,,4,stakeholders:1
@@ -1902,7 +1903,7 @@ anthropic:5490976008,"New York City, NY",New York City,NY,,320000,485000,USD,lis
 anthropic:5490978008,"Seattle, WA",Seattle,WA,,320000,485000,USD,listing,,forecasting:3;warehouse:3;ml:2;presenting:2;python:2;reconciliation:2;sql:2
 anthropic:5490979008,"San Francisco, CA | New York City, NY | Seattle, WA",San Francisco,CA | New York City,WA,320000,485000,USD,listing,,forecasting:3;warehouse:3;ml:2;presenting:2;python:2;reconciliation:2;sql:2
 anthropic:5491480008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,240000,315000,USD,listing,8,valuation:5;leadership:1;presenting:1;python:1;stakeholders:1
-anthropic:5491501008,"New York City, NY",New York City,NY,,290000,365000,USD,listing,,audit:1;presenting:1;realestate:1;stakeholders:1
+anthropic:5491501008,"New York City, NY",New York City,NY,,270000,290000,USD,listing,,audit:1;presenting:1;realestate:1;stakeholders:1
 anthropic:5491573008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,255000,320000,USD,listing,,budgeting:4;automation:1;presenting:1
 anthropic:5491575008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,255000,320000,USD,listing,10,budgeting:4;stakeholders:4;automation:1;excel:1;ml:1;presenting:1
 anthropic:5491578008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,320000,320000,USD,listing,10,automation:5;stakeholders:4;budgeting:3;presenting:1
@@ -2213,6 +2214,7 @@ block:5493512008,"Toronto, Ontario, Canada",Toronto,Ontario,Canada,83264,124896,
 block:5493825008,"Sydney, Australia",Sydney,Australia,,,,,,8,budgeting:3;audit:1;automation:1;credit:1;forecasting:1;stakeholders:1
 block:5494600008,"Bay Area, CA, United States of America",Bay Area,CA,United States of America,163600,245400,USD,listing,3,credit:4;forecasting:4;audit:3;quant:3;ml:2;python:2;sql:2;statistics:2;underwriting:2;automation:1;risk:1
 block:5494606008,"Vancouver, British Columbia, Canada",Vancouver,British Columbia,Canada,132200,198400,CAD,listing,3,credit:4;forecasting:4;audit:3;quant:3;ml:2;python:2;sql:2;statistics:2;underwriting:2;automation:1;risk:1
+block:5495678008,"Bay Area, CA, United States of America",Bay Area,CA,United States of America,163600,245400,USD,listing,,automation:5;excel:2;audit:1;credit:1;quant:1;stakeholders:1
 brex:7732107002,"San Francisco, California, United States",San Francisco,California,United States,294000,325000,USD,text,6,accounting:2;automation:2;stakeholders:2;mna:1;underwriting:1
 brex:7732133002,"New York, New York, United States",New York,New York,United States,294000,325000,USD,text,6,accounting:2;automation:2;stakeholders:2;mna:1;underwriting:1
 brex:7814866002,"Vancouver, British Columbia, Canada",Vancouver,British Columbia,Canada,208000,290000,USD,text,6,accounting:2;automation:2;stakeholders:2;mna:1;underwriting:1
@@ -3479,6 +3481,7 @@ coinbase:8397873,Remote - USA,Remote - USA,,,207485,244100,USD,listing,6,crypto:
 coinbase:8402367,Remote - UK,Remote - UK,,,73435,77300,GBP,listing,3,stakeholders:5;crypto:2;excel:1;markets:1;sql:1;treasury:1;warehouse:1
 coinbase:8402798,Remote - USA,Remote - USA,,,180370,212200,USD,listing,5,crypto:1;markets:1;stakeholders:1
 coinbase:8406680,Remote - USA,Remote - USA,,,130900,154000,USD,listing,6,accounting:6;audit:3;gaap:2;stakeholders:2;automation:1;cpa:1;crypto:1;fpa:1;markets:1;netsuite:1;reconciliation:1;sox:1;tax:1;treasury:1
+coinbase:8407169,Remote - USA,Remote - USA,,,180370,212200,USD,listing,5,crypto:2;leadership:1;markets:1;pricing:1
 coinbase:8411576,Remote - USA,Remote - USA,,,100725,118500,USD,listing,2,crypto:7;stakeholders:2;budgeting:1;markets:1;reconciliation:1
 coinbase:8412539,Remote - USA,Remote - USA,,,124780,146800,USD,listing,5,crypto:1;leadership:1;markets:1;stakeholders:1
 coinbase:8414888,"Dublin, Ireland",Dublin,Ireland,,53865,56700,EUR,listing,,automation:1;crypto:1;markets:1;mna:1;stakeholders:1
@@ -9304,8 +9307,10 @@ payoneer:8398541,"Gurugram, India",Gurugram,India,,,,,,6,stakeholders:1;tax:1
 payoneer:8401763,"London, UK",London,UK,,,,,,3,forecasting:1;mna:1;stakeholders:1
 payoneer:8414114,"Gurugram, India",Gurugram,India,,,,,,2,leadership:4;stakeholders:1
 payoneer:8414116,"Gurugram, India",Gurugram,India,,,,,,2,automation:1;leadership:1
+payoneer:8416431,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,4,automation:1
 payoneer:8418744,"Shanghai, China",Shanghai,China,,,,,,3,automation:5;forecasting:2;powerbi:2;python:2;sql:2;stakeholders:2;risk:1;statistics:1;variance:1
 payoneer:8418815,"Shanghai, China",Shanghai,China,,,,,,,excel:2;presenting:1;statistics:1
+payoneer:8419266,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,,valuation:2
 plaid:027e260d-230b-4f7c-b145-dfade9d49bd6,Remote United States,Remote United States,,United States,125000,170000,USD,listing,8,stakeholders:2
 plaid:058c0896-18fb-47a5-8b34-2f1a78623312,"New York, New York, United States",New York,New York,United States,190800,262800,USD,listing,8,stakeholders:4
 plaid:07cde72b-a127-48a8-b01a-570de5768340,"San Francisco, California, United States",San Francisco,California,United States,207600,273600,USD,listing,8,automation:3;budgeting:2
