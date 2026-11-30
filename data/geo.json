@@ -29,6 +29,7 @@
 4.89
 ],
 "Amsterdam, Netherlands": null,
+"Amsterdam, Noord-Holland, Netherlands": null,
 "Amsterdam, The Netherlands": [
 52.374,
 4.89
@@ -240,6 +241,10 @@
 -1.9
 ],
 "Bloomfield Hills, MI, US": [
+42.584,
+-83.245
+],
+"Bloomfield Hills, MI, United States": [
 42.584,
 -83.245
 ],
@@ -456,6 +461,10 @@
 25.721,
 -80.268
 ],
+"Cork, Ireland": [
+51.898,
+-8.471
+],
 "Cork, Ireland; Dublin, Ireland": [
 51.898,
 -8.471
@@ -541,6 +550,10 @@
 39.739,
 -104.985
 ],
+"Denver, Colorado, United States; Seattle, Washington, United States": [
+39.739,
+-104.985
+],
 "Distributed": null,
 "Distributed; Hybrid": null,
 "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote": null,
@@ -573,6 +586,10 @@
 "Dublin, London": null,
 "Dublin/London": null,
 "Düsseldorf, DE": null,
+"EDINBURGH, MIDLOTHIAN, United Kingdom": [
+55.952,
+-3.196
+],
 "East Hampton, NY, US": [
 40.963,
 -72.185
@@ -596,6 +613,7 @@
 2.0
 ],
 "Frankfurt a. Main, Germany": null,
+"Frankfurt am Main, DE": null,
 "Frankfurt am Main, HESSEN, DE": null,
 "Frankfurt, DE": null,
 "Frisco, TX": [
@@ -744,6 +762,11 @@
 "Israel": [
 31.5,
 34.75
+],
+"Istanbul, Türkiye": null,
+"Jacksonville, FL, United States": [
+30.332,
+-81.656
 ],
 "Jakarta": [
 -6.215,
@@ -1259,6 +1282,10 @@
 39.952,
 -75.164
 ],
+"Philadelphia, PA, United States": [
+39.952,
+-75.164
+],
 "Philadelphia, Pennsylvania": [
 39.952,
 -75.164
@@ -1302,6 +1329,7 @@
 -8.054,
 -34.881
 ],
+"Region Metropolitana de Santiago, Chile": null,
 "Remote": null,
 "Remote (Canada)": null,
 "Remote (US)": null,
@@ -1732,6 +1760,7 @@
 32.081,
 34.781
 ],
+"Tel Aviv - Jaffa, Israel": null,
 "Tel Aviv, Gush Dan, Israel": [
 32.081,
 34.781
