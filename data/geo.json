@@ -100,6 +100,8 @@
 30.267,
 -97.743
 ],
+"Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC": null,
+"Austin; New York City; Palo Alto; San Francisco": null,
 "Austin; New York City; United States": null,
 "Australia": [
 -25.0,
@@ -138,11 +140,13 @@
 41.389,
 2.159
 ],
+"Barcelona; Cardiff, London or Remote (UK)": null,
 "Bay Area, CA, United States of America": null,
 "Beijing": [
 39.907,
 116.397
 ],
+"Beijing; Shanghai; Shenzhen": null,
 "Belgrade, Serbia": [
 44.804,
 20.465
@@ -226,6 +230,7 @@
 52.524,
 13.411
 ],
+"Berlin; Frankfurt; Munich": null,
 "Berlin; Munich": null,
 "Bethesda, MD, US": [
 38.981,
@@ -313,6 +318,7 @@
 ],
 "British Columbia": null,
 "British Columbia, Alberta": null,
+"British Columbia; Ontario": null,
 "Brooklyn, NY, United States": [
 40.65,
 -73.95
@@ -499,6 +505,10 @@
 -96.807
 ],
 "Dallas, TX, United States": [
+32.783,
+-96.807
+],
+"Dallas, TX; Houston, TX": [
 32.783,
 -96.807
 ],
@@ -857,6 +867,7 @@
 51.509,
 -0.126
 ],
+"London; Remote (UK)": null,
 "Longueuil, Canada": [
 45.515,
 -73.468
@@ -907,6 +918,7 @@
 2.5,
 112.5
 ],
+"Malaysia; Singapore": null,
 "Malta": [
 35.917,
 14.433
@@ -1219,7 +1231,12 @@
 -1.15
 ],
 "OH, United States": null,
+"Ontario": [
+34.063,
+-117.651
+],
 "Ontario, CAN": null,
+"Ontario; Quebec; Toronto": null,
 "Orlando, Florida, US": [
 28.538,
 -81.379
@@ -1278,6 +1295,10 @@
 -118.145
 ],
 "Petah Tikva, IL": null,
+"Philadelphia, PA": [
+39.952,
+-75.164
+],
 "Philadelphia, PA, US": [
 39.952,
 -75.164
@@ -1369,6 +1390,7 @@
 "Remote, United States": null,
 "Remote-Friendly (Travel Required) | Canada": null,
 "Remote-Friendly (Travel Required) | San Francisco, CA": null,
+"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA": null,
 "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY": null,
 "Remote-Friendly, United States": null,
 "Rio de Janeiro": [
@@ -1826,6 +1848,10 @@
 43.706,
 -79.399
 ],
+"Tysons": [
+38.919,
+-77.231
+],
 "Tysons, VA, US": [
 38.919,
 -77.231
@@ -1961,6 +1987,10 @@
 "Woodbury, NY, US": [
 40.826,
 -73.468
+],
+"Zurich": [
+47.367,
+8.55
 ],
 "Zurich, CH": [
 47.367,
