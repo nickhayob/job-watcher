@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T14:59:13Z",
+  "run_time": "2026-12-02T15:03:44Z",
   "first_run_date": "2026-11-23",
   "days_with_success": 10,
-  "open": 11957,
-  "new_today": 342,
-  "removed_today": 324,
+  "open": 11960,
+  "new_today": 347,
+  "removed_today": 326,
   "sources": [
     {
       "name": "stripe",
@@ -64,7 +64,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 282
+      "count": 280
     },
     {
       "name": "airbnb",
@@ -74,7 +74,7 @@
     {
       "name": "lyft",
       "ok": true,
-      "count": 147
+      "count": 149
     },
     {
       "name": "databricks",
@@ -124,7 +124,7 @@
     {
       "name": "monzo",
       "ok": true,
-      "count": 61
+      "count": 63
     },
     {
       "name": "betterment",
@@ -234,7 +234,7 @@
     {
       "name": "rho",
       "ok": true,
-      "count": 49
+      "count": 50
     },
     {
       "name": "experian",

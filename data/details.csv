@@ -1933,7 +1933,7 @@ anthropic:5478939008,"San Francisco, CA | New York City, NY",San Francisco,CA | 
 anthropic:5479122008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,290000,365000,USD,listing,,valuation:4;presenting:1;risk:1
 anthropic:5479135008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,290000,365000,USD,listing,,valuation:2;automation:1;presenting:1;risk:1;stakeholders:1
 anthropic:5479890008,Singapore,Singapore,,,,,,,10,stakeholders:3;excel:1;presenting:1
-anthropic:5480875008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,8,stakeholders:6;forecasting:2;ml:2;underwriting:2;portfolio:1;presenting:1;pricing:1
+anthropic:5480875008,"New York City, NY",New York City,NY,,380000,450000,USD,listing,8,stakeholders:6;forecasting:2;ml:2;underwriting:2;portfolio:1;presenting:1;pricing:1
 anthropic:5480893008,"Chicago, IL; Minneapolis, MN",Chicago,IL; Minneapolis,MN,380000,450000,USD,listing,8,stakeholders:4;forecasting:2;ml:2;budgeting:1;presenting:1;pricing:1
 anthropic:5480986008,"Seoul, South Korea",Seoul,South Korea,,,,,,5,stakeholders:5;valuation:2;leadership:1;ml:1;presenting:1
 anthropic:5481096008,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",Remote-Friendly (Travel-Required) | San Francisco,CA | Seattle,NY,405000,485000,USD,listing,,audit:2;leadership:1;presenting:1;reconciliation:1
@@ -8125,11 +8125,13 @@ lyft:8957597002,"San Francisco, CA",San Francisco,CA,,246560,308200,USD,text,5,b
 lyft:8957800002,"Toronto, Canada",Toronto,Canada,,,,,,5,budgeting:5;ml:3;leadership:1;stakeholders:1
 lyft:8965928002,"Nashville, TN",Nashville,TN,,144320,180400,USD,text,6,mna:6;stakeholders:4;tax:3;treasury:2;accounting:1
 lyft:8965930002,"Nashville, TN",Nashville,TN,,118080,147600,USD,text,2,stakeholders:3;accounting:2;mna:2;tax:2;audit:1
+lyft:8965932002,"Montreal, Canada",Montreal,Canada,,,,,,2,budgeting:1;presenting:1;stakeholders:1
 lyft:8965937002,"New York, NY",New York,NY,,143000,178750,USD,text,5,leadership:1;presenting:1;stakeholders:1
 lyft:8966023002,"Philadelphia, PA",Philadelphia,PA,,144320,180400,USD,text,6,mna:6;stakeholders:4;tax:3;treasury:2;accounting:1
 lyft:8966035002,"Dallas, TX; Houston, TX",Dallas,TX; Houston,TX,144320,180400,USD,text,6,mna:6;stakeholders:4;tax:3;treasury:2;accounting:1
 lyft:8966058002,"Philadelphia, PA",Philadelphia,PA,,118080,147600,USD,text,2,stakeholders:3;accounting:2;mna:2;tax:2;audit:1
 lyft:8966062002,"Dallas, TX; Houston, TX",Dallas,TX; Houston,TX,118080,147600,USD,text,2,stakeholders:3;accounting:2;mna:2;tax:2;audit:1
+lyft:8966127002,"Montreal, Canada",Montreal,Canada,,,,,,,budgeting:1
 lyft:8967678002,"Toronto, Canada",Toronto,Canada,,,,,,8,stakeholders:2;leadership:1
 lyft:8968566002,"Toronto, Canada",Toronto,Canada,,136000,170000,USD,text,5,
 mongodb:5607962,Mexico City,Mexico City,,,,,,,3,mna:1;stakeholders:1
@@ -8661,6 +8663,8 @@ monzo:8414122,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,
 monzo:8419136,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,crypto:4;audit:1;automation:1;budgeting:1;leadership:1;stakeholders:1
 monzo:8419431,London,London,,,,,,,,stakeholders:2;budgeting:1
 monzo:8433229,Dublin,Dublin,,,,,,,,budgeting:1;stakeholders:1
+monzo:8438006,Barcelona,Barcelona,,,,,,,,stakeholders:2;budgeting:1;risk:1
+monzo:8438007,Madrid,Madrid,,,,,,,,stakeholders:2;budgeting:1;risk:1
 nium:0579465c-e232-4cd9-b647-480a11a0e8f4,Malta,Malta,,MT,,,,,4,automation:2;crypto:2;sql:2;valuation:2;budgeting:1;stakeholders:1
 nium:0f064170-7681-4e6c-99e6-b2b131be2a37,Singapore,Singapore,,SG,,,,,,stakeholders:3;budgeting:1;excel:1;powerpoint:1;presenting:1
 nium:119be3c8-008e-4270-b097-bbdcea12cbf6,Jakarta,Jakarta,,ID,,,,,5,audit:3;stakeholders:3;reconciliation:2;automation:1;sox:1
@@ -10365,6 +10369,7 @@ rho:9f8039ab-fefa-4226-8e88-d0cb56b233e5,"San Francisco, California, United Stat
 rho:a118380b-5cdf-4ef4-a36d-1cc0fdf11412,"New York City, New York, United States",New York City,New York,United States,120000,180000,USD,text,,budgeting:2;mna:2;sql:1
 rho:a5e42be0-1082-4384-9491-a073b35fc0bc,"New York City, New York, United States",New York City,New York,United States,100500,110000,USD,text,2,forecasting:1;presenting:1;stakeholders:1
 rho:b75b2387-1519-4bac-95de-8e1c2ebefd2b,"New York City, New York, United States",New York City,New York,United States,70000,90000,USD,text,,budgeting:3;realestate:1
+rho:b8422a49-ccc6-4932-bb32-54a69d584b16,"New York City, New York, United States",New York City,New York,United States,115000,180000,USD,text,,tax:2;reconciliation:1
 rho:ca325dc0-de57-40d1-9982-969798f8160b,"Salt Lake City, Utah, United States",Salt Lake City,Utah,United States,,,,,2,risk:2;mna:1
 rho:cdc64667-2a73-43ed-8e22-a90ba3d1f689,"Belgrade, Šumadija, Serbia",Belgrade,Šumadija,Serbia,,,,,7,leadership:2;audit:1;automation:1;budgeting:1;python:1;sql:1;stakeholders:1
 rho:d2333828-d453-4d3d-913a-545eb182ff32,"Los Angeles, California, United States",Los Angeles,California,United States,83000,115000,USD,text,1,budgeting:1;forecasting:1;mna:1;treasury:1
