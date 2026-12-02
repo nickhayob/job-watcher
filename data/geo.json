@@ -174,6 +174,11 @@
 47.61,
 -122.201
 ],
+"Bellevue, Washington; Chicago, Illinois": null,
+"Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC": [
+38.826,
+-77.01
+],
 "Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC": [
 38.826,
 -77.01
@@ -183,6 +188,11 @@
 -77.01
 ],
 "Bellevue, Washington; Chicago, Illinois; San Francisco, California": null,
+"Bellevue, Washington; Chicago, Illinois; San Francisco, California; Toronto, Ontario, Canada": null,
+"Bellevue, Washington; Chicago, Illinois; San Francisco, California; Washington, DC": [
+38.826,
+-77.01
+],
 "Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington": [
 47.61,
 -122.201
@@ -350,6 +360,7 @@
 38.628,
 -92.567
 ],
+"California Remote": null,
 "California, USA, Remote": null,
 "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote": null,
 "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote": null,
@@ -561,6 +572,10 @@
 39.739,
 -104.985
 ],
+"Denver, Colorado, United States": [
+39.739,
+-104.985
+],
 "Denver, Colorado, United States; Seattle, Washington, United States": [
 39.739,
 -104.985
@@ -753,7 +768,15 @@
 "Hybrid - San Francisco, CA": null,
 "Hybrid; In-Office": null,
 "Hyderabad, IN": null,
+"Hyderabad, India, India": [
+17.384,
+78.456
+],
 "Hyderabad, Telangana, IN": [
+17.384,
+78.456
+],
+"Hyderabad, Telangana, India": [
 17.384,
 78.456
 ],
@@ -1153,6 +1176,7 @@
 -74.006
 ],
 "New York City, New York; San Francisco, California": null,
+"New York City; Seattle; United States": null,
 "New York City; United States": null,
 "New York, NEW YORK, US": [
 40.714,
@@ -1282,6 +1306,7 @@
 37.442,
 -122.143
 ],
+"Palo Alto; San Francisco": null,
 "Paramus, NJ, US": [
 40.945,
 -74.075
@@ -1732,6 +1757,10 @@
 -33.868,
 151.207
 ],
+"Sydney, Australia, Australia": [
+-33.868,
+151.207
+],
 "Sydney, NSW": null,
 "Sydney, NSW, AU": [
 -33.868,
@@ -1962,6 +1991,10 @@
 -77.036
 ],
 "Washington, District of Columbia, USA": [
+38.895,
+-77.036
+],
+"Washington, District of Columbia, United States": [
 38.895,
 -77.036
 ],
