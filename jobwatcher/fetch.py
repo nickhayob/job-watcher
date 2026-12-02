@@ -9,7 +9,6 @@ from urllib.parse import quote
 
 import requests
 
-from .skills import slim
 
 USER_AGENT = "job-watcher/1.0 (class project; reads public job boards once a day)"
 TIMEOUT = (10, 60)  # connect, read
@@ -174,4 +173,4 @@ def fetch_source(source, session=None):
     raw = FETCHERS[source.ats](source, session)
     if count_postings(source, raw) == 0:
         raise SourceError("board returned no postings")
-    return slim(source, raw)
+    return raw

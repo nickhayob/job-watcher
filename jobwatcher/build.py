@@ -16,6 +16,7 @@ from pathlib import Path
 from . import store
 from .convert import EXTRA, convert
 from .roles import in_role
+from .skills import slim
 from .sources import BY_NAME
 
 COLUMNS = [
@@ -90,7 +91,7 @@ def build_all(data_dir=store.DATA_DIR, sources=None):
             source = sources.get(name)
             if source is None:
                 continue  # a raw file for a source that is no longer watched
-            converted = convert(source, store.read_raw(data_dir, date, name))
+            converted = convert(source, slim(source, store.read_raw(data_dir, date, name)))
             apply_day(history, by_source, source, date, converted, name not in first_file_seen, details)
             first_file_seen.add(name)
     keys = sorted(history)

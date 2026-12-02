@@ -1,10 +1,12 @@
 """Read skills, years of experience and pay out of a job description.
 
-Job descriptions are long, so the pipeline does not keep them. At fetch time each
-description is read once for the skills it names (using skills.json, the same
-list the Resume page uses in the browser), the lowest "N years of experience"
-it asks for, and any pay range written in the text. Those small results are
-stored in the raw file under "_jw", and the long description text is dropped.
+The raw files keep each board's full response, descriptions included. When the
+history is built, each description is read for the skills it names (using
+skills.json, the same list the Resume page uses in the browser), the lowest
+"N years of experience" it asks for, and any pay range written in the text.
+Those small results go to data/details.csv; the long text is not kept in memory.
+(Raw files from 2026-11-23 to 2026-12-02 were saved with these results under
+"_jw" in place of the text, and are still read that way.)
 """
 
 import html
@@ -101,12 +103,18 @@ def _strip_tree(items):
 
 
 def slim(source, raw):
-    """Replace each posting's long description with its small summary under '_jw'.
+    """Add each posting's small description summary under '_jw' and drop the long text (in memory only).
+
+    The build calls this on every raw file it reads, so the raw files keep the full
+    response. A raw file that already holds '_jw' (written before the full text was
+    kept) is left as it is.
 
     Every other field the board returned is kept.
     """
     if source.ats == "greenhouse":
         for job in raw.get("jobs", []):
+            if "_jw" in job:
+                continue  # an older raw file that was already summarised
             job["_jw"] = describe(job.pop("content", ""))
             job.pop("data_compliance", None)
             for key in ("departments", "offices"):
@@ -114,6 +122,8 @@ def slim(source, raw):
                     job[key] = _strip_tree(job[key])
     elif source.ats == "lever":
         for job in raw:
+            if "_jw" in job:
+                continue
             text = job.get("descriptionPlain") or plain_text(job.get("description"))
             extra = " ".join(str(job.get(k) or "") for k in ("additionalPlain", "openingPlain"))
             lists = " ".join(f"{item.get('text', '')} {plain_text(item.get('content'))}" for item in job.get("lists") or [])
@@ -122,10 +132,14 @@ def slim(source, raw):
                 job.pop(key, None)
     elif source.ats == "ashby":
         for job in raw.get("jobs", []):
+            if "_jw" in job:
+                continue
             job["_jw"] = describe(job.get("descriptionPlain") or job.get("descriptionHtml"))
             job.pop("descriptionHtml", None)
             job.pop("descriptionPlain", None)
     elif source.ats == "oracle":
         for item in raw.get("requisitions", []):
+            if "_jw" in item:
+                continue
             item["_jw"] = describe(item.get("ShortDescriptionStr"))
     return raw

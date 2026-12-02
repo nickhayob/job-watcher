@@ -105,7 +105,7 @@ Notes on the data:
 
 - A board that suddenly returns no postings, or whose paging stops early, is treated as a failure, not as "every posting was removed".
 - A run stops starting new requests after 25 minutes, so a throttled run still finishes and commits. (A normal run takes about a minute.)
-- **Job descriptions are summarised, not stored.** Greenhouse, Lever and Ashby send each posting's full description. To keep the repository small, the pipeline reads each description once when it fetches it and saves only a small summary under `_jw` in the raw file: the skills it names (counted, using `skills.json`), the smallest "N years of experience" it asks for, and any dollar pay range written in the text. The long description text is then dropped. Every other field the board returned is kept as sent. (Greenhouse's `child_ids`/`parent_id` lists on departments and offices are also dropped.) Because the summary is in the raw file, `data/details.csv` is still rebuilt from the raw files alone.
+- **Raw files keep the full response.** Each board's response is saved exactly as returned, long descriptions included. The history build reads each description to fill `data/details.csv` (skills, years of experience, pay). Raw files from 2026-11-23 to 2026-12-02 were saved before this change, with a small `_jw` summary in place of the description text; the build still reads them.
 - **Pay.** `data/details.csv` has `salary_min`/`salary_max` (a yearly amount; hourly and monthly pay is converted), `salary_currency` and `salary_source`: `listing` when the board gives a structured pay range (Ashby, Greenhouse's pay transparency, Lever when present) and `text` when the range was found in the description. A maximum more than four times the minimum is treated as a typo and replaced by the minimum (one real Coinbase listing had a $179 million maximum).
 - **Exact places.** `place`, `city`, `region` and `country` come from a board's own address fields where it has them (Ashby, SmartRecruiters, Oracle, and Lever's country); Greenhouse boards only give free text, so their place is that text. The map places postings with these.
 - **Departments.** Greenhouse's department comes from its `departments` list; Oracle's from the job function.
@@ -128,7 +128,7 @@ It looks only at the title and ignores case. So `Senior Financial Analyst`, `FP&
 | `jobwatcher/sources.py` | The watch list: every employer, its applicant tracking system and board settings. |
 | `jobwatcher/fetch.py` | Calls each ATS's JSON API with retries, back-off on HTTP 429, paging, completeness checks and the run time limit. |
 | `jobwatcher/convert.py` | One converter per ATS that turns raw JSON into the common columns and the detail columns (pay, place, skills). |
-| `jobwatcher/skills.py` | Reads skills, years of experience and pay out of a job description and slims the raw responses. |
+| `jobwatcher/skills.py` | Reads skills, years of experience and pay out of a job description and summarises them when the history is built. |
 | `skills.json` | The skills list (id, label, pattern), used by `skills.py` and by the Resume page in the browser. |
 | `jobwatcher/roles.py` | The title rule (`in_role`). |
 | `jobwatcher/store.py` | Reads and writes the compressed raw files and each day's `run.json`. |

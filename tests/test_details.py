@@ -70,6 +70,11 @@ def test_slim_replaces_long_descriptions_with_a_summary():
     assert "descriptionHtml" not in out and out["_jw"]["skills"] == {"bloomberg": 1}
 
 
+def test_slim_leaves_an_already_summarised_raw_file_alone():
+    old = {"jobs": [{"id": 1, "title": "t", "_jw": {"skills": {"excel": 2}}}]}
+    assert skills.slim(GREEN, old)["jobs"][0]["_jw"] == {"skills": {"excel": 2}}
+
+
 # ---------- pay and places per source ----------
 def test_pay_normalising():
     assert annual(50, "1 HOUR") == 104000
@@ -172,12 +177,13 @@ class FakeSession:
         return FakeResponse({"items": [{"TotalJobsCount": self.total, "requisitionList": reqs}]})
 
 
-def test_oracle_pages_use_the_search_term_and_are_summarised():
+def test_oracle_pages_use_the_search_term_and_are_saved_as_returned():
     session = FakeSession(230)
     raw = fetch_source(ORACLE, session)
     assert len(raw["requisitions"]) == 230
     assert all("keyword=analyst" in c for c in session.calls) and len(session.calls) == 3
-    assert raw["requisitions"][0]["_jw"]["skills"] == {"excel": 1}
+    assert raw["requisitions"][0]["ShortDescriptionStr"] == "Excel" and "_jw" not in raw["requisitions"][0]
+    assert skills.slim(ORACLE, raw)["requisitions"][0]["_jw"]["skills"] == {"excel": 1}
 
 
 def test_oracle_board_over_5000_needs_a_search_term_and_partial_paging_fails():
