@@ -84,6 +84,7 @@
 30.267,
 -97.743
 ],
+"Austin, TX | Remote-Friendly, United States; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "Austin, TX, US": [
 30.267,
 -97.743
@@ -575,6 +576,7 @@
 25.077,
 55.309
 ],
+"Dubai, United Arab Emirates; Riyadh, Saudi Arabia": null,
 "Dublin": [
 53.333,
 -6.249
@@ -671,6 +673,10 @@
 113.25
 ],
 "Gurgaon, IN": null,
+"Gurgaon, India": [
+19.342,
+77.268
+],
 "Gurugram": [
 28.46,
 77.026
@@ -819,6 +825,7 @@
 51.509,
 -0.126
 ],
+"Lisboa, Portugal": null,
 "London": [
 51.509,
 -0.126
@@ -1178,6 +1185,7 @@
 -74.006
 ],
 "New York, NY; Stamford, CT": null,
+"New York, NY; Washington, DC": null,
 "New York, New York": [
 40.714,
 -74.006
@@ -1267,6 +1275,10 @@
 ],
 "Palo Alto, CA (Open to US-based Remote)": null,
 "Palo Alto, CA, US": [
+37.442,
+-122.143
+],
+"Palo Alto, CA, United States": [
 37.442,
 -122.143
 ],
@@ -1419,6 +1431,7 @@
 38.582,
 -121.494
 ],
+"Saint Julian's, Malta": null,
 "Salt Lake City, Utah, United States": [
 40.761,
 -111.891
@@ -1475,6 +1488,7 @@
 -122.419
 ],
 "San Francisco, CA; New York, NY": null,
+"San Francisco, CA; Seattle, WA": null,
 "San Francisco, CALIFORNIA, US": [
 37.775,
 -122.419
@@ -1664,6 +1678,7 @@
 37.655,
 -122.408
 ],
+"Southbank VIC, AU": null,
 "Southbank, VIC, AU": [
 -37.823,
 144.964
