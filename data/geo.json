@@ -1,4 +1,8 @@
 {
+"AMER": [
+-22.739,
+-47.331
+],
 "Aarhus, Denmark": [
 56.157,
 10.211
@@ -104,6 +108,8 @@
 30.267,
 -97.743
 ],
+"Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC": null,
+"Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA": [
 38.533,
 -123.085
@@ -1328,6 +1334,11 @@
 40.714,
 -74.006
 ],
+"New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY": [
+40.714,
+-74.006
+],
+"New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA": null,
 "New York City, NY, USA": [
 40.714,
 -74.006
@@ -1342,6 +1353,7 @@
 "New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA": null,
 "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA": null,
 "New York City, NY; San Francisco, CA; Seattle, WA": null,
+"New York City, NY; San Francisco, CA; Washington, DC": null,
 "New York City, New York": [
 40.714,
 -74.006
@@ -1611,6 +1623,7 @@
 "Remote - California": null,
 "Remote - California; San Francisco, California": null,
 "Remote - Canada": null,
+"Remote - Colorado": null,
 "Remote - Denmark": null,
 "Remote - Georgia": null,
 "Remote - Illinois": null,
@@ -1693,6 +1706,7 @@
 -121.494
 ],
 "Saint Julian's, Malta": null,
+"Saint Louis, MO, United States of America": null,
 "Salt Lake City, Utah, United States": [
 40.761,
 -111.891
@@ -1739,8 +1753,10 @@
 "San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC": null,
 "San Francisco, CA | New York City, NY | Washington, DC": null,
 "San Francisco, CA | New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA": null,
+"San Francisco, CA | New York City, NY; Seattle, WA": null,
 "San Francisco, CA | Seattle, WA": null,
 "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
+"San Francisco, CA | Washington, DC": null,
 "San Francisco, CA, New York City, NY, Seattle, WA": [
 37.775,
 -122.419
@@ -1859,6 +1875,10 @@
 "Scarsdale, NY, US": [
 41.005,
 -73.785
+],
+"Scottsdale, AZ, United States of America": [
+33.509,
+-111.899
 ],
 "Seattle": [
 47.606,
@@ -1994,6 +2014,10 @@
 "Southbank, VIC, AU": [
 -37.823,
 144.964
+],
+"Spain": [
+40.0,
+-4.0
 ],
 "Staines, GB": [
 51.431,
