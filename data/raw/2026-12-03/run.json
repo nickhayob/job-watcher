@@ -4,12 +4,12 @@
     "ok": true,
     "count": 758,
     "error": "",
-    "seconds": 0.6
+    "seconds": 2.2
   },
   {
     "name": "robinhood",
     "ok": true,
-    "count": 180,
+    "count": 178,
     "error": "",
     "seconds": 0.3
   },
@@ -25,7 +25,7 @@
     "ok": true,
     "count": 217,
     "error": "",
-    "seconds": 0.3
+    "seconds": 0.4
   },
   {
     "name": "sofi",
@@ -39,7 +39,7 @@
     "ok": true,
     "count": 177,
     "error": "",
-    "seconds": 0.3
+    "seconds": 0.4
   },
   {
     "name": "brex",
@@ -53,7 +53,7 @@
     "ok": true,
     "count": 76,
     "error": "",
-    "seconds": 0.2
+    "seconds": 0.3
   },
   {
     "name": "carta",
@@ -65,9 +65,9 @@
   {
     "name": "adyen",
     "ok": true,
-    "count": 248,
+    "count": 247,
     "error": "",
-    "seconds": 0.3
+    "seconds": 0.2
   },
   {
     "name": "gusto",
@@ -79,9 +79,9 @@
   {
     "name": "toast",
     "ok": true,
-    "count": 280,
+    "count": 287,
     "error": "",
-    "seconds": 0.2
+    "seconds": 0.3
   },
   {
     "name": "airbnb",
@@ -93,7 +93,7 @@
   {
     "name": "lyft",
     "ok": true,
-    "count": 141,
+    "count": 142,
     "error": "",
     "seconds": 0.2
   },
@@ -102,28 +102,28 @@
     "ok": true,
     "count": 871,
     "error": "",
-    "seconds": 0.7
+    "seconds": 0.6
   },
   {
     "name": "datadog",
     "ok": true,
-    "count": 387,
+    "count": 386,
     "error": "",
-    "seconds": 0.4
+    "seconds": 0.3
   },
   {
     "name": "cloudflare",
     "ok": true,
-    "count": 545,
+    "count": 546,
     "error": "",
-    "seconds": 0.7
+    "seconds": 2.0
   },
   {
     "name": "okta",
     "ok": true,
-    "count": 365,
+    "count": 366,
     "error": "",
-    "seconds": 1.8
+    "seconds": 0.5
   },
   {
     "name": "mongodb",
@@ -137,7 +137,7 @@
     "ok": true,
     "count": 649,
     "error": "",
-    "seconds": 0.8
+    "seconds": 0.7
   },
   {
     "name": "point72",
@@ -151,7 +151,7 @@
     "ok": true,
     "count": 99,
     "error": "",
-    "seconds": 0.1
+    "seconds": 0.3
   },
   {
     "name": "payoneer",
@@ -172,7 +172,7 @@
     "ok": true,
     "count": 21,
     "error": "",
-    "seconds": 0.2
+    "seconds": 0.1
   },
   {
     "name": "billcom",
@@ -184,21 +184,21 @@
   {
     "name": "lendingtree",
     "ok": true,
-    "count": 20,
+    "count": 21,
     "error": "",
-    "seconds": 0.1
+    "seconds": 0.2
   },
   {
     "name": "aqr",
     "ok": true,
     "count": 43,
     "error": "",
-    "seconds": 0.1
+    "seconds": 0.2
   },
   {
     "name": "virtu",
     "ok": true,
-    "count": 42,
+    "count": 43,
     "error": "",
     "seconds": 0.1
   },
@@ -212,7 +212,7 @@
   {
     "name": "drweng",
     "ok": true,
-    "count": 148,
+    "count": 149,
     "error": "",
     "seconds": 0.2
   },
@@ -221,68 +221,68 @@
     "ok": true,
     "count": 29,
     "error": "",
-    "seconds": 0.2
+    "seconds": 0.1
   },
   {
     "name": "oportun",
     "ok": true,
     "count": 37,
     "error": "",
-    "seconds": 0.2
+    "seconds": 0.1
   },
   {
     "name": "upgrade",
     "ok": true,
     "count": 30,
     "error": "",
-    "seconds": 0.2
+    "seconds": 0.1
   },
   {
     "name": "clearwater",
     "ok": true,
     "count": 15,
     "error": "",
-    "seconds": 0.2
+    "seconds": 0.1
   },
   {
     "name": "palantir",
     "ok": true,
     "count": 304,
     "error": "",
-    "seconds": 2.3
+    "seconds": 0.4
   },
   {
     "name": "spotify",
     "ok": true,
-    "count": 103,
+    "count": 107,
     "error": "",
-    "seconds": 3.4
+    "seconds": 0.6
   },
   {
     "name": "nium",
     "ok": true,
     "count": 38,
     "error": "",
-    "seconds": 0.4
+    "seconds": 0.1
   },
   {
     "name": "wealthfront",
     "ok": true,
     "count": 17,
     "error": "",
-    "seconds": 0.4
+    "seconds": 2.5
   },
   {
     "name": "crypto",
     "ok": true,
     "count": 102,
     "error": "",
-    "seconds": 0.8
+    "seconds": 32.8
   },
   {
     "name": "ramp",
     "ok": true,
-    "count": 175,
+    "count": 173,
     "error": "",
     "seconds": 0.2
   },
@@ -291,7 +291,7 @@
     "ok": true,
     "count": 141,
     "error": "",
-    "seconds": 0.1
+    "seconds": 0.2
   },
   {
     "name": "notion",
@@ -310,9 +310,9 @@
   {
     "name": "airwallex",
     "ok": true,
-    "count": 515,
+    "count": 516,
     "error": "",
-    "seconds": 0.6
+    "seconds": 0.4
   },
   {
     "name": "rho",
@@ -330,23 +330,23 @@
   },
   {
     "name": "servicenow",
-    "ok": true,
-    "count": 934,
-    "error": "",
-    "seconds": 2.2
+    "ok": false,
+    "count": 0,
+    "error": "board returned no postings",
+    "seconds": 0.3
   },
   {
     "name": "equinox",
     "ok": true,
-    "count": 779,
+    "count": 782,
     "error": "",
-    "seconds": 2.0
+    "seconds": 2.1
   },
   {
     "name": "jpmorgan",
     "ok": true,
     "count": 923,
     "error": "",
-    "seconds": 12.9
+    "seconds": 11.6
   }
 ]

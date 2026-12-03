@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-03T15:09:50Z",
+  "run_time": "2026-12-03T16:17:08Z",
   "first_run_date": "2026-11-23",
   "days_with_success": 11,
-  "open": 11924,
-  "new_today": 198,
-  "removed_today": 244,
+  "open": 11958,
+  "new_today": 224,
+  "removed_today": 237,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 180
+      "count": 178
     },
     {
       "name": "coinbase",
@@ -54,7 +54,7 @@
     {
       "name": "adyen",
       "ok": true,
-      "count": 248
+      "count": 247
     },
     {
       "name": "gusto",
@@ -64,7 +64,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 280
+      "count": 287
     },
     {
       "name": "airbnb",
@@ -74,7 +74,7 @@
     {
       "name": "lyft",
       "ok": true,
-      "count": 141
+      "count": 142
     },
     {
       "name": "databricks",
@@ -84,17 +84,17 @@
     {
       "name": "datadog",
       "ok": true,
-      "count": 387
+      "count": 386
     },
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 545
+      "count": 546
     },
     {
       "name": "okta",
       "ok": true,
-      "count": 365
+      "count": 366
     },
     {
       "name": "mongodb",
@@ -139,7 +139,7 @@
     {
       "name": "lendingtree",
       "ok": true,
-      "count": 20
+      "count": 21
     },
     {
       "name": "aqr",
@@ -149,7 +149,7 @@
     {
       "name": "virtu",
       "ok": true,
-      "count": 42
+      "count": 43
     },
     {
       "name": "dvtrading",
@@ -159,7 +159,7 @@
     {
       "name": "drweng",
       "ok": true,
-      "count": 148
+      "count": 149
     },
     {
       "name": "akunacapital",
@@ -189,7 +189,7 @@
     {
       "name": "spotify",
       "ok": true,
-      "count": 103
+      "count": 107
     },
     {
       "name": "nium",
@@ -209,7 +209,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 175
+      "count": 173
     },
     {
       "name": "plaid",
@@ -229,7 +229,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 515
+      "count": 516
     },
     {
       "name": "rho",
@@ -243,13 +243,13 @@
     },
     {
       "name": "servicenow",
-      "ok": true,
-      "count": 934
+      "ok": false,
+      "count": 0
     },
     {
       "name": "equinox",
       "ok": true,
-      "count": 779
+      "count": 782
     },
     {
       "name": "jpmorgan",

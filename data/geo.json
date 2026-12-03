@@ -145,6 +145,10 @@
 -1.879
 ],
 "Baden-Württemberg, Germany": null,
+"Baltimore, MD, United States of America": [
+39.29,
+-76.612
+],
 "Baltimore, Maryland, US": [
 39.29,
 -76.612
@@ -336,6 +340,10 @@
 -71.06
 ],
 "Boston, MA, United States": [
+42.358,
+-71.06
+],
+"Boston, MA, United States of America": [
 42.358,
 -71.06
 ],
@@ -667,6 +675,10 @@
 39.739,
 -104.985
 ],
+"Detroit, MI, United States of America": [
+42.331,
+-83.046
+],
 "Distributed": null,
 "Distributed; Hybrid": null,
 "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote": null,
@@ -679,6 +691,10 @@
 55.309
 ],
 "Dubai, AE": [
+25.077,
+55.309
+],
+"Dubai, United Arab Emirates": [
 25.077,
 55.309
 ],
@@ -896,6 +912,10 @@
 "India": [
 22.0,
 79.0
+],
+"Indianapolis, IN, United States of America": [
+39.768,
+-86.158
 ],
 "Ireland": [
 53.0,
@@ -1442,6 +1462,10 @@
 39.684,
 -75.75
 ],
+"Newcastle, Australia": [
+-32.93,
+151.78
+],
 "Newport Beach, CA, US": [
 33.619,
 -117.929
@@ -1479,6 +1503,10 @@
 ],
 "Ontario, CAN": null,
 "Ontario; Quebec; Toronto": null,
+"Orange County, CA, United States of America": [
+33.666,
+-117.902
+],
 "Orlando, FL": [
 28.538,
 -81.379
@@ -1586,6 +1614,10 @@
 "Pomona, CA": [
 34.055,
 -117.752
+],
+"Portland, OR, United States of America": [
+45.523,
+-122.676
 ],
 "Prague": [
 50.088,
@@ -2027,6 +2059,10 @@
 41.053,
 -73.539
 ],
+"Stamford, CT, United States of America": [
+41.053,
+-73.539
+],
 "Stellenbosch, ZA": [
 -33.935,
 18.867
@@ -2162,6 +2198,7 @@
 20.026,
 -99.196
 ],
+"Texas Remote": null,
 "Texas, USA, Remote": null,
 "Tokyo": [
 35.69,
