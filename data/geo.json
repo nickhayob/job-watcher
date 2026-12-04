@@ -42,11 +42,16 @@
 "Amsterdam, The Netherlands; Dublin, Ireland": null,
 "Amsterdam; Chicago": null,
 "Amsterdam; Chicago; New York": null,
+"Amsterdam; London": null,
 "Amsterdam; Madrid": null,
 "Amsterdam; San Francisco": null,
 "Anaheim, CA": [
 33.835,
 -117.915
+],
+"Annapolis, MD, United States of America": [
+38.979,
+-76.492
 ],
 "Ardmore, PA, US": [
 40.007,
@@ -81,6 +86,7 @@
 33.749,
 -84.388
 ],
+"Atlanta; United States (Remote)": null,
 "Auckland, Auckland, New Zealand": [
 -36.849,
 174.763
@@ -108,6 +114,7 @@
 30.267,
 -97.743
 ],
+"Austin, TX; Boston, MA; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC": null,
 "Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC": null,
 "Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA": [
@@ -366,6 +373,10 @@
 -71.06
 ],
 "Boston, Massachusetts, USA": [
+42.358,
+-71.06
+],
+"Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA": [
 42.358,
 -71.06
 ],
@@ -907,6 +918,7 @@
 17.384,
 78.456
 ],
+"Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote": null,
 "Illinois, USA, Remote; Texas, USA, Remote": null,
 "In-Office": null,
 "India": [
@@ -1451,6 +1463,10 @@
 40.714,
 -74.006
 ],
+"New York, New York, United States; San Francisco, California, United States; United States": [
+40.714,
+-74.006
+],
 "New York, Seattle, South San Francisco HQ": null,
 "New York, US": [
 40.714,
@@ -1648,10 +1664,12 @@
 "Region Metropolitana de Santiago, Chile": null,
 "Remote": null,
 "Remote (Canada)": null,
+"Remote (UK)": null,
 "Remote (US)": null,
 "Remote - Bangalore, India": null,
 "Remote - Bengaluru, India": null,
 "Remote - Brazil": null,
+"Remote - Brazil; Sao Paulo, Brazil": null,
 "Remote - California": null,
 "Remote - California; San Francisco, California": null,
 "Remote - Canada": null,
@@ -1681,6 +1699,7 @@
 "Remote UK": null,
 "Remote US": null,
 "Remote US; San Francisco, California, United States": null,
+"Remote USA": null,
 "Remote United States": null,
 "Remote in the US": null,
 "Remote, California, United States": null,
@@ -1716,6 +1735,10 @@
 24.688,
 46.722
 ],
+"Rolling Hills Estates, CA, US": [
+33.788,
+-118.358
+],
 "Roslyn, NY, US": [
 40.8,
 -73.651
@@ -1739,6 +1762,10 @@
 ],
 "Saint Julian's, Malta": null,
 "Saint Louis, MO, United States of America": null,
+"Salt Lake City, UT, United States of America": [
+40.761,
+-111.891
+],
 "Salt Lake City, Utah, United States": [
 40.761,
 -111.891
@@ -1865,6 +1892,10 @@
 -111.884
 ],
 "Santa Clara, CALIFORNIA, US": [
+37.354,
+-121.955
+],
+"Santa Clara, California": [
 37.354,
 -121.955
 ],
@@ -2051,6 +2082,7 @@
 40.0,
 -4.0
 ],
+"Spain, Barcelona": null,
 "Staines, GB": [
 51.431,
 -0.506
@@ -2269,6 +2301,7 @@
 "US-NYC": null,
 "US-Remote": null,
 "US-Remote; US-Chicago; US-Atlanta; CA-Toronto; CA-Remote": null,
+"US-San Francisco": null,
 "USA": [
 38.674,
 29.406
