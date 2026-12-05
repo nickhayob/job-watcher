@@ -137,12 +137,14 @@
 -97.743
 ],
 "Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC": null,
+"Austin; New York City; Palo Alto": null,
 "Austin; New York City; Palo Alto; San Francisco": null,
 "Austin; New York City; United States": null,
 "Australia": [
 -25.0,
 135.0
 ],
+"Australia, Singapore, Malaysia, Hong Kong, Korea, Japan": null,
 "Aventura, FL, US": [
 25.956,
 -80.139
@@ -658,6 +660,7 @@
 32.965,
 -102.829
 ],
+"Denver, CO; Sandy, UT; Seattle, WA; Hamilton Township, NJ; Toronto, CA": null,
 "Denver, CO; Westlake, TX": [
 32.965,
 -102.829
@@ -830,6 +833,7 @@
 53.551,
 9.993
 ],
+"Hamilton, NJ; Seattle,WA; Sandy,UT": null,
 "Hangzhou, Hangzhou, China": [
 30.294,
 120.161
@@ -1071,6 +1075,7 @@
 51.509,
 -0.126
 ],
+"London, UK;": null,
 "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA": null,
 "London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY": null,
 "London, UK; San Francisco, CA": [
@@ -1433,6 +1438,7 @@
 -74.006
 ],
 "New York, NY; Chicago, IL or San Francisco, CA": null,
+"New York, NY; San Francisco, CA; Seattle, WA": null,
 "New York, NY; Stamford, CT": null,
 "New York, NY; Washington, DC": null,
 "New York, New York": [
@@ -1824,6 +1830,10 @@
 37.775,
 -122.419
 ],
+"San Francisco, CA, New York, NY; Seattle, WA": [
+37.775,
+-122.419
+],
 "San Francisco, CA, US": [
 37.775,
 -122.419
@@ -1891,6 +1901,7 @@
 40.592,
 -111.884
 ],
+"Sandy, Utah; Seattle, Washington; New York, NY": null,
 "Santa Clara, CALIFORNIA, US": [
 37.354,
 -121.955
@@ -1975,6 +1986,7 @@
 47.606,
 -122.332
 ],
+"Seattle, Washington; Denver, CO": null,
 "Seoul": [
 37.566,
 126.978

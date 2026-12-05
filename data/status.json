@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-04T21:00:51Z",
+  "run_time": "2026-12-05T20:43:07Z",
   "first_run_date": "2026-11-23",
-  "days_with_success": 12,
-  "open": 11967,
-  "new_today": 323,
-  "removed_today": 335,
+  "days_with_success": 13,
+  "open": 11989,
+  "new_today": 65,
+  "removed_today": 45,
   "sources": [
     {
       "name": "stripe",
@@ -14,12 +14,12 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 179
+      "count": 181
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 260
+      "count": 259
     },
     {
       "name": "affirm",
@@ -34,12 +34,12 @@
     {
       "name": "block",
       "ok": true,
-      "count": 180
+      "count": 178
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 262
+      "count": 260
     },
     {
       "name": "chime",
@@ -59,17 +59,17 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 83
+      "count": 84
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 294
+      "count": 293
     },
     {
       "name": "airbnb",
       "ok": true,
-      "count": 190
+      "count": 191
     },
     {
       "name": "lyft",
@@ -79,32 +79,32 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 848
+      "count": 847
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 391
+      "count": 392
     },
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 538
+      "count": 539
     },
     {
       "name": "okta",
       "ok": true,
-      "count": 361
+      "count": 360
     },
     {
       "name": "mongodb",
       "ok": true,
-      "count": 431
+      "count": 432
     },
     {
       "name": "anthropic",
       "ok": true,
-      "count": 657
+      "count": 667
     },
     {
       "name": "point72",
@@ -114,7 +114,7 @@
     {
       "name": "ripple",
       "ok": true,
-      "count": 105
+      "count": 106
     },
     {
       "name": "payoneer",
@@ -139,7 +139,7 @@
     {
       "name": "lendingtree",
       "ok": true,
-      "count": 21
+      "count": 22
     },
     {
       "name": "aqr",
@@ -149,7 +149,7 @@
     {
       "name": "virtu",
       "ok": true,
-      "count": 46
+      "count": 47
     },
     {
       "name": "dvtrading",
@@ -174,7 +174,7 @@
     {
       "name": "upgrade",
       "ok": true,
-      "count": 31
+      "count": 29
     },
     {
       "name": "clearwater",
@@ -204,12 +204,12 @@
     {
       "name": "crypto",
       "ok": true,
-      "count": 102
+      "count": 103
     },
     {
       "name": "ramp",
       "ok": true,
-      "count": 178
+      "count": 185
     },
     {
       "name": "plaid",
@@ -219,17 +219,17 @@
     {
       "name": "notion",
       "ok": true,
-      "count": 176
+      "count": 177
     },
     {
       "name": "wealthsimple",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     {
       "name": "airwallex",
       "ok": true,
-      "count": 517
+      "count": 519
     },
     {
       "name": "rho",
@@ -239,7 +239,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 408
+      "count": 417
     },
     {
       "name": "servicenow",
@@ -249,12 +249,12 @@
     {
       "name": "equinox",
       "ok": true,
-      "count": 786
+      "count": 784
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 919
+      "count": 914
     }
   ]
 }

@@ -536,6 +536,7 @@ affirm:8216745003,Remote US,Remote US,,,230000,290000,USD,text,8,python:1;sql:1;
 affirm:8216747003,Remote Canada,Remote Canada,,,181000,241000,USD,text,8,python:1;sql:1;stakeholders:1
 affirm:8218344003,Remote Spain,Remote Spain,,,,,,,4,stakeholders:2;automation:1;python:1;sql:1
 affirm:8218346003,Remote Poland,Remote Poland,,,32000,48000,USD,text,4,stakeholders:2;automation:1;python:1;sql:1;tax:1
+affirm:8219408003,Remote US,Remote US,,,130000,180000,USD,text,3,audit:2;leadership:1
 affirm:8219412003,Remote US,Remote US,,,112500,137500,USD,text,5,stakeholders:2;pricing:1
 affirm:8220084003,Remote Poland,Remote Poland,,,,,,,,accounting:19;audit:4;reconciliation:4;tax:4;pricing:3;variance:3;netsuite:2;automation:1;cpa:1;excel:1;gaap:1;stakeholders:1;valuation:1
 affirm:8220089003,Remote Poland,Remote Poland,,,,,,,4,sox:14;audit:9;risk:3;accounting:1;automation:1;presenting:1;tax:1;valuation:1
@@ -762,6 +763,7 @@ airbnb:8403001,"San Francisco, United States",San Francisco,United States,,13200
 airbnb:8406316,"San Francisco, United States",San Francisco,United States,,240000,300000,USD,listing,,budgeting:1;stakeholders:1;tax:1
 airbnb:8406333,"Paris, France",Paris,France,,25000,25000,EUR,listing,,stakeholders:4;leadership:2;excel:1
 airbnb:8406371,"Remote, USA",Remote,USA,,190000,220000,USD,listing,6,realestate:2;pricing:1
+airbnb:8407159,Remote - USA,Remote - USA,,,232000,290000,USD,listing,8,statistics:3;stakeholders:2;ml:1;python:1;quant:1;sql:1
 airbnb:8411254,United States,United States,,,196000,227000,USD,listing,2,valuation:6;ml:4;leadership:1;python:1
 airbnb:8411290,"San Francisco, United States",San Francisco,United States,,196000,245000,USD,listing,10,tax:35;audit:2;accounting:1;mba:1
 airbnb:8412312,"Remote, USA",Remote,USA,,195000,220000,USD,listing,5,leadership:1;stakeholders:1
@@ -812,6 +814,7 @@ airwallex:07055859-7ded-4c23-8e2d-fe67c96ea8da,"Singapore, Singapore, Singapore"
 airwallex:071a1daa-4dba-48dd-891c-f7f7848add3b,US - Remote,US - Remote,,United States,95000,150000,USD,listing,7,audit:5;stakeholders:3;risk:1;treasury:1
 airwallex:0778c237-c5f3-4572-b732-fa1fdcae3022,"London, London, United Kingdom",London,London,United Kingdom,,,,,8,forecasting:3;quant:3;leadership:2;stakeholders:2;statistics:2;ml:1;pricing:1;python:1;sql:1;valuation:1
 airwallex:078de7a5-2f5b-4420-ba5c-8d82a2110548,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,,leadership:2;stakeholders:2;automation:1
+airwallex:0793219c-3209-4b48-9df7-e100a13235ed,"Bangalore, India, India",Bangalore,India,India,,,,,5,stakeholders:1
 airwallex:085add61-a2ff-488e-8d36-c8757d4df38a,"Sydney, New South Wales, Australia",Sydney,New South Wales,Australia,150000,250000,USD,listing,,
 airwallex:0887ecca-15c1-479b-b4be-b0cb705d168a,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,5,automation:2;leadership:2;stakeholders:2
 airwallex:089d131a-0b3c-4f5d-9eb4-db8643eb42fc,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,5,ml:2;stakeholders:2;leadership:1;python:1;quant:1;sql:1;statistics:1
@@ -1037,6 +1040,7 @@ airwallex:67137690-437f-4945-8e72-052e90e96157,"San Francisco, California, Unite
 airwallex:6740fbbf-da73-4d34-a0a6-056058bdcff2,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,2,stakeholders:3;leadership:1
 airwallex:6756a65a-c7ff-4596-be9c-e63474283e8d,DE - Munich,DE - Munich,Munich,Germany,,,,,10,stakeholders:5;presenting:3;forecasting:2;treasury:2
 airwallex:6951af84-e9f9-45d8-a2dd-95daa4227a67,"Ho Chi Minh City, Vietnam, Vietnam",Ho Chi Minh City,Vietnam,Vietnam,,,,,7,forecasting:4;leadership:1;stakeholders:1
+airwallex:696011fb-e887-4e3e-beb8-bd17aea0986e,US - Remote,US - Remote,,United States,146000,182000,USD,listing,2,
 airwallex:699afc70-31fd-449e-92af-ba1575352d28,"Ho Chi Minh City, Vietnam, Vietnam",Ho Chi Minh City,Vietnam,Vietnam,,,,,,stakeholders:3;looker:1;mna:1
 airwallex:69f419e5-97a6-4efb-951a-ff33324fbbf6,"San Francisco, California, United States",San Francisco,California,United States,230000,285000,USD,listing,5,stakeholders:6;tax:2;presenting:1
 airwallex:6a05f3f0-7302-49a2-8d17-d6f652a36f1a,"London, London, United Kingdom",London,London,United Kingdom,95796,177907,GBP,listing,10,automation:1;stakeholders:1;valuation:1
@@ -1217,6 +1221,7 @@ airwallex:b8059bae-1a9e-4f4a-86f2-3eddb43d0d7e,"San Francisco, California, Unite
 airwallex:b82cbd55-7f36-4e6d-8372-d91bd7402428,"London, London, United Kingdom",London,London,United Kingdom,,,,,5,stakeholders:7;presenting:1
 airwallex:b8796b93-6cf4-4621-9db2-2db949ef0200,"London, London, United Kingdom",London,London,United Kingdom,,,,,,credit:4;automation:2;stakeholders:2;sql:1
 airwallex:b8f4838a-256c-4ccd-b255-ea5b96560f6d,"London, London, United Kingdom",London,London,United Kingdom,,,,,5,stakeholders:2
+airwallex:b93bc6d7-6b2e-4f65-a871-51f3e290eb3d,"San Francisco, California, United States",San Francisco,California,United States,220000,300000,USD,listing,3,
 airwallex:b955a044-d70b-4cd7-8b86-1822bcc426f4,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,5,accounting:2;forecasting:2;stakeholders:1
 airwallex:b96cc239-f22f-40ad-aaaf-240849223c15,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,5,stakeholders:2
 airwallex:b9b4bd2b-9d0a-4e73-a92e-5fbf7f77f353,"San Francisco, California, United States",San Francisco,California,United States,250000,350000,USD,listing,10,pricing:2;stakeholders:1;treasury:1
@@ -1234,6 +1239,7 @@ airwallex:be0a9923-b6fe-4b83-babd-10698d65de99,"San Francisco, California, Unite
 airwallex:be298e1a-9eed-4845-bc5c-57bf1aaa5589,"San Francisco, California, United States",San Francisco,California,United States,130000,200000,USD,listing,3,python:1
 airwallex:bf55106e-44a5-4645-ad3d-f53fab1bce2a,"Toronto, Ontario, Canada",Toronto,Ontario,Canada,200000,300000,CAD,listing,2,
 airwallex:bfe9424c-005f-49fd-a306-94cc794ac38e,"Beijing, Beijing, China",Beijing,Beijing,China,,,,,,presenting:2;stakeholders:2;mna:1;treasury:1
+airwallex:c02e82b1-2be7-4945-8ef2-83e9704ac5e4,"Bangalore, India, India",Bangalore,India,India,,,,,5,stakeholders:1
 airwallex:c102613e-0899-43d5-809c-684d7a1bec1a,"Shenzhen, Shenzhen, China",Shenzhen,Shenzhen,China,,,,,5,looker:1;portfolio:1;sql:1;stakeholders:1
 airwallex:c1ce5c89-9c88-4111-aa37-0a363d8f51c8,"Seattle, Washington, United States",Seattle,Washington,United States,163000,279000,USD,listing,8,automation:5;leadership:3;ml:1;mna:1;python:1;valuation:1
 airwallex:c2618022-2509-4164-9fe0-ee0587c8496a,"San Francisco, California, United States",San Francisco,California,United States,250,400,SGD,listing,5,automation:4;leadership:3;ml:2;stakeholders:1
@@ -1899,7 +1905,7 @@ anthropic:5458064008,"Madrid, Spain",Madrid,Spain,,230000,275000,EUR,listing,7,s
 anthropic:5458159008,"Tokyo, Japan",Tokyo,Japan,,,,,,,presenting:1
 anthropic:5458420008,"San Francisco, CA | New York City, NY | Seattle, WA",San Francisco,CA | New York City,WA,320000,405000,USD,listing,,ml:3;presenting:1;python:1
 anthropic:5458689008,"Milan, Italy",Milan,Italy,,,,,,7,stakeholders:4;budgeting:1;presenting:1
-anthropic:5458794008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,405000,485000,USD,listing,8,leadership:1;presenting:1;stakeholders:1
+anthropic:5458794008,"New York City, NY; San Francisco, CA; Seattle, WA",New York City,NY; San Francisco,WA,405000,485000,USD,listing,8,leadership:1;presenting:1;stakeholders:1
 anthropic:5459016008,"San Francisco, CA",San Francisco,CA,,325000,425000,USD,listing,12,mna:6;stakeholders:4;modeling:2;valuation:2;excel:1;mba:1;ml:1;presenting:1
 anthropic:5459098008,"San Francisco, CA",San Francisco,CA,,500000,850000,USD,listing,,valuation:2;automation:1;excel:1;ml:1;presenting:1
 anthropic:5459191008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,500000,850000,USD,listing,,ml:1;presenting:1;valuation:1
@@ -2094,8 +2100,10 @@ anthropic:5498537008,"San Francisco, CA",San Francisco,CA,,200000,255000,USD,lis
 anthropic:5498549008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,,stakeholders:8;forecasting:3;valuation:2;presenting:1
 anthropic:5498552008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,,stakeholders:8;forecasting:3;valuation:2;presenting:1
 anthropic:5498556008,"Washington, DC",Washington,DC,,265000,295000,USD,listing,8,stakeholders:4;presenting:1
+anthropic:5498570008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,,stakeholders:8;forecasting:3;valuation:2;presenting:1
 anthropic:5498583008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",Boston,MA; New York City,DC,245000,285000,USD,listing,,stakeholders:7;valuation:6;automation:1;presenting:1;statistics:1
 anthropic:5498585008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",Boston,MA; New York City,DC,245000,285000,USD,listing,,stakeholders:7;valuation:6;automation:1;presenting:1;statistics:1
+anthropic:5498587008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",Boston,MA; New York City,DC,245000,285000,USD,listing,,stakeholders:7;valuation:6;automation:1;presenting:1;statistics:1
 anthropic:5498624008,"Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",Austin,TX; Boston,DC,200000,265000,USD,listing,6,stakeholders:2;ml:1;presenting:1
 anthropic:5498882008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,335000,385000,USD,listing,10,stakeholders:4;ml:2;presenting:1;risk:1
 anthropic:5499034008,"Sydney, Australia",Sydney,Australia,,,,,,15,stakeholders:4;ml:2;presenting:1
@@ -2104,15 +2112,29 @@ anthropic:5499334008,"San Francisco, CA | New York City, NY | Seattle, WA",San F
 anthropic:5499340008,"San Francisco, CA | New York City, NY | Seattle, WA",San Francisco,CA | New York City,WA,320000,485000,USD,listing,,presenting:2;python:2;sql:2;warehouse:2
 anthropic:5499346008,"San Francisco, CA | New York City, NY | Seattle, WA",San Francisco,CA | New York City,WA,320000,485000,USD,listing,,python:3;reconciliation:3;presenting:2;sql:2;accounting:1;audit:1;forecasting:1;ml:1;pricing:1;warehouse:1
 anthropic:5499471008,"Washington, DC",Washington,DC,,265000,295000,USD,listing,,presenting:1
+anthropic:5499848008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,335000,385000,USD,listing,5,stakeholders:4;valuation:2;leadership:1;presenting:1;risk:1
+anthropic:5499871008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",Boston,MA; New York City,DC,245000,285000,USD,listing,,mna:1;presenting:1;valuation:1
 anthropic:5499955008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,,stakeholders:8;forecasting:3;valuation:2;presenting:1
 anthropic:5499956008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,,stakeholders:8;forecasting:3;valuation:2;presenting:1
 anthropic:5499957008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,,stakeholders:8;forecasting:3;valuation:2;presenting:1
 anthropic:5499958008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,380000,450000,USD,listing,,stakeholders:8;forecasting:3;valuation:2;presenting:1
 anthropic:5499991008,"London, UK",London,UK,,205000,265000,EUR,listing,5,stakeholders:3;budgeting:1;presenting:1
+anthropic:5500928008,"New York City, NY; San Francisco, CA",New York City,NY; San Francisco,CA,365000,425000,USD,listing,,budgeting:1;presenting:1
+anthropic:5500970008,"San Francisco, CA",San Francisco,CA,,405000,485000,USD,listing,,automation:1;ml:1;presenting:1;valuation:1
+anthropic:5501536008,"New York City, NY; San Francisco, CA; Seattle, WA",New York City,NY; San Francisco,WA,320000,405000,USD,listing,5,audit:8;crypto:2;automation:1;ml:1;presenting:1
+anthropic:5501564008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,320000,405000,USD,listing,,automation:2;ml:2;presenting:1
 anthropic:5501692008,"San Francisco, CA",San Francisco,CA,,295000,295000,USD,listing,5,budgeting:2;forecasting:1;presenting:1;stakeholders:1
-anthropic:5501749008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,1,2,USD,listing,8,audit:1;crypto:1;presenting:1
+anthropic:5501749008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,320000,485000,USD,listing,8,audit:1;crypto:1;presenting:1
+anthropic:5501804008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,450000,550000,USD,listing,,stakeholders:3;forecasting:2;leadership:2;ml:1;presenting:1;pricing:1
+anthropic:5501827008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,450000,550000,USD,listing,,stakeholders:3;forecasting:2;leadership:2;ml:1;presenting:1;pricing:1
+anthropic:5501828008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,450000,550000,USD,listing,,stakeholders:3;forecasting:2;leadership:2;ml:1;presenting:1;pricing:1
+anthropic:5501829008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,450000,550000,USD,listing,,stakeholders:3;forecasting:2;leadership:2;ml:1;presenting:1;pricing:1
 anthropic:5501861008,"New York City, NY; San Francisco, CA; Washington, DC",New York City,NY; San Francisco,DC,300000,385000,USD,listing,,tax:32;stakeholders:2;budgeting:1;cpa:1;presenting:1;pricing:1;treasury:1
 anthropic:5502013008,"London, UK",London,UK,,165000,190000,GBP,listing,5,stakeholders:5;valuation:2;leadership:1;ml:1;presenting:1;python:1
+anthropic:5502425008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,320000,320000,USD,listing,10,presenting:1;stakeholders:1
+anthropic:5503211008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",Boston,MA; New York City,DC,245000,285000,USD,listing,,automation:2;presenting:1;sql:1;stakeholders:1
+anthropic:5503213008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",Boston,MA; New York City,DC,245000,285000,USD,listing,,automation:4;presenting:1;python:1;sql:1;stakeholders:1
+anthropic:5503243008,"San Francisco, CA",San Francisco,CA,,240000,240000,USD,listing,,stakeholders:3;presenting:1
 aqr:7013706,"Greenwich, CT",Greenwich,CT,,225000,245000,USD,text,4,quant:8;statistics:2;excel:1;markets:1;portfolio:1;python:1;risk:1
 aqr:7475431,"Greenwich, CT",Greenwich,CT,,200000,215000,USD,text,,tax:8;portfolio:1
 aqr:7475434,"Greenwich, CT",Greenwich,CT,,85000,100000,USD,text,5,portfolio:1
@@ -2878,7 +2900,7 @@ chime:8594959002,"New York, NY, USA; San Francisco, CA, USA",New York,NY,USA,133
 chime:8604565002,"New York, NY, USA; San Francisco, CA, USA",New York,NY,USA,164000,227000,USD,listing,5,automation:1;leadership:1
 chime:8607191002,"San Francisco, CA, USA",San Francisco,CA,USA,223000,308000,USD,listing,10,leadership:1
 chime:8609153002,"San Francisco, CA, USA",San Francisco,CA,USA,173000,240000,USD,listing,,presenting:2;forecasting:1;portfolio:1;reconciliation:1
-chime:8609159002,"San Francisco, CA, USA",San Francisco,CA,USA,199000,275000,USD,listing,,stakeholders:2;leadership:1
+chime:8609159002,"San Francisco, CA, USA",San Francisco,CA,USA,156000,184000,USD,listing,5,leadership:2;stakeholders:2;automation:1;ml:1
 chime:8612037002,"San Francisco, CA, USA",San Francisco,CA,USA,133000,185000,USD,listing,4,treasury:4;credit:2;ml:2;forecasting:1;looker:1;python:1;sql:1;stakeholders:1;statistics:1;warehouse:1
 chime:8612045002,"San Francisco, CA, USA",San Francisco,CA,USA,133000,185000,USD,listing,,stakeholders:3;leadership:2;sql:1;statistics:1;warehouse:1
 chime:8614188002,"San Francisco, CA, USA",San Francisco,CA,USA,133000,184000,USD,listing,,stakeholders:3
@@ -3447,6 +3469,7 @@ cloudflare:8383449,In-Office,In-Office,,,,,,,,audit:2;automation:1;stakeholders:
 cloudflare:8383577,Hybrid,Hybrid,,,,,,,,automation:3;leadership:1;sql:1
 cloudflare:8383586,Hybrid,Hybrid,,,,,,,,automation:3
 cloudflare:8383781,Hybrid,Hybrid,,,378000,496000,USD,text,10,mna:2
+cloudflare:8384204,Hybrid,Hybrid,,,175000,210000,USD,text,,sql:1;stakeholders:1
 cloudflare:8384276,Hybrid,Hybrid,,,,,,,3,stakeholders:1
 cloudflare:8384969,Hybrid,Hybrid,,,,,,,5,
 cloudflare:8385432,Hybrid,Hybrid,,,,,,,5,forecasting:8;mna:4;stakeholders:3;leadership:1;mba:1;presenting:1
@@ -3576,6 +3599,8 @@ cloudflare:8436642,In-Office,In-Office,,,,,,,6,stakeholders:9;presenting:2;risk:
 cloudflare:8437033,Hybrid,Hybrid,,,,,,,,stakeholders:8;presenting:1
 cloudflare:8438792,Hybrid,Hybrid,,,150000,206000,USD,text,,presenting:2;reconciliation:1
 cloudflare:8441875,Distributed,Distributed,,,,,,,,automation:3;presenting:2;stakeholders:2;valuation:2;mna:1;python:1
+cloudflare:8442777,Hybrid,Hybrid,,,,,,,6,forecasting:2;presenting:1;stakeholders:1
+cloudflare:8446083,Hybrid,Hybrid,,,,,,,,leadership:2;automation:1;python:1;stakeholders:1
 cloudflare:8446858,Distributed,Distributed,,,186000,292000,USD,text,,automation:3;presenting:2;stakeholders:2;mna:1;python:1;valuation:1
 cloudflare:8447364,Hybrid,Hybrid,,,204000,321000,USD,text,,automation:3;presenting:2;stakeholders:2;mna:1;python:1;valuation:1
 cloudflare:8447642,Hybrid,Hybrid,,,186000,292000,USD,text,,automation:3;presenting:2;stakeholders:2;mna:1;python:1;valuation:1
@@ -3858,6 +3883,7 @@ coinbase:8418037,Remote - USA,Remote - USA,,,39,41,USD,listing,4,audit:7;stakeho
 coinbase:8431792,Remote - USA,Remote - USA,,,,,,,3,crypto:5;markets:1;python:1
 coinbase:8431808,Remote - USA,Remote - USA,,,253895,298700,USD,listing,12,crypto:1;leadership:1;markets:1;python:1;sql:1;stakeholders:1
 coinbase:8431811,Remote - USA,Remote - USA,,,,,,,8,crypto:9;audit:1;markets:1
+coinbase:8432022,Remote - USA,Remote - USA,,,205485,216300,USD,listing,5,markets:3;crypto:2;stakeholders:2;tax:1
 coinbase:8434534,Remote - Ireland,Remote - Ireland,,,53865,56700,EUR,listing,2,crypto:3;markets:1
 coinbase:8434551,"Manila, Philippines",Manila,Philippines,,533,562,PHP,listing,2,crypto:3;markets:1
 coinbase:8434558,"Manila, Philippines",Manila,Philippines,,533,562,PHP,listing,2,crypto:3;markets:1
@@ -3908,6 +3934,7 @@ crypto:2f09bd86-e134-4fcc-bad9-b17d44ca5f9f,London,London,,GB,,,,,5,crypto:3;rec
 crypto:2f728145-d821-4e28-9359-22f59632f049,California,California,,US,150000,200000,USD,listing,,crypto:15;markets:2;mna:1;sql:1;stakeholders:1
 crypto:306d5afc-5dfc-47bb-8f53-f0817e32bb44,London,London,,GB,,,,,,crypto:30;audit:3;risk:3;stakeholders:2;mna:1
 crypto:332d0ba2-cb25-4c3a-9df4-b964979151e3,"Chicago,IL",Chicago,IL,US,160000,200000,USD,listing,,crypto:18;mna:7;stakeholders:5;audit:4;risk:3;presenting:1;valuation:1
+crypto:33570b19-2d7e-4e65-9209-1810f2ae68a7,New York,New York,,US,110000,160000,USD,listing,,crypto:17;excel:1;mna:1;stakeholders:1
 crypto:34663b60-9015-4c56-be57-42890411746f,Singapore,Singapore,,SG,,,,,5,stakeholders:6;crypto:1;ml:1;mna:1;sql:1;warehouse:1
 crypto:35c98674-9bbc-476e-a0f9-a1c48705966a,California,California,,US,170000,300000,USD,listing,,crypto:22;stakeholders:3;mna:1
 crypto:38187660-9908-465f-9b89-562dcf10db2c,United States,United States,,US,160000,200000,USD,listing,,crypto:11;markets:5;stakeholders:2;mna:1;sql:1
@@ -4213,6 +4240,7 @@ databricks:8422798002,"Mountain View, California; Plano, Texas; San Francisco, C
 databricks:8423165002,"Chicago, Illinois",Chicago,Illinois,,95000,95000,USD,listing,2,excel:1
 databricks:8423167002,"Washington, D.C.",Washington,D.C.,,95000,95000,USD,listing,2,excel:1
 databricks:8427954002,"Seattle, Washington",Seattle,Washington,,172600,237325,USD,listing,7,excel:1
+databricks:8428818002,"Sydney, Australia",Sydney,Australia,,,,,,8,sql:3;excel:1;leadership:1
 databricks:8429240002,Japan,Japan,,,,,,,,excel:1;python:1;stakeholders:1;valuation:1
 databricks:8429978002,"Mountain View, California; San Francisco, California; Seattle, Washington",Mountain View,California; San Francisco,Washington,144800,199100,USD,listing,5,excel:1;python:1;sql:1;stakeholders:1
 databricks:8430837002,"Remote - Washington D.C.; Washington, D.C.",Remote - Washington D.C.; Washington,D.C.,,,,,,5,stakeholders:5;audit:1;excel:1
@@ -4943,6 +4971,7 @@ databricks:8967229002,"Amsterdam, Netherlands",Amsterdam,Netherlands,,,,,,,excel
 databricks:8967232002,"Berlin, Germany; Munich, Germany",Berlin,Germany; Munich,Germany,,,,,,excel:1;presenting:1;sql:1;stakeholders:1
 databricks:8967979002,United States,United States,,,180000,247500,USD,listing,,ml:2;sql:2;stakeholders:2;excel:1;python:1;quant:1;warehouse:1
 databricks:8968061002,United States,United States,,,182000,250208,USD,listing,2,excel:1;stakeholders:1
+databricks:8968108002,United States,United States,,,182000,250208,USD,listing,2,excel:1;stakeholders:1
 databricks:8968292002,"Sydney, Australia",Sydney,Australia,,,,,,,excel:1;ml:1;stakeholders:1
 databricks:8969701002,Singapore,Singapore,,,,,,,,excel:2;forecasting:2;presenting:1;sql:1;tableau:1
 databricks:8970734002,"New York City, New York",New York City,New York,,180000,247500,USD,listing,,ml:3;stakeholders:2;excel:1;presenting:1;python:1;quant:1;sql:1;warehouse:1
@@ -5480,11 +5509,11 @@ drweng:8191392,Chicago,Chicago,,,175000,250000,USD,text,5,automation:3;warehouse
 drweng:8191628,Chicago,Chicago,,,150000,200000,USD,text,5,stakeholders:2;audit:1;automation:1;crypto:1;markets:1;python:1;realestate:1
 drweng:8207357,London,London,,,,,,,6,python:2;crypto:1;excel:1;markets:1;realestate:1;stakeholders:1
 drweng:8207750,Chicago,Chicago,,,,,,,,crypto:1;markets:1;python:1;realestate:1;risk:1;statistics:1
-drweng:8208058,Chicago,Chicago,,,150000,225000,USD,text,5,oracle:2;sql:2;crypto:1;markets:1;realestate:1
+drweng:8208058,Chicago,Chicago,,,130000,165000,USD,text,3,sql:8;automation:1;crypto:1;markets:1;oracle:1;realestate:1
 drweng:8209264,Chicago,Chicago,,,155000,185000,USD,text,,automation:1;crypto:1;markets:1;python:1;realestate:1
 drweng:8210328,Singapore,Singapore,,,,,,,10,automation:1;crypto:1;markets:1;realestate:1;stakeholders:1
 drweng:8210375,Singapore,Singapore,,,,,,,,quant:3;automation:2;crypto:1;markets:1;python:1;realestate:1;risk:1;statistics:1
-drweng:8211846,London,London,,,,,,,5,oracle:2;sql:2;crypto:1;markets:1;realestate:1
+drweng:8211846,London,London,,,,,,,3,sql:8;automation:1;crypto:1;markets:1;oracle:1;realestate:1
 drweng:8223253,London,London,,,,,,,,markets:4;crypto:1;realestate:1
 drweng:8223295,Chicago,Chicago,,,175000,250000,USD,text,5,quant:2;automation:1;crypto:1;markets:1;realestate:1
 drweng:8230509,Chicago,Chicago,,,200000,250000,USD,text,,automation:2;statistics:2;valuation:2;crypto:1;markets:1;realestate:1
@@ -6498,6 +6527,7 @@ equinox:744000165237644,"New York, NY, US",New York,NY,US,,,,,,
 equinox:744000165255979,"Philadelphia, PA, US",Philadelphia,PA,US,,,,,,
 equinox:744000165274479,"Summit, NJ, US",Summit,NJ,US,,,,,,
 equinox:744000165302561,"Nashville, TN, US",Nashville,TN,US,,,,,,
+equinox:744000165369790,"Washington, DC, US",Washington,DC,US,,,,,,
 experian:744000014964005,"São Paulo, SÃO PAULO, BR",São Paulo,SÃO PAULO,BR,,,,,,
 experian:744000039634496,"São Paulo, SP, BR",São Paulo,SP,BR,,,,,,
 experian:744000047653877,"Recife, BR",Recife,,BR,,,,,,
@@ -7017,6 +7047,17 @@ experian:744000165301394,"São Paulo, BR",São Paulo,,BR,,,,,,
 experian:744000165309839,"São Paulo, BR",São Paulo,,BR,,,,,,
 experian:744000165310485,"São Paulo, SP, BR",São Paulo,SP,BR,,,,,,
 experian:744000165327039,"Nottingham, GB",Nottingham,,GB,,,,,,
+experian:744000165330379,"London, GB",London,,GB,,,,,,
+experian:744000165331200,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165331790,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165332495,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165332587,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165333122,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165333399,"São Paulo, BR",São Paulo,,BR,,,,,,
+experian:744000165333444,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165333529,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165333969,"Blumenau, BR",Blumenau,,BR,,,,,,
+experian:744000165338069,"United States, UNITED STATES, US",United States,UNITED STATES,US,,,,,,
 gusto:6625049,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,,,,,10,stakeholders:3;leadership:2;automation:1
 gusto:7168696,"San Francisco, CA - Hybrid",San Francisco,CA - Hybrid,,245000,310000,USD,text,5,ml:5;statistics:5;stakeholders:4;quant:2;credit:1;python:1;risk:1
 gusto:7254336,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",Denver,CO - Hybrid; New York,Ontario - Remote,,,,,3,automation:4;leadership:4;stakeholders:4;markets:1
@@ -7055,6 +7096,7 @@ gusto:8148547,"Atlanta, GA - Hybrid; Burlingame, CA - Hybrid; Denver, CO - Hybri
 gusto:8168064,"San Francisco, CA - Hybrid",San Francisco,CA - Hybrid,,180000,228000,USD,text,8,stakeholders:4;accounting:1;automation:1;leadership:1
 gusto:8168216,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,213000,236000,USD,text,12,leadership:2;stakeholders:1;tax:1
 gusto:8168848,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,,,,,7,automation:2;stakeholders:2;mna:1;statistics:1
+gusto:8174849,"San Francisco, CA - Hybrid",San Francisco,CA - Hybrid,,154045,189989,USD,text,12,automation:5;stakeholders:3;audit:1;budgeting:1;excel:1;quant:1;statistics:1
 gusto:8189814,"Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",Atlanta,GA - Hybrid; Denver,Ontario - Remote,139000,180000,USD,text,5,stakeholders:6;accounting:5;automation:1;mna:1;tableau:1
 gusto:8192093,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,180000,228000,USD,text,8,automation:3;stakeholders:3;leadership:1
 gusto:8203030,"Atlanta, GA - Hybrid; Denver, CO - Hybrid",Atlanta,GA - Hybrid; Denver,CO - Hybrid,,,,,1,stakeholders:4
@@ -7115,8 +7157,9 @@ gusto:8396208,"Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid;
 gusto:8400148,"San Francisco, CA - Hybrid",San Francisco,CA - Hybrid,,,,,,,statistics:4;python:2;sql:2;stakeholders:2;leadership:1;warehouse:1
 gusto:8407126,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,230000,280000,USD,text,5,stakeholders:2;automation:1;leadership:1;tax:1
 gusto:8415853,"New York, NY - Hybrid; San Francisco, CA - Hybrid",New York,NY - Hybrid; San Francisco,CA - Hybrid,,,,,,stakeholders:3;leadership:1;python:1
-gusto:8431097,"Scottsdale, AZ - Hybrid",Scottsdale,AZ - Hybrid,,,,,,5,stakeholders:1;tax:1
+gusto:8431097,"Atlanta, GA - Hybrid; Scottsdale, AZ - Hybrid",Atlanta,GA - Hybrid; Scottsdale,AZ - Hybrid,,,,,5,stakeholders:1;tax:1
 gusto:8435379,"Atlanta, GA - Hybrid; Denver, CO - Hybrid",Atlanta,GA - Hybrid; Denver,CO - Hybrid,,,,,5,stakeholders:2;forecasting:1
+gusto:8435397,"Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",Atlanta,GA - Hybrid; Denver,Ontario - Remote,211000,249000,USD,text,,stakeholders:2;budgeting:1;presenting:1
 jpmorgan:210557635,"Central and Western, Hong Kong Island, Hong Kong",Central and Western,Hong Kong Island,Hong Kong,,,,,,
 jpmorgan:210571410,"Shanghai, China",Shanghai,China,,,,,,,
 jpmorgan:210596607,"Shanghai, China",Shanghai,China,,,,,,,markets:1
@@ -7812,6 +7855,7 @@ jpmorgan:210802054,"Metro Manila, National Capital Region, Philippines",Metro Ma
 jpmorgan:210802063,"Sydney, NSW, Australia",Sydney,NSW,Australia,,,,,,
 jpmorgan:210802065,"LONDON, LONDON, United Kingdom",LONDON,LONDON,United Kingdom,,,,,,
 jpmorgan:210802076,"Paris, Paris, France",Paris,Paris,France,,,,,,
+jpmorgan:210802129,"Heathrow, FL, United States",Heathrow,FL,United States,,,,,,
 jpmorgan:210802133,"GLASGOW, LANARKSHIRE, United Kingdom",GLASGOW,LANARKSHIRE,United Kingdom,,,,,,
 jpmorgan:210802145,"GLASGOW, LANARKSHIRE, United Kingdom",GLASGOW,LANARKSHIRE,United Kingdom,,,,,,risk:1
 jpmorgan:210802154,"Miami, FL, United States",Miami,FL,United States,,,,,,
@@ -8323,6 +8367,8 @@ jpmorgan:210814295,"Metro Manila, National Capital Region, Philippines",Metro Ma
 jpmorgan:210814307,"Warszawa, Mazowieckie, Poland",Warszawa,Mazowieckie,Poland,,,,,,
 jpmorgan:210814342,"Newark, DE, United States",Newark,DE,United States,,,,,,
 jpmorgan:210814425,"Philadelphia, PA, United States",Philadelphia,PA,United States,,,,,,
+jpmorgan:210814634,"San Diego, CA, United States",San Diego,CA,United States,,,,,,
+jpmorgan:210814653,"Plano, TX, United States",Plano,TX,United States,,,,,,credit:1
 lendingtree:6619473,Remote,Remote,,,,,,,,credit:2
 lendingtree:6701519,"Charlotte, NC, United States",Charlotte,NC,United States,,,,,2,credit:5
 lendingtree:7694978,"Seattle, Washington, United States",Seattle,Washington,United States,,,,,,stakeholders:1
@@ -8346,6 +8392,7 @@ lendingtree:8407092,"Charlotte, NC, United States",Charlotte,NC,United States,,,
 lendingtree:8407109,"Denver, Colorado, United States; Seattle, Washington, United States",Denver,Colorado,United States,,,,,5,stakeholders:3;automation:1;leadership:1;sql:1
 lendingtree:8434578,"Charlotte, NC, United States",Charlotte,NC,United States,110000,115000,USD,text,2,credit:4
 lendingtree:8435038,"Denver, Colorado, United States",Denver,Colorado,United States,140000,160000,USD,text,,leadership:3;credit:2;stakeholders:2;automation:1;risk:1;sql:1;warehouse:1
+lendingtree:8448311,"Denver, Colorado, United States",Denver,Colorado,United States,,,,,2,warehouse:3;python:2;sql:2;statistics:2;automation:1;ml:1;pricing:1
 lyft:8430552002,"San Francisco, CA",San Francisco,CA,,162800,203500,USD,text,3,ml:14;leadership:2;statistics:2;python:1;stakeholders:1;valuation:1
 lyft:8445493002,"San Francisco, CA",San Francisco,CA,,148000,185000,USD,text,5,
 lyft:8503985002,"San Francisco, CA",San Francisco,CA,,118000,147500,USD,text,3,stakeholders:3;quant:2;excel:1;presenting:1;sql:1;statistics:1
@@ -8505,6 +8552,7 @@ lyft:8967056002,"Nashville, TN",Nashville,TN,,59040,73800,USD,text,4,audit:3;ora
 lyft:8967678002,"Toronto, Canada",Toronto,Canada,,,,,,8,stakeholders:2;leadership:1
 lyft:8968566002,"Toronto, Canada",Toronto,Canada,,136000,170000,USD,text,5,
 lyft:8969133002,"Nashville, TN",Nashville,TN,,88560,110700,USD,text,7,audit:4;leadership:3;stakeholders:1
+lyft:8971149002,"Mexico City, Mexico",Mexico City,Mexico,,,,,,8,stakeholders:2;leadership:1
 lyft:8971623002,"New York, NY",New York,NY,,156000,195000,USD,text,,stakeholders:5;budgeting:2;leadership:1;mba:1;mna:1
 lyft:8971624002,"Toronto, Canada",Toronto,Canada,,,,,,3,automation:1;python:1;sql:1;stakeholders:1;warehouse:1
 lyft:8971629002,"Nashville, TN",Nashville,TN,,88560,110700,USD,text,5,realestate:3;stakeholders:3
@@ -8920,6 +8968,7 @@ mongodb:8386087,Alberta; British Columbia; Manitoba; Nova Scotia; Ontario; Quebe
 mongodb:8386492,Mexico City,Mexico City,,,,,,,5,stakeholders:8;leadership:3;portfolio:2
 mongodb:8386495,Gurugram,Gurugram,,,,,,,5,stakeholders:8;leadership:3;portfolio:2
 mongodb:8392313,Gurugram,Gurugram,,,,,,,2,presenting:1;stakeholders:1
+mongodb:8393141,Austin; New York City; Palo Alto,Austin; New York City; Palo Alto,,,0,0,USD,listing,5,stakeholders:6;forecasting:3;budgeting:2;fpa:2;modeling:2;automation:1;excel:1;netsuite:1;quant:1;reconciliation:1;sql:1
 mongodb:8393203,London,London,,,,,,,3,leadership:1;stakeholders:1
 mongodb:8393584,Austin; New York City; Palo Alto; San Francisco,Austin; New York City; Palo Alto; San Francisco,,,95000,187000,USD,listing,8,leadership:5;stakeholders:5;automation:2;fpa:1;mna:1;valuation:1
 mongodb:8394208,Dublin,Dublin,,,,,,,,stakeholders:4;leadership:1
@@ -8990,6 +9039,7 @@ mongodb:8438101,"Dublin, Ireland",Dublin,Ireland,,,,,,,python:9;leadership:1;ml:
 mongodb:8438421,"Dublin, Ireland",Dublin,Ireland,,,,,,2,presenting:2;leadership:1;python:1
 mongodb:8439002,New York City; United States,New York City; United States,,,0,0,USD,listing,,stakeholders:7;automation:1;leadership:1;statistics:1
 mongodb:8439758,Australian Capital Territory,Australian Capital Territory,,,,,,,5,mna:3
+mongodb:8440363,United States,United States,,,78000,153000,USD,listing,2,budgeting:2;leadership:2;stakeholders:2;reconciliation:1
 mongodb:8443388,Dublin,Dublin,,,,,,,,stakeholders:7;automation:1;leadership:1;statistics:1
 mongodb:8446535,"Dublin, Ireland",Dublin,Ireland,,,,,,2,forecasting:3;stakeholders:3;automation:1;pricing:1
 mongodb:8447084,"Dublin, Ireland",Dublin,Ireland,,,,,,2,presenting:3;ml:1;python:1;sql:1;stakeholders:1;valuation:1
@@ -9137,6 +9187,7 @@ notion:15dde0f5-b3fd-4d46-8ec2-0858ebdd888d,"Tokyo, Japan, Japan",Tokyo,Japan,Ja
 notion:15f37b73-d217-469a-adfc-2e50cc9e2374,"San Francisco, California, United States",San Francisco,California,United States,160000,185000,USD,text,10,stakeholders:2;automation:1;leadership:1;python:1;sql:1
 notion:17338911-9313-4146-90f5-abd9fa5a17b0,"San Francisco, California, United States",San Francisco,California,United States,170000,230000,USD,text,3,automation:2;audit:1;ml:1;sql:1;statistics:1
 notion:1bee97c0-721a-43a0-8e76-5b6a28b4ab90,"San Francisco, California, United States",San Francisco,California,United States,160000,200000,USD,text,5,accounting:3;sox:3;tax:3;audit:1;automation:1;excel:1;reconciliation:1;stakeholders:1
+notion:1c58623e-73f8-43c7-a342-1475c2eab7af,"San Francisco, California, United States",San Francisco,California,United States,170000,210000,USD,text,,automation:3;stakeholders:3
 notion:1f2dd857-00e3-4056-87b4-0d91e25b0671,"Dublin, Ireland, Ireland",Dublin,Ireland,Ireland,,,,,3,automation:1;stakeholders:1
 notion:1fc309c8-da20-4ff2-84c7-8b863ece2b0a,"San Francisco, California, United States",San Francisco,California,United States,272000,304000,USD,text,10,automation:3;audit:1;stakeholders:1
 notion:20490f51-73af-402e-b25c-47ee10b9b055,"Dublin, Ireland, Ireland",Dublin,Ireland,Ireland,,,,,5,stakeholders:3;automation:1;forecasting:1;presenting:1;quant:1
@@ -9216,7 +9267,7 @@ notion:8cb74a17-1685-4f92-8314-6ef6264b5085,"Seoul, South Korea, South Korea",Se
 notion:8d2532a9-a1a8-48ec-8de3-b3646bd70423,"Dublin, Ireland, Ireland",Dublin,Ireland,Ireland,,,,,,automation:1;ml:1;stakeholders:1
 notion:8e609b06-1c41-40a2-b198-467c85e9bb3d,"Seoul, South Korea, South Korea",Seoul,South Korea,South Korea,,,,,,budgeting:2;automation:1;stakeholders:1
 notion:8ee34d10-ba59-44bb-b12c-0130e908810d,"San Francisco, California, United States",San Francisco,California,United States,165000,190000,USD,text,5,automation:1;stakeholders:1
-notion:91f1c46f-c6f3-4b3d-877a-16067ac0487f,"New York, New York, United States",New York,New York,United States,,,,,5,stakeholders:5;forecasting:2;audit:1;automation:1;quant:1
+notion:91f1c46f-c6f3-4b3d-877a-16067ac0487f,"New York, New York, United States",New York,New York,United States,230000,270000,USD,text,5,stakeholders:5;forecasting:2;audit:1;automation:1;quant:1
 notion:92de7ece-b7d9-4b2a-b9cb-b978cc690a46,"San Francisco, California, United States",San Francisco,California,United States,120000,140000,USD,text,2,reconciliation:4;excel:3;accounting:2;automation:1;netsuite:1;tax:1
 notion:9392cc22-547f-4089-8677-54f0d80c77a6,"Dublin, Ireland, Ireland",Dublin,Ireland,Ireland,,,,,,stakeholders:4;automation:1;mna:1;pricing:1;valuation:1
 notion:939da8ac-3f55-4e23-8b13-ed4867a8f4e0,"San Francisco, California, United States",San Francisco,California,United States,250000,300000,USD,text,,audit:3;automation:3;mna:2;stakeholders:1
@@ -9323,7 +9374,7 @@ okta:7529446,"Bengaluru, India",Bengaluru,India,,,,,,4,leadership:4;ml:4;automat
 okta:7544049,"San Francisco, California",San Francisco,California,,178000,245000,USD,listing,8,automation:2;budgeting:1;ml:1;stakeholders:1
 okta:7560775,"Dublin, Ireland",Dublin,Ireland,,96000,132000,EUR,listing,,automation:2;leadership:2;sql:2;ml:1
 okta:7575679,"Maryland; Washington, DC",Maryland; Washington,DC,,184000,253000,USD,listing,8,automation:6;ml:1;python:1;stakeholders:1
-okta:7586370,Uruguay,Uruguay,,,,,,,5,automation:2;presenting:2;forecasting:1;ml:1
+okta:7586370,Mexico,Mexico,,,,,,,5,automation:2;presenting:2;forecasting:1;ml:1
 okta:7593555,"Bengaluru, India",Bengaluru,India,,,,,,8,automation:4;sql:3;leadership:2;ml:1
 okta:7599312,Bengaluru,Bengaluru,,,,,,,7,automation:2;ml:1;sql:1
 okta:7607491,Washington D.C.,Washington D.C.,,,215000,296000,USD,listing,12,automation:3;stakeholders:2;audit:1;crypto:1;ml:1;quant:1
@@ -9716,6 +9767,7 @@ okta:8420186,Tokyo,Tokyo,,,,,,,,automation:2;stakeholders:2;ml:1;presenting:1
 okta:8420236,Bengaluru,Bengaluru,,,,,,,8,automation:6;stakeholders:6;audit:3;leadership:2;ml:2;mna:1;sox:1;statistics:1
 okta:8420238,Bengaluru,Bengaluru,,,,,,,5,audit:6;automation:6;sap:3;accounting:1;ml:1;reconciliation:1;sql:1;tax:1
 okta:8430603,"San Francisco, CA, United States",San Francisco,CA,United States,170000,234300,USD,listing,5,automation:3;mna:3;ml:1;stakeholders:1
+okta:8430605,"Bellevue, WA, United States; New York, New York, United States; San Francisco, CA, United States",Bellevue,WA,United States,298000,409000,USD,listing,12,stakeholders:4;automation:2;leadership:2;ml:1
 okta:8431497,"San Francisco, CA, United States",San Francisco,CA,United States,184000,253000,USD,listing,10,automation:8;ml:1;python:1;sql:1;stakeholders:1
 okta:8431562,"Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",Bellevue,WA,United States,148000,204000,USD,listing,4,automation:2;stakeholders:2;ml:1
 okta:8431564,"Chicago, Illinois, United States",Chicago,Illinois,United States,132000,181500,USD,listing,7,anaplan:6;automation:4;stakeholders:3;ml:1
@@ -9734,6 +9786,7 @@ okta:8440234,Bengaluru,Bengaluru,,,,,,,8,automation:8;leadership:1;ml:1;python:1
 okta:8441021,Bengaluru,Bengaluru,,,,,,,9,netsuite:13;ml:4;leadership:3;stakeholders:3;automation:2;oracle:1;sap:1;sql:1
 okta:8441023,Bengaluru,Bengaluru,,,,,,,5,netsuite:12;ml:4;automation:2;sql:1
 okta:8447261,"San Francisco, CA, United States",San Francisco,CA,United States,148000,203500,USD,listing,4,stakeholders:3;automation:2;mna:2;forecasting:1;ml:1
+okta:8447941,"Toronto, ON, Canada",Toronto,ON,Canada,114000,157300,CAD,listing,3,automation:2;ml:1;sql:1;stakeholders:1;warehouse:1
 oportun:4133342005,"León, Guanajuato, Mexico",León,Guanajuato,Mexico,,,,,,budgeting:1
 oportun:4326069005,"León, Guanajuato, Mexico",León,Guanajuato,Mexico,,,,,,budgeting:1
 oportun:4690516005,Remote - US,Remote - US,,,148100,237000,USD,text,7,stakeholders:5;budgeting:1;sql:1
@@ -10234,7 +10287,7 @@ plaid:15bb46d9-ed78-47c2-80b4-df72f7e4cf5c,"New York, New York, United States",N
 plaid:229eb28e-a8ab-41a9-97ca-b59c77793d65,"San Francisco, California, United States",San Francisco,California,United States,216000,329400,USD,listing,8,
 plaid:2482391e-a6c0-433f-9f6d-5221ee296d22,"San Francisco, California, United States",San Francisco,California,United States,160800,240000,USD,listing,3,stakeholders:3;presenting:1
 plaid:24f357ee-b2fc-4f86-bab9-d10ecfb99003,"New York, New York, United States",New York,New York,United States,190800,262800,USD,listing,5,leadership:2;automation:1;sql:1;stakeholders:1
-plaid:2602117d-bfcc-407a-ae28-ea3a7c7aa216,"New York, New York, United States",New York,New York,United States,162000,243600,USD,listing,5,ml:3;automation:2;valuation:2;python:1;sql:1;stakeholders:1
+plaid:2602117d-bfcc-407a-ae28-ea3a7c7aa216,"Seattle, Washington, United States",Seattle,Washington,United States,162000,243600,USD,listing,5,ml:3;automation:2;valuation:2;python:1;sql:1;stakeholders:1
 plaid:265a7e77-e6c0-4d04-ac35-23b86d21f810,"San Francisco, California, United States",San Francisco,California,United States,91995,91995,USD,listing,3,stakeholders:1
 plaid:270dab8c-03a5-4a7f-b130-e0ba65a00aa5,"Raleigh, North Carolina, United States",Raleigh,North Carolina,United States,285108,303600,USD,listing,,stakeholders:3;forecasting:1
 plaid:2cbe8c44-76a0-4f29-9c45-2c09df556318,Remote United States,Remote United States,,United States,110000,170000,USD,listing,6,accounting:6;audit:5;automation:2;fpa:2;reconciliation:2;sox:2;tax:2;treasury:2;cpa:1;gaap:1;netsuite:1;stakeholders:1;valuation:1;variance:1
@@ -10590,6 +10643,7 @@ point72:8959723002,"Stamford, CT or New York, NY",Stamford,CT or New York,NY,150
 point72:8959743002,"Stamford, CT",Stamford,CT,,135000,170000,USD,text,7,markets:10;reconciliation:3;excel:2;accounting:1;automation:1;crypto:1
 point72:8960110002,Warsaw,Warsaw,,,,,,,1,markets:4;reconciliation:3;stakeholders:2;accounting:1;automation:1;crypto:1
 point72:8968707002,"New York, NY",New York,NY,,175000,225000,USD,text,3,automation:1;stakeholders:1
+ramp:002f8b24-d4b3-4840-abd2-e558ecb64a5d,"New York City, NY, USA",New York City,NY,USA,162000,223000,USD,listing,8,automation:1;budgeting:1;leadership:1
 ramp:0378cc97-de79-42f9-8401-d301c678f4d7,"New York City, NY, USA",New York City,NY,USA,160000,275000,USD,listing,,stakeholders:2;automation:1;budgeting:1;pricing:1
 ramp:03e2d4e1-73ad-4f09-a058-2eb9ce34c2bc,Remote (US),Remote (US),,United States,168000,231000,USD,listing,,accounting:3;stakeholders:2;automation:1;budgeting:1;netsuite:1;oracle:1;sap:1
 ramp:0775bf66-8524-412b-906b-6e51695d8fdb,"New York City, NY, USA",New York City,NY,USA,377000,450000,USD,listing,3,automation:2;leadership:2;stakeholders:2;budgeting:1;forecasting:1;presenting:1
@@ -10597,10 +10651,12 @@ ramp:09360e92-fc95-4ba6-9611-dfefd60b13ce,"New York City, NY, USA",New York City
 ramp:09a9381c-677b-40a5-9ff1-027bd4302c13,"New York City, NY, USA",New York City,NY,USA,182000,250000,USD,listing,,stakeholders:5;automation:2;netsuite:2;accounting:1;budgeting:1;fpa:1;sap:1;variance:1
 ramp:0d52b853-4088-45dd-8c4b-0702da1bf5ed,"New York City, NY, USA",New York City,NY,USA,180000,250000,USD,listing,6,stakeholders:3;automation:1;budgeting:1
 ramp:0d731586-3626-48fb-9dc5-3061ae5fd240,"London, England, United Kingdom",London,England,United Kingdom,39000,43000,GBP,listing,,accounting:5;automation:4;reconciliation:2;budgeting:1;netsuite:1;stakeholders:1
+ramp:0f820e50-5036-4f16-afb3-e944e524242d,"New York City, NY, USA",New York City,NY,USA,132000,181000,USD,listing,7,automation:1;budgeting:1
 ramp:100c09be-f179-406f-893e-8a212f32c642,Remote (US),Remote (US),,United States,138400,190300,USD,listing,,accounting:3;stakeholders:2;automation:1;budgeting:1;netsuite:1;oracle:1
 ramp:1515fe6d-1d8e-475b-a5ee-cefe43e78cb7,"London, England, United Kingdom",London,England,United Kingdom,,,,,2,automation:1;budgeting:1;forecasting:1;stakeholders:1
 ramp:157bb000-868b-4a6d-9143-67619871812f,"New York City, NY, USA",New York City,NY,USA,176000,242000,USD,listing,7,stakeholders:5;oracle:2;accounting:1;automation:1;budgeting:1;presenting:1;python:1;sap:1;sql:1;valuation:1
 ramp:178290e1-ee61-43e1-8781-b82d00f77218,Remote (US),Remote (US),,United States,138400,190300,USD,listing,,accounting:6;netsuite:5;automation:2;budgeting:1;reconciliation:1;stakeholders:1
+ramp:182baee3-b452-4ec2-a73b-7d626a0b6d55,"San Fransisco, California, USA",San Fransisco,California,USA,162000,223000,USD,listing,8,automation:3;budgeting:1
 ramp:1c8e2b03-fcb3-4949-9113-07812f138eb6,"New York City, NY, USA",New York City,NY,USA,112000,154000,USD,listing,6,reconciliation:5;audit:3;stakeholders:3;automation:1;budgeting:1;excel:1;sql:1
 ramp:1e3b5c1e-28aa-4a8b-9af6-785df4aacd5f,"London, England, United Kingdom",London,England,United Kingdom,95000,130000,GBP,listing,,automation:3;budgeting:1;mna:1;reconciliation:1
 ramp:218e3fef-0fa7-4ad4-b401-9ba0c76c0ff0,Remote (US),Remote (US),,United States,212000,291000,USD,listing,3,sap:4;accounting:3;stakeholders:2;automation:1;budgeting:1
@@ -10638,11 +10694,13 @@ ramp:492823d8-9651-46cf-9d33-a632ef706879,Remote (US),Remote (US),,United States
 ramp:498d0fa0-d6e2-4755-9004-736dcae47d81,"New York City, NY, USA",New York City,NY,USA,174000,261000,USD,listing,5,automation:3;accounting:1;budgeting:1;fpa:1;netsuite:1
 ramp:4c24a55a-ea3b-4cea-a5b5-7862938616bf,Remote (US),Remote (US),,United States,202400,278300,USD,listing,8,valuation:3;stakeholders:2;automation:1;budgeting:1;netsuite:1;sql:1
 ramp:4f76ae92-2fe6-41ed-bc4e-0efae2733b57,"New York City, NY, USA",New York City,NY,USA,240000,296000,USD,listing,,accounting:8;forecasting:2;netsuite:2;reconciliation:2;automation:1;budgeting:1;cpa:1;variance:1
+ramp:506cd527-efa4-482a-8b29-e9cd06b9a0c7,"New York City, NY, USA",New York City,NY,USA,132000,181000,USD,listing,,presenting:2;automation:1;budgeting:1
 ramp:50770187-f226-468a-823e-fe193287c59f,"Stockholm, Stockholm County, Sweden",Stockholm,Stockholm County,Sweden,,,,,4,automation:2;budgeting:1;mna:1;risk:1
 ramp:539c56a8-0664-4149-b5ce-9b90d5cf01ac,"London, England, United Kingdom",London,England,United Kingdom,,,,,4,accounting:10;stakeholders:4;automation:1;budgeting:1;forecasting:1
 ramp:5598f7b8-4ae2-4105-a2b4-2d0f55c54c40,"New York City, NY, USA",New York City,NY,USA,189000,330000,USD,listing,2,automation:4;underwriting:2;audit:1;budgeting:1;ml:1;python:1
 ramp:55bd9ab4-8edc-4493-b577-4277ad2f9ae6,"New York City, NY, USA",New York City,NY,USA,110000,155000,USD,listing,2,underwriting:6;risk:3;automation:2;budgeting:1;credit:1;python:1;sql:1
 ramp:574f46a4-42b2-46be-ba5c-de07c5e173c5,"San Fransisco, California, USA",San Fransisco,California,USA,134000,184000,USD,listing,,stakeholders:3;accounting:2;oracle:2;automation:1;budgeting:1;sap:1
+ramp:5decb4c1-dcc0-495b-a7d3-24df50b3fee9,"London, England, United Kingdom",London,England,United Kingdom,71000,98000,GBP,listing,4,automation:1;budgeting:1;stakeholders:1;valuation:1
 ramp:60d6aef5-b60d-4163-82b7-00bad89c6d3f,"New York City, NY, USA",New York City,NY,USA,85000,105000,USD,listing,,automation:1;budgeting:1
 ramp:60ed4fac-3833-4495-9b0f-75e6dfe4b36c,"New York City, NY, USA",New York City,NY,USA,390000,390000,USD,listing,3,automation:2;leadership:2;stakeholders:2;budgeting:1;excel:1;forecasting:1;looker:1;presenting:1
 ramp:623abf6f-84c6-49d2-8276-385c1ffec097,"New York City, NY, USA",New York City,NY,USA,264000,346000,USD,listing,2,automation:2;leadership:2;stakeholders:2;budgeting:1;excel:1;forecasting:1;looker:1;presenting:1
@@ -10659,9 +10717,11 @@ ramp:6ac50530-ce1c-4375-9cc1-c56f8b5925fd,"New York City, NY, USA",New York City
 ramp:6b8f241c-a5e4-407a-baab-37aa7cb84d77,Remote (Canada),Remote (Canada),,Canada,230000,315000,CAD,listing,8,automation:2;budgeting:1;risk:1
 ramp:6c1c3192-2508-4805-9dbb-08a4f581b44d,"New York City, NY, USA",New York City,NY,USA,110000,130000,USD,listing,,accounting:1;automation:1;budgeting:1;stakeholders:1
 ramp:6e717b06-6613-42ad-a1ee-f852a305fa37,"New York City, NY, USA",New York City,NY,USA,172000,240000,USD,listing,,budgeting:2;automation:1
+ramp:6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7,"New York City, NY, USA",New York City,NY,USA,256000,352000,USD,listing,10,automation:1;budgeting:1
 ramp:707d5f91-bcf7-42b2-a0e6-8130bf13e56b,"San Fransisco, California, USA",San Fransisco,California,USA,425000,425000,USD,listing,7,stakeholders:4;automation:2;mna:2;budgeting:1;forecasting:1
 ramp:70958953-f10f-4dba-a606-80a10f80a8f6,"Toronto, Ontario, Canada",Toronto,Ontario,Canada,138000,189000,CAD,listing,3,accounting:2;automation:2;budgeting:1;cpa:1;netsuite:1
 ramp:70c26b31-1afb-4fab-b3d3-019261d428c2,"New York City, NY, USA",New York City,NY,USA,136000,187000,USD,listing,3,accounting:5;stakeholders:2;automation:1;budgeting:1
+ramp:71d6bbfc-95dd-4e20-9876-8f732207abc5,"San Fransisco, California, USA",San Fransisco,California,USA,132000,181000,USD,listing,7,automation:1;budgeting:1;mna:1
 ramp:72ba7873-254f-45dc-9e7b-595c9d1f8acf,"New York City, NY, USA",New York City,NY,USA,204000,280000,USD,listing,,automation:1;budgeting:1;stakeholders:1
 ramp:72c3ef8f-e390-4ee1-9c0d-83b7b616ee17,"New York City, NY, USA",New York City,NY,USA,200000,275000,USD,listing,,automation:1;budgeting:1;leadership:1
 ramp:741dde51-4691-4a65-9dd5-44d01a887779,Remote (US),Remote (US),,United States,219600,301950,USD,listing,3,netsuite:6;stakeholders:4;accounting:3;automation:1;budgeting:1
@@ -10963,6 +11023,7 @@ ripple:8430432,"New York, NY, United States",New York,NY,United States,208000,26
 ripple:8430461,"Dublin, Ireland",Dublin,Ireland,,,,,,,budgeting:1;crypto:1
 ripple:8430463,"London, UK",London,UK,,,,,,,budgeting:1;crypto:1
 ripple:8439357,"London, UK",London,UK,,,,,,5,tableau:10;automation:2;crypto:2;sql:2;stakeholders:2;warehouse:2;budgeting:1
+ripple:8439763,"San Francisco, CA, United States",San Francisco,CA,United States,156000,195000,USD,listing,5,stakeholders:3;crypto:2;budgeting:1;leadership:1
 ripple:8443661,"New York, NY, United States",New York,NY,United States,208000,260000,USD,listing,8,treasury:15;audit:3;reconciliation:2;automation:1;budgeting:1;cfa:1;crypto:1;forecasting:1;portfolio:1
 ripple:8445520,"London, UK",London,UK,,,,,,3,budgeting:2;automation:1;crypto:1
 robinhood:5616144,"Toronto, Canada",Toronto,Canada,,166000,195000,CAD,listing,2,python:2;sql:2;looker:1;ml:1;tableau:1
@@ -11120,6 +11181,7 @@ robinhood:8356970,"Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY",Chicago
 robinhood:8357023,"Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX",Chicago,IL; Denver,TX,31,37,USD,listing,2,forecasting:2;stakeholders:1
 robinhood:8357464,"New York, NY",New York,NY,,33,33,USD,listing,,forecasting:3;crypto:2;stakeholders:2
 robinhood:8357602,"Denver, CO; Westlake, TX",Denver,CO; Westlake,TX,44,52,USD,listing,,
+robinhood:8359804,Singapore,Singapore,,,,,,,,
 robinhood:8368338,"Menlo Park, CA",Menlo Park,CA,,128000,150000,USD,listing,5,
 robinhood:8368340,"Toronto, Canada",Toronto,Canada,,97750,115000,CAD,listing,5,
 robinhood:8374447,"Menlo Park, CA; New York, NY",Menlo Park,CA; New York,NY,166000,195000,USD,listing,2,leadership:3;stakeholders:2;mna:1
@@ -11166,6 +11228,7 @@ robinhood:8430292,"New York, NY; Washington, DC",New York,NY; Washington,DC,29,2
 robinhood:8430351,"New York, NY",New York,NY,,136000,160000,USD,listing,7,automation:1;risk:1;stakeholders:1
 robinhood:8435003,"Menlo Park, CA; New York, NY",Menlo Park,CA; New York,NY,230000,270000,USD,listing,,budgeting:1;cpa:1;leadership:1;mna:1;stakeholders:1
 robinhood:8435532,"Clearwater, FL; Westlake, TX",Clearwater,FL; Westlake,TX,110500,130000,USD,listing,7,audit:1;automation:1;leadership:1;reconciliation:1
+robinhood:8447883,"Menlo Park, CA",Menlo Park,CA,,191000,225000,USD,listing,8,presenting:2;cfa:1;mba:1;portfolio:1;valuation:1
 servicenow:744000094537795,"Tokyo, JP",Tokyo,,JP,,,,,,
 servicenow:744000107369741,"Mountain View, CALIFORNIA, US",Mountain View,CALIFORNIA,US,,,,,,
 servicenow:744000114175738,"Seoul, KR",Seoul,,KR,,,,,,
@@ -13537,6 +13600,7 @@ toast:8381036,"Remote, US",Remote,US,,75000,120000,USD,listing,1,excel:4;stakeho
 toast:8381043,"Boston, MA",Boston,MA,,145000,232000,USD,listing,,stakeholders:4;automation:2;leadership:2;warehouse:2;forecasting:1;looker:1;python:1;quant:1;sql:1;statistics:1
 toast:8382757,"Dublin, Ireland",Dublin,Ireland,,,,,,5,leadership:1
 toast:8383075,"London, UK",London,UK,,,,,,,
+toast:8383535,"Remote, US",Remote,US,,190000,304000,USD,listing,,budgeting:1;stakeholders:1
 toast:8385649,"Toronto, Ontario, Canada",Toronto,Ontario,Canada,131000,210000,CAD,listing,1,presenting:1
 toast:8385981,"Omaha, NE",Omaha,NE,,20,20,USD,listing,1,stakeholders:2;excel:1
 toast:8386055,"Chicago, IL",Chicago,IL,,128000,205000,USD,listing,1,presenting:1
@@ -13697,6 +13761,7 @@ virtu:5360031002,Singapore,Singapore,,,,,,,5,quant:6;pricing:2;treasury:2;automa
 virtu:5399242002,Singapore,Singapore,,,,,,,2,treasury:2;automation:1;excel:1;python:1;reconciliation:1;sql:1
 virtu:5513756002,Singapore,Singapore,,,,,,,,leadership:1;python:1;quant:1
 virtu:5559379002,"Dublin, Ireland",Dublin,Ireland,,,,,,,quant:4;treasury:2;automation:1;python:1;statistics:1
+virtu:5827302002,New York,New York,,,,,,,,quant:2;treasury:2;automation:1;leadership:1;python:1;sql:1
 virtu:5830844002,"Austin, TX",Austin,TX,,125000,140000,USD,text,3,quant:2;treasury:2;automation:1;python:1;reconciliation:1;sql:1
 virtu:5978533002,Singapore,Singapore,,,,,,,5,stakeholders:3;markets:2;treasury:2;audit:1;automation:1;crypto:1;mna:1
 virtu:6023630002,"Dublin, Ireland",Dublin,Ireland,,,,,,,treasury:2;python:1;risk:1;sql:1
