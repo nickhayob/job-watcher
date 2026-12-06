@@ -1243,7 +1243,7 @@ airwallex:c02e82b1-2be7-4945-8ef2-83e9704ac5e4,"Bangalore, India, India",Bangalo
 airwallex:c102613e-0899-43d5-809c-684d7a1bec1a,"Shenzhen, Shenzhen, China",Shenzhen,Shenzhen,China,,,,,5,looker:1;portfolio:1;sql:1;stakeholders:1
 airwallex:c1ce5c89-9c88-4111-aa37-0a363d8f51c8,"Seattle, Washington, United States",Seattle,Washington,United States,163000,279000,USD,listing,8,automation:5;leadership:3;ml:1;mna:1;python:1;valuation:1
 airwallex:c2618022-2509-4164-9fe0-ee0587c8496a,"San Francisco, California, United States",San Francisco,California,United States,250,400,SGD,listing,5,automation:4;leadership:3;ml:2;stakeholders:1
-airwallex:c30935a5-149b-4923-a363-d4f9b2d40d68,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,8,stakeholders:2;leadership:1;mna:1
+airwallex:c30935a5-149b-4923-a363-d4f9b2d40d68,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,8,stakeholders:2;mna:1
 airwallex:c3d213c5-60f2-457e-83c2-10257ddbd81c,US - Remote,US - Remote,,United States,95000,155000,USD,listing,5,stakeholders:2
 airwallex:c4894a60-2291-4802-8a79-af52b9444bdf,"San Francisco, California, United States",San Francisco,California,United States,170000,300000,USD,listing,8,stakeholders:2;mna:1;valuation:1
 airwallex:c54f9e87-56f0-4bb1-9dce-fbf3b0b7060c,"Singapore, Singapore, Singapore",Singapore,Singapore,Singapore,,,,,5,warehouse:5;sql:3;stakeholders:3;audit:2;automation:2;python:2;excel:1;leadership:1;ml:1;quant:1;risk:1;statistics:1
@@ -3133,6 +3133,7 @@ cloudflare:8131833,Hybrid,Hybrid,,,211000,257000,USD,text,4,leadership:1
 cloudflare:8140310,Hybrid,Hybrid,,,168000,231000,USD,text,,
 cloudflare:8140643,Hybrid,Hybrid,,,,,,,,automation:2;stakeholders:2;mna:1;presenting:1;python:1
 cloudflare:8140704,Hybrid,Hybrid,,,,,,,5,forecasting:6;automation:3;stakeholders:2;mna:1
+cloudflare:8143252,Hybrid,Hybrid,,,,,,,1,stakeholders:3
 cloudflare:8143649,Hybrid,Hybrid,,,,,,,,
 cloudflare:8146536,Hybrid,Hybrid,,,,,,,,automation:2;mna:2;stakeholders:2;presenting:1;python:1
 cloudflare:8147174,Hybrid,Hybrid,,,,,,,,automation:4;valuation:2;presenting:1;python:1;stakeholders:1
@@ -3478,6 +3479,7 @@ cloudflare:8386246,Hybrid,Hybrid,,,,,,,,ml:1;sql:1;statistics:1;warehouse:1
 cloudflare:8386418,Hybrid,Hybrid,,,84000,116000,USD,text,3,stakeholders:2
 cloudflare:8386684,In-Office,In-Office,,,185000,254000,USD,text,,
 cloudflare:8386814,Hybrid,Hybrid,,,350000,481000,USD,text,,automation:8;audit:3;risk:2;stakeholders:2;leadership:1
+cloudflare:8387744,Hybrid,Hybrid,,,,,,,5,forecasting:6;automation:3;mna:2;stakeholders:2
 cloudflare:8391880,Hybrid,Hybrid,,,,,,,10,stakeholders:1;valuation:1
 cloudflare:8392302,In-Office,In-Office,,,,,,,,stakeholders:3;audit:2;automation:1;excel:1;mba:1;presenting:1;reconciliation:1
 cloudflare:8392326,Hybrid,Hybrid,,,,,,,,forecasting:3;automation:1;tableau:1
@@ -9130,7 +9132,7 @@ nium:27bc36a0-da5e-42c0-b3f1-78b360b9e5eb,Bangalore,Bangalore,,IN,,,,,7,stakehol
 nium:301b8e84-d2bb-46a0-bc2b-116459a1c357,Bangalore,Bangalore,,IN,,,,,,ml:3;audit:2;valuation:2;automation:1;credit:1;crypto:1;quant:1;reconciliation:1;statistics:1
 nium:3a802f58-972f-4b44-855b-3c60841f0947,Malta,Malta,,MT,,,,,,automation:4;valuation:2;crypto:1;leadership:1;python:1
 nium:3bdfa1cf-edad-4edd-b4d7-e8d550d4c47d,San Francisco,San Francisco,,US,184000,230000,USD,listing,12,stakeholders:5;mna:2;valuation:2;audit:1;crypto:1
-nium:4660d5a6-4192-4098-ac39-22cf5b4542a1,Shanghai (Remote),Shanghai (Remote),,CN,,,,,10,reconciliation:5;stakeholders:3;forecasting:1;pricing:1
+nium:4660d5a6-4192-4098-ac39-22cf5b4542a1,China,China,,CN,,,,,10,reconciliation:5;stakeholders:3;forecasting:1;pricing:1
 nium:4d1f00af-5e5b-4dee-a178-fbd41f42cc01,Mumbai,Mumbai,,IN,,,,,3,warehouse:5;sql:3;valuation:2;crypto:1;ml:1;python:1;stakeholders:1
 nium:57c4c34e-0516-4c48-93fc-295d129a699d,London,London,,GB,,,,,,automation:2;mna:2;risk:2;valuation:2;audit:1;crypto:1;stakeholders:1
 nium:581d7886-9d43-4aa1-9f0e-1cecaba7ef08,Mumbai,Mumbai,,IN,,,,,6,reconciliation:10;accounting:1;risk:1;stakeholders:1
@@ -10251,7 +10253,7 @@ payoneer:8364230,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv Distric
 payoneer:8380403,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,8,stakeholders:2;automation:1
 payoneer:8382958,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,5,ml:1;stakeholders:1
 payoneer:8392384,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,3,automation:1;excel:1;powerpoint:1;stakeholders:1
-payoneer:8392388,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,5,valuation:3;leadership:2;stakeholders:1
+payoneer:8392388,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,6,valuation:3;leadership:2;stakeholders:1
 payoneer:8395540,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,,budgeting:1;stakeholders:1
 payoneer:8395687,"Gurugram, India",Gurugram,India,,,,,,8,stakeholders:9
 payoneer:8395708,"Shenzhen, China",Shenzhen,China,,,,,,3,treasury:6;automation:2;stakeholders:2;accounting:1;excel:1;sox:1;sql:1
@@ -10269,8 +10271,10 @@ payoneer:8427392,"Hong Kong, Hong Kong",Hong Kong,Hong Kong,,,,,,,stakeholders:2
 payoneer:8428283,"Seoul, South Korea",Seoul,South Korea,,,,,,,stakeholders:2;forecasting:1;tax:1
 payoneer:8428284,"Singapore, Singapore",Singapore,Singapore,,,,,,,stakeholders:2;forecasting:1;tax:1
 payoneer:8429121,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,5,fpa:4;budgeting:2;excel:2;mna:2;variance:2;accounting:1;forecasting:1;reconciliation:1;stakeholders:1
+payoneer:8429123,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,,fpa:3;reconciliation:3;warehouse:2;excel:1;sql:1;stakeholders:1
 payoneer:8429753,"Bangalore, India",Bangalore,India,,,,,,8,stakeholders:9
 payoneer:8433340,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,,stakeholders:2;looker:1;powerbi:1;python:1;sql:1;statistics:1;valuation:1
+payoneer:8438298,"Herzliya, Tel Aviv District, Israel",Herzliya,Tel Aviv District,Israel,,,,,3,leadership:2;python:1
 payoneer:8441880,"Shenzhen, China",Shenzhen,China,,,,,,3,
 payoneer:8442595,"Shanghai, China",Shanghai,China,,,,,,,excel:1;risk:1;sql:1
 plaid:027e260d-230b-4f7c-b145-dfade9d49bd6,Remote United States,Remote United States,,United States,125000,170000,USD,listing,8,stakeholders:2

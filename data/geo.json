@@ -878,6 +878,10 @@
 22.278,
 114.175
 ],
+"Hong Kong, Central and Western, Hong Kong S.A.R., Singapore, Sydney, New South Wales, Australia": [
+22.277,
+114.161
+],
 "Hong Kong, Hong Kong": null,
 "Hong Kong, Hong Kong, Hong Kong": null,
 "Honolulu, HI": [
@@ -1438,6 +1442,7 @@
 -74.006
 ],
 "New York, NY; Chicago, IL or San Francisco, CA": null,
+"New York, NY; Hamilton, NJ": null,
 "New York, NY; San Francisco, CA; Seattle, WA": null,
 "New York, NY; Stamford, CT": null,
 "New York, NY; Washington, DC": null,
@@ -1822,6 +1827,10 @@
 "San Francisco, CA | Seattle, WA": null,
 "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "San Francisco, CA | Washington, DC": null,
+"San Francisco, CA, New York City, NY": [
+37.775,
+-122.419
+],
 "San Francisco, CA, New York City, NY, Seattle, WA": [
 37.775,
 -122.419
@@ -1846,8 +1855,10 @@
 37.775,
 -122.419
 ],
+"San Francisco, CA; New York City, NY": null,
 "San Francisco, CA; New York, NY": null,
 "San Francisco, CA; San Francisco, CA | New York City, NY | Washington, DC": null,
+"San Francisco, CA; Seattle, CA; New York, NY": null,
 "San Francisco, CA; Seattle, WA": null,
 "San Francisco, CA; Washington, DC": null,
 "San Francisco, CALIFORNIA, US": [
@@ -1901,6 +1912,7 @@
 40.592,
 -111.884
 ],
+"Sandy, UT; Denver, CO; Seattle,WA": null,
 "Sandy, Utah; Seattle, Washington; New York, NY": null,
 "Santa Clara, CALIFORNIA, US": [
 37.354,
@@ -2060,6 +2072,7 @@
 1.29,
 103.85
 ],
+"Singapore, Singpore": null,
 "Singapore; Tokyo": null,
 "Soborg, DK": [
 55.73,
@@ -2163,6 +2176,10 @@
 151.207
 ],
 "Sydney, New South Wales, Australia": [
+-33.868,
+151.207
+],
+"Sydney, New South Wales, Australia, Hong Kong, Central and Western, Hong Kong S.A.R., Singapore": [
 -33.868,
 151.207
 ],
