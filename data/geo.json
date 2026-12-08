@@ -90,6 +90,7 @@
 33.749,
 -84.388
 ],
+"Atlanta, Georgia; Central - United States; Remote - North Carolina; West Coast - United States": null,
 "Atlanta; United States (Remote)": null,
 "Auckland, Auckland, New Zealand": [
 -36.849,
@@ -366,6 +367,7 @@
 "Boston, MA; New York City, NY; San Francisco, CA": null,
 "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA": null,
 "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC": null,
+"Boston, MA; New York City, NY; Washington, DC": null,
 "Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC": null,
 "Boston, MA; San Francisco, CA | New York City, NY": [
 42.629,
@@ -700,6 +702,7 @@
 39.739,
 -104.985
 ],
+"Denver, Hamilton, Sandy, Dallas": null,
 "Detroit, MI, United States of America": [
 42.331,
 -83.046
@@ -787,6 +790,10 @@
 33.151,
 -96.824
 ],
+"Frisco, Texas, United States": [
+33.151,
+-96.824
+],
 "GLASGOW, LANARKSHIRE, United Kingdom": [
 55.865,
 -4.258
@@ -795,6 +802,7 @@
 46.202,
 6.146
 ],
+"Georgia; Illinois; New York; North Carolina; Texas": null,
 "Germany": [
 51.5,
 10.5
@@ -849,6 +857,7 @@
 9.993
 ],
 "Hamilton, NJ; Sandy, Utah; Seattle, Washington": null,
+"Hamilton, NJ; Seattle,WA": null,
 "Hamilton, NJ; Seattle,WA; Sandy,UT": null,
 "Hangzhou, Hangzhou, China": [
 30.294,
@@ -925,9 +934,11 @@
 -117.999
 ],
 "Hybrid": null,
+"Hybrid - London, UK": null,
 "Hybrid - Luxembourg": null,
 "Hybrid - New York, NY": null,
 "Hybrid - San Francisco, CA": null,
+"Hybrid - Singapore": null,
 "Hybrid; In-Office": null,
 "Hyderabad, IN": null,
 "Hyderabad, India, India": [
@@ -1038,6 +1049,10 @@
 "Lafayette, IN": [
 40.417,
 -86.875
+],
+"Laredo, TX, United States": [
+27.506,
+-99.508
 ],
 "Laurel, MD": [
 39.099,
@@ -1282,6 +1297,10 @@
 38.947,
 -106.378
 ],
+"Moncton, New Brunswick, Canada": [
+46.095,
+-64.796
+],
 "Monterey, CA": [
 36.6,
 -121.895
@@ -1379,6 +1398,7 @@
 36.166,
 -86.784
 ],
+"Nashville, Tennessee, United States, Remote": null,
 "New York": [
 40.714,
 -74.006
@@ -1463,6 +1483,7 @@
 "New York, NY; Hamilton, NJ": null,
 "New York, NY; San Francisco, CA": null,
 "New York, NY; San Francisco, CA; Seattle, WA": null,
+"New York, NY; Santa Clara, CA; Seattle, WA": null,
 "New York, NY; Stamford, CT": null,
 "New York, NY; Washington, DC": null,
 "New York, New York": [
@@ -1669,6 +1690,10 @@
 50.088,
 14.421
 ],
+"Pune": [
+18.52,
+73.855
+],
 "Pune (M.H)": null,
 "Pune (MH)": null,
 "Queensland, Australia": [
@@ -1696,6 +1721,8 @@
 "Remote (Canada)": null,
 "Remote (UK)": null,
 "Remote (US)": null,
+"Remote - Argentina": null,
+"Remote - Australia": null,
 "Remote - Bangalore, India": null,
 "Remote - Bengaluru, India": null,
 "Remote - Brazil": null,
@@ -1709,6 +1736,7 @@
 "Remote - Illinois": null,
 "Remote - India": null,
 "Remote - Ireland": null,
+"Remote - Israel": null,
 "Remote - Luxembourg": null,
 "Remote - MX": null,
 "Remote - New York": null,
@@ -1724,6 +1752,7 @@
 "Remote - Washington D.C.": null,
 "Remote - Washington D.C.; Washington, D.C.": null,
 "Remote Canada": null,
+"Remote Mexico": null,
 "Remote Poland": null,
 "Remote Spain": null,
 "Remote UK": null,
@@ -1880,6 +1909,10 @@
 37.775,
 -122.419
 ],
+"San Francisco, CA, United States of America": [
+37.775,
+-122.419
+],
 "San Francisco, CA; New York City, NY": null,
 "San Francisco, CA; New York, NY": null,
 "San Francisco, CA; New York, NY; Sandy, UT; Seattle, WA; Hamilton, NJ; Dallas, TX": null,
@@ -2003,6 +2036,7 @@
 "Seattle or San Francisco": null,
 "Seattle, New-York, San Francisco": null,
 "Seattle, San Francisco, New York": null,
+"Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada": null,
 "Seattle, WA": [
 47.606,
 -122.332
@@ -2443,6 +2477,10 @@
 -77.036
 ],
 "Washington, DC, US": [
+38.895,
+-77.036
+],
+"Washington, DC, United States of America": [
 38.895,
 -77.036
 ],
