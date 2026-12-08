@@ -49,6 +49,10 @@
 33.835,
 -117.915
 ],
+"Ann Arbor, MI, US": [
+42.278,
+-83.741
+],
 "Annapolis, MD, United States of America": [
 38.979,
 -76.492
@@ -136,6 +140,7 @@
 30.267,
 -97.743
 ],
+"Austin; Boston": null,
 "Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC": null,
 "Austin; New York City; Palo Alto": null,
 "Austin; New York City; Palo Alto; San Francisco": null,
@@ -356,6 +361,8 @@
 42.358,
 -71.06
 ],
+"Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC": null,
+"Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC": null,
 "Boston, MA; New York City, NY; San Francisco, CA": null,
 "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA": null,
 "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC": null,
@@ -437,6 +444,10 @@
 "Buenos Aires, Argentina": [
 -34.613,
 -58.377
+],
+"Buffalo, NY; Rochester, NY": [
+42.886,
+-78.878
 ],
 "Burbank, CA, US": [
 34.181,
@@ -700,6 +711,10 @@
 40.525,
 -111.864
 ],
+"Draper, Utah, United States; San Jose, California, United States; United States": [
+40.525,
+-111.864
+],
 "Dubai": [
 25.077,
 55.309
@@ -833,6 +848,7 @@
 53.551,
 9.993
 ],
+"Hamilton, NJ; Sandy, Utah; Seattle, Washington": null,
 "Hamilton, NJ; Seattle,WA; Sandy,UT": null,
 "Hangzhou, Hangzhou, China": [
 30.294,
@@ -1367,6 +1383,7 @@
 40.714,
 -74.006
 ],
+"New York / New Jersey": null,
 "New York City": [
 40.714,
 -74.006
@@ -1394,6 +1411,7 @@
 "New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA": null,
 "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA": null,
 "New York City, NY; San Francisco, CA; Seattle, WA": null,
+"New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC": null,
 "New York City, NY; San Francisco, CA; Washington, DC": null,
 "New York City, New York": [
 40.714,
@@ -1443,6 +1461,7 @@
 ],
 "New York, NY; Chicago, IL or San Francisco, CA": null,
 "New York, NY; Hamilton, NJ": null,
+"New York, NY; San Francisco, CA": null,
 "New York, NY; San Francisco, CA; Seattle, WA": null,
 "New York, NY; Stamford, CT": null,
 "New York, NY; Washington, DC": null,
@@ -1715,6 +1734,7 @@
 "Remote in the US": null,
 "Remote, California, United States": null,
 "Remote, Poland": null,
+"Remote, Spain": null,
 "Remote, US": null,
 "Remote, USA": null,
 "Remote, United States": null,
@@ -1722,6 +1742,7 @@
 "Remote-Friendly (Travel Required) | Canada": null,
 "Remote-Friendly (Travel Required) | San Francisco, CA": null,
 "Remote-Friendly (Travel Required), United States": null,
+"Remote-Friendly (Travel Required), United States; San Francisco, CA": null,
 "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY": null,
 "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA": null,
 "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY": null,
@@ -1753,6 +1774,10 @@
 "Roslyn, NY, US": [
 40.8,
 -73.651
+],
+"Rye Brook, NY, US": [
+41.019,
+-73.683
 ],
 "SEA": [
 47.606,
@@ -1857,6 +1882,7 @@
 ],
 "San Francisco, CA; New York City, NY": null,
 "San Francisco, CA; New York, NY": null,
+"San Francisco, CA; New York, NY; Sandy, UT; Seattle, WA; Hamilton, NJ; Dallas, TX": null,
 "San Francisco, CA; San Francisco, CA | New York City, NY | Washington, DC": null,
 "San Francisco, CA; Seattle, CA; New York, NY": null,
 "San Francisco, CA; Seattle, WA": null,
@@ -1961,6 +1987,10 @@
 "Scarsdale, NY, US": [
 41.005,
 -73.785
+],
+"Schaumburg, IL, US": [
+42.033,
+-88.083
 ],
 "Scottsdale, AZ, United States of America": [
 33.509,
