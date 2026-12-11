@@ -66,6 +66,10 @@
 41.126,
 -73.714
 ],
+"Athens, Greece": [
+37.984,
+23.728
+],
 "Atlanta": [
 33.749,
 -84.388
@@ -75,6 +79,8 @@
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, Ontario - Remote": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; Phoenix, AZ - Hybrid": null,
+"Atlanta, GA - Remote; Denver, CO - Hybrid": null,
+"Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
 "Atlanta, GA, United States of America": [
 33.749,
 -84.388
@@ -231,6 +237,10 @@
 47.61,
 -122.201
 ],
+"Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States": [
+47.61,
+-122.201
+],
 "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States": [
 47.61,
 -122.201
@@ -345,6 +355,10 @@
 -49.066
 ],
 "Bogotá, CO": null,
+"Bogotá, Colombia": [
+4.61,
+-74.082
+],
 "Boston": [
 42.358,
 -71.06
@@ -660,6 +674,10 @@
 "Darien, CT, US": [
 41.079,
 -73.469
+],
+"Denver": [
+39.739,
+-104.985
 ],
 "Denver, CO": [
 39.739,
@@ -1075,6 +1093,10 @@
 -101.683
 ],
 "Lisboa, Portugal": null,
+"Lisbon, Portugal": [
+38.725,
+-9.15
+],
 "Ljubljana, Slovenia": [
 46.051,
 14.505
@@ -1213,6 +1235,7 @@
 33.982,
 -118.454
 ],
+"Maryland Remote": null,
 "Maryland; Virginia; Washington, D.C.": null,
 "Maryland; Washington, DC": null,
 "McAllen, TX": [
@@ -1434,12 +1457,14 @@
 -74.006
 ],
 "New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA": null,
+"New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC": null,
 "New York City, NY, USA": [
 40.714,
 -74.006
 ],
 "New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA": null,
 "New York City, NY; New York City, NY | Seattle, WA; San Francisco, CA": null,
+"New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC": null,
 "New York City, NY; San Francisco, CA": null,
 "New York City, NY; San Francisco, CA | New York City, NY": [
 40.714,
@@ -1841,6 +1866,10 @@
 "SF, NYC": null,
 "SF, NYC, CHI, US-Remote": null,
 "SF, SEA, NY, Remote-US": null,
+"STOCKHOLM, STOCKHOLM, Sweden": [
+59.329,
+18.069
+],
 "Sacramento, CA": [
 38.582,
 -121.494
@@ -1896,6 +1925,7 @@
 -122.419
 ],
 "San Francisco, CA - Hybrid": null,
+"San Francisco, CA - US": null,
 "San Francisco, CA | New York City, NY": null,
 "San Francisco, CA | New York City, NY | Seattle, WA": null,
 "San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC": null,
@@ -1962,6 +1992,7 @@
 ],
 "San Francisco, California; Seattle, Washington": null,
 "San Francisco, California; United States": null,
+"San Francisco, NYC": null,
 "San Francisco, New York City, Seattle": null,
 "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US": null,
 "San Francisco, Seattle": null,
