@@ -1,0 +1,352 @@
+[
+  {
+    "name": "stripe",
+    "ok": true,
+    "count": 732,
+    "error": "",
+    "seconds": 0.9
+  },
+  {
+    "name": "robinhood",
+    "ok": true,
+    "count": 188,
+    "error": "",
+    "seconds": 0.6
+  },
+  {
+    "name": "coinbase",
+    "ok": true,
+    "count": 245,
+    "error": "",
+    "seconds": 0.5
+  },
+  {
+    "name": "affirm",
+    "ok": true,
+    "count": 222,
+    "error": "",
+    "seconds": 0.5
+  },
+  {
+    "name": "sofi",
+    "ok": true,
+    "count": 60,
+    "error": "",
+    "seconds": 0.4
+  },
+  {
+    "name": "block",
+    "ok": true,
+    "count": 187,
+    "error": "",
+    "seconds": 0.6
+  },
+  {
+    "name": "brex",
+    "ok": true,
+    "count": 285,
+    "error": "",
+    "seconds": 0.6
+  },
+  {
+    "name": "chime",
+    "ok": true,
+    "count": 74,
+    "error": "",
+    "seconds": 0.4
+  },
+  {
+    "name": "carta",
+    "ok": true,
+    "count": 64,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "adyen",
+    "ok": true,
+    "count": 239,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "gusto",
+    "ok": true,
+    "count": 85,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "toast",
+    "ok": true,
+    "count": 268,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "airbnb",
+    "ok": true,
+    "count": 179,
+    "error": "",
+    "seconds": 0.4
+  },
+  {
+    "name": "lyft",
+    "ok": true,
+    "count": 147,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "databricks",
+    "ok": true,
+    "count": 802,
+    "error": "",
+    "seconds": 0.9
+  },
+  {
+    "name": "datadog",
+    "ok": true,
+    "count": 405,
+    "error": "",
+    "seconds": 1.6
+  },
+  {
+    "name": "cloudflare",
+    "ok": true,
+    "count": 551,
+    "error": "",
+    "seconds": 0.9
+  },
+  {
+    "name": "okta",
+    "ok": true,
+    "count": 343,
+    "error": "",
+    "seconds": 0.5
+  },
+  {
+    "name": "mongodb",
+    "ok": true,
+    "count": 450,
+    "error": "",
+    "seconds": 0.6
+  },
+  {
+    "name": "anthropic",
+    "ok": true,
+    "count": 718,
+    "error": "",
+    "seconds": 1.0
+  },
+  {
+    "name": "point72",
+    "ok": true,
+    "count": 199,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "ripple",
+    "ok": true,
+    "count": 98,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "payoneer",
+    "ok": true,
+    "count": 93,
+    "error": "",
+    "seconds": 0.4
+  },
+  {
+    "name": "monzo",
+    "ok": true,
+    "count": 65,
+    "error": "",
+    "seconds": 0.4
+  },
+  {
+    "name": "betterment",
+    "ok": true,
+    "count": 19,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "billcom",
+    "ok": true,
+    "count": 42,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "lendingtree",
+    "ok": true,
+    "count": 22,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "aqr",
+    "ok": true,
+    "count": 49,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "virtu",
+    "ok": true,
+    "count": 39,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "dvtrading",
+    "ok": true,
+    "count": 66,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "drweng",
+    "ok": true,
+    "count": 144,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "akunacapital",
+    "ok": true,
+    "count": 32,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "oportun",
+    "ok": true,
+    "count": 37,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "upgrade",
+    "ok": true,
+    "count": 26,
+    "error": "",
+    "seconds": 0.1
+  },
+  {
+    "name": "clearwater",
+    "ok": true,
+    "count": 16,
+    "error": "",
+    "seconds": 0.1
+  },
+  {
+    "name": "palantir",
+    "ok": true,
+    "count": 309,
+    "error": "",
+    "seconds": 6.0
+  },
+  {
+    "name": "spotify",
+    "ok": false,
+    "count": 0,
+    "error": "board returned no postings",
+    "seconds": 0.3
+  },
+  {
+    "name": "nium",
+    "ok": true,
+    "count": 37,
+    "error": "",
+    "seconds": 0.4
+  },
+  {
+    "name": "wealthfront",
+    "ok": true,
+    "count": 14,
+    "error": "",
+    "seconds": 6.5
+  },
+  {
+    "name": "crypto",
+    "ok": true,
+    "count": 99,
+    "error": "",
+    "seconds": 8.4
+  },
+  {
+    "name": "ramp",
+    "ok": true,
+    "count": 185,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "plaid",
+    "ok": true,
+    "count": 139,
+    "error": "",
+    "seconds": 0.3
+  },
+  {
+    "name": "notion",
+    "ok": true,
+    "count": 172,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "wealthsimple",
+    "ok": true,
+    "count": 21,
+    "error": "",
+    "seconds": 0.1
+  },
+  {
+    "name": "airwallex",
+    "ok": true,
+    "count": 526,
+    "error": "",
+    "seconds": 0.4
+  },
+  {
+    "name": "rho",
+    "ok": true,
+    "count": 48,
+    "error": "",
+    "seconds": 0.1
+  },
+  {
+    "name": "experian",
+    "ok": true,
+    "count": 418,
+    "error": "",
+    "seconds": 1.1
+  },
+  {
+    "name": "servicenow",
+    "ok": true,
+    "count": 2,
+    "error": "",
+    "seconds": 0.2
+  },
+  {
+    "name": "equinox",
+    "ok": true,
+    "count": 799,
+    "error": "",
+    "seconds": 1.6
+  },
+  {
+    "name": "jpmorgan",
+    "ok": true,
+    "count": 873,
+    "error": "",
+    "seconds": 11.1
+  }
+]

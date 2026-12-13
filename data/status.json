@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-12T05:58:42Z",
+  "run_time": "2026-12-13T04:43:23Z",
   "first_run_date": "2026-11-23",
-  "days_with_success": 18,
-  "open": 10951,
-  "new_today": 189,
-  "removed_today": 202,
+  "days_with_success": 19,
+  "open": 10937,
+  "new_today": 3,
+  "removed_today": 17,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 734
+      "count": 732
     },
     {
       "name": "robinhood",
@@ -19,7 +19,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 243
+      "count": 245
     },
     {
       "name": "affirm",
@@ -89,12 +89,12 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 553
+      "count": 551
     },
     {
       "name": "okta",
       "ok": true,
-      "count": 345
+      "count": 343
     },
     {
       "name": "mongodb",
@@ -119,12 +119,12 @@
     {
       "name": "payoneer",
       "ok": true,
-      "count": 94
+      "count": 93
     },
     {
       "name": "monzo",
       "ok": true,
-      "count": 66
+      "count": 65
     },
     {
       "name": "betterment",
@@ -239,7 +239,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 419
+      "count": 418
     },
     {
       "name": "servicenow",
@@ -254,7 +254,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 880
+      "count": 873
     }
   ]
 }

@@ -3765,6 +3765,7 @@ cloudflare:8383586,Hybrid,Hybrid,,,,,,,,automation:3
 cloudflare:8383781,Hybrid,Hybrid,,,378000,496000,USD,text,10,mna:2
 cloudflare:8384204,Hybrid,Hybrid,,,175000,210000,USD,text,,sql:1;stakeholders:1
 cloudflare:8384276,Hybrid,Hybrid,,,,,,,3,stakeholders:1
+cloudflare:8384330,Hybrid,Hybrid,,,122000,168000,USD,text,,automation:6;forecasting:3;audit:1;oracle:1;python:1;reconciliation:1;sql:1;stakeholders:1
 cloudflare:8384969,Hybrid,Hybrid,,,,,,,5,
 cloudflare:8385432,Hybrid,Hybrid,,,,,,,5,forecasting:8;mna:4;stakeholders:3;leadership:1;mba:1;presenting:1
 cloudflare:8385867,Hybrid,Hybrid,,,244000,290000,USD,text,7,stakeholders:1
@@ -4059,7 +4060,7 @@ coinbase:8180833,Remote - USA,Remote - USA,,,191250,225000,USD,listing,3,stakeho
 coinbase:8186586,Remote - USA,Remote - USA,,,166345,195700,USD,listing,5,automation:4;forecasting:4;stakeholders:3;crypto:1;looker:1;markets:1;sql:1
 coinbase:8187551,"Hybrid - New York, NY",Hybrid - New York,NY,,40,40,USD,listing,,crypto:4;presenting:2;markets:1
 coinbase:8193862,Remote - USA,Remote - USA,,,186065,218900,USD,listing,5,automation:2;markets:2;crypto:1;leadership:1
-coinbase:8198065,Remote - USA,Remote - USA,,,130900,154000,USD,listing,5,automation:2;crypto:1;markets:1;stakeholders:1
+coinbase:8198065,Remote - USA,Remote - USA,,,148835,175100,USD,listing,5,crypto:2;markets:1
 coinbase:8204243,Remote - USA,Remote - USA,,,218025,256500,USD,listing,8,reconciliation:3;stakeholders:3;accounting:2;audit:1;crypto:1;leadership:1;markets:1;sox:1
 coinbase:8204571,Remote - USA,Remote - USA,,,180370,212200,USD,listing,2,ml:3;crypto:1;markets:1;sql:1;valuation:1
 coinbase:8206668,Remote - UK,Remote - UK,,,122400,136000,GBP,listing,3,python:2;quant:2;sql:2;stakeholders:2;crypto:1;markets:1;presenting:1;statistics:1
@@ -4254,7 +4255,9 @@ coinbase:8464288,Remote - USA,Remote - USA,,,135320,159200,USD,listing,3,crypto:
 coinbase:8464961,Remote - USA,Remote - USA,,,152405,179300,USD,listing,2,automation:4;crypto:1;markets:1
 coinbase:8470451,Remote - USA,Remote - USA,,,113815,133900,USD,listing,5,crypto:2;markets:2;stakeholders:2;presenting:1
 coinbase:8474238,Remote - USA,Remote - USA,,,135320,159200,USD,listing,5,automation:3;crypto:1;markets:1;python:1
+coinbase:8477646,Remote - USA,Remote - USA,,,148835,175100,USD,listing,5,crypto:1;markets:1
 coinbase:8477722,Remote - USA,Remote - USA,,,95030,111800,USD,listing,2,crypto:2;automation:1;markets:1;reconciliation:1
+coinbase:8480111,Remote - USA,Remote - USA,,,148835,175100,USD,listing,5,crypto:1;markets:1
 crypto:01670d38-387b-4ff7-af1a-075adfde484a,Singapore,Singapore,,SG,,,,,3,crypto:18;mna:2;stakeholders:2;markets:1;powerpoint:1;presenting:1;pricing:1;valuation:1
 crypto:01d75a3c-8456-4013-b827-f5df9a317c36,"Chicago,IL",Chicago,IL,US,100000,165000,USD,listing,3,crypto:31;stakeholders:2;mna:1;presenting:1;risk:1;sox:1
 crypto:0293d15f-836c-4489-8def-f0946c19ba0d,Hong Kong,Hong Kong,,HK,,,,,5,crypto:16;mna:2;automation:1;modeling:1;python:1;quant:1;stakeholders:1
@@ -9357,7 +9360,7 @@ mongodb:7831454,"Cork, Ireland; Dublin, Ireland; Ireland",Cork,Ireland; Dublin,I
 mongodb:7861722,Seoul,Seoul,,,,,,,5,forecasting:1;leadership:1;presenting:1;sql:1;stakeholders:1
 mongodb:7870623,Bengaluru,Bengaluru,,,,,,,5,forecasting:3;stakeholders:2;mna:1
 mongodb:7870848,New York City,New York City,,,101000,273000,USD,listing,,
-mongodb:7870876,Austin; New York City; United States,Austin; New York City; United States,,,101000,273000,USD,listing,5,leadership:1
+mongodb:7870876,Austin; New York City; United States,Austin; New York City; United States,,,126000,248000,USD,listing,5,leadership:1
 mongodb:7887608,Berlin; Frankfurt; Munich; Stuttgart,Berlin; Frankfurt; Munich; Stuttgart,,,,,,,8,mna:2
 mongodb:7891161,Palo Alto,Palo Alto,,,126000,248000,USD,listing,,ml:2
 mongodb:7909429,Palo Alto,Palo Alto,,,151000,297000,USD,listing,15,netsuite:22;tax:13;automation:9;treasury:9;accounting:6;fpa:6;forecasting:5;stakeholders:5;audit:4;sox:4;leadership:3;cpa:2;gaap:2;oracle:2;reconciliation:2;sql:2;warehouse:2;budgeting:1;looker:1;powerbi:1;risk:1;sap:1;tableau:1
