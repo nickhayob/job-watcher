@@ -612,6 +612,7 @@
 ],
 "Chicago, Atlanta, US-Remote, Toro": null,
 "Chicago, Austin": null,
+"Chicago, Greenwich, New York": null,
 "Chicago, IL": [
 41.85,
 -87.65
@@ -1070,6 +1071,7 @@
 29.763,
 -95.363
 ],
+"Houston or New York": null,
 "Houston, TX": [
 29.763,
 -95.363
@@ -1658,7 +1660,9 @@
 "New York City, New York; San Francisco, California; Seattle, Washington; United States": null,
 "New York City; Seattle; United States": null,
 "New York City; United States": null,
+"New York or Houston": null,
 "New York, Chicago, Seattle, San Francisco": null,
+"New York, Greenwich": null,
 "New York, NEW YORK, US": [
 40.714,
 -74.006
@@ -1778,6 +1782,10 @@
 -1.15
 ],
 "OH, United States": null,
+"Ohio": [
+41.558,
+-89.461
+],
 "Omaha, NE": [
 41.256,
 -95.94
@@ -2375,6 +2383,8 @@
 1.29,
 103.85
 ],
+"Singapore | Hong Kong": null,
+"Singapore | London": null,
 "Singapore, SG": [
 1.29,
 103.85
@@ -2833,6 +2843,10 @@
 "Zürich, Switzerland": [
 47.367,
 8.55
+],
+"chicago": [
+41.85,
+-87.65
 ],
 "na": [
 0.821,
