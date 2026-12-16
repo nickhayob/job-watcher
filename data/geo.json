@@ -47,6 +47,7 @@
 4.89
 ],
 "Amsterdam, The Netherlands; Dublin, Ireland": null,
+"Amsterdam, The Netherlands; Dublin, Ireland; London, United Kingdom": null,
 "Amsterdam, The Netherlands; Germany, Remote; London, United Kingdom; Paris, France; United Kingdom, Remote": null,
 "Amsterdam; Chicago": null,
 "Amsterdam; Chicago; New York": null,
@@ -54,6 +55,10 @@
 "Amsterdam; Madrid": null,
 "Amsterdam; San Francisco": null,
 "Anaheim, CA": [
+33.835,
+-117.915
+],
+"Anaheim, CA, US": [
 33.835,
 -117.915
 ],
@@ -68,6 +73,10 @@
 "Ardmore, PA, US": [
 40.007,
 -75.285
+],
+"Argentina": [
+-34.0,
+-64.0
 ],
 "Arizona": [
 15.633,
@@ -93,8 +102,12 @@
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, Ontario - Remote": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; Phoenix, AZ - Hybrid": null,
+"Atlanta, GA - Hybrid; Scottsdale, AZ - Hybrid": null,
+"Atlanta, GA - Remote; Burlingame, CA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, Ontario - Remote": null,
 "Atlanta, GA - Remote; Denver, CO - Hybrid": null,
+"Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid": null,
 "Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
+"Atlanta, GA - Remote; Denver, CO - Hybrid; San Francisco, CA - Hybrid": null,
 "Atlanta, GA, United States of America": [
 33.749,
 -84.388
@@ -123,6 +136,7 @@
 33.749,
 -84.388
 ],
+"Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington": null,
 "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin": null,
 "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Indiana; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.": null,
 "Atlanta, Georgia; Central - United States; Remote - North Carolina; West Coast - United States": null,
@@ -136,6 +150,7 @@
 45.005,
 -84.144
 ],
+"Atlanta; Florida; North Carolina; South Carolina; Tennessee": null,
 "Atlanta; United States (Remote)": null,
 "Auckland, Auckland, New Zealand": [
 -36.849,
@@ -197,6 +212,9 @@
 "Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C.": null,
 "Austin; Boston": null,
 "Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC": null,
+"Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC": null,
+"Austin; Boston; Chicago; Miami; New York City; Philadelphia; Pittsburgh; Raleigh; United States; Washington DC": null,
+"Austin; Chicago; New York City; Palo Alto; San Francisco": null,
 "Austin; New York City; Palo Alto": null,
 "Austin; New York City; Palo Alto; San Francisco": null,
 "Austin; New York City; United States": null,
@@ -338,6 +356,7 @@
 38.826,
 -77.01
 ],
+"Bellevue, Washington; Denver, Colorado; Seattle, Washington; Washington, D.C.": null,
 "Bellevue, Washington; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington": [
 47.61,
 -122.201
@@ -397,6 +416,7 @@
 52.524,
 13.411
 ],
+"Berlin; Frankfurt": null,
 "Berlin; Frankfurt; Munich": null,
 "Berlin; Munich": null,
 "Bethesda, MD, US": [
@@ -428,6 +448,7 @@
 -26.919,
 -49.066
 ],
+"Bogotá, Bogotá, CO": null,
 "Bogotá, CO": null,
 "Bogotá, Colombia": [
 4.61,
@@ -441,6 +462,7 @@
 42.358,
 -71.06
 ],
+"Boston, MA - Remote; Denver, CO - Hybrid; Los Angeles, CA - Remote; New York, NY - Hybrid; San Diego, CA - Remote; San Francisco, CA - Hybrid; Seattle, WA - Remote; Washington, DC - Remote": null,
 "Boston, MA, US": [
 42.358,
 -71.06
@@ -498,6 +520,11 @@
 42.358,
 -71.06
 ],
+"Boston, NY, US": [
+42.629,
+-78.738
+],
+"Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC": null,
 "Brazil": [
 -10.0,
 -55.0
@@ -557,6 +584,15 @@
 "CA - San Francisco; NY - New York City": null,
 "CA - San Francisco; NY - New York City; WA - Seattle": null,
 "CA - San Francisco; WA - Seattle": null,
+"CA - San Francisco; WA - Seattle; UT - Cottonwood Heights": null,
+"Calabasas, CA, US": [
+34.158,
+-118.638
+],
+"Calgary, AB, Canada": [
+51.05,
+-114.085
+],
 "Calgary, Canada; Montréal, Canada; Toronto, Canada": [
 51.05,
 -114.085
@@ -620,6 +656,7 @@
 13.088,
 80.278
 ],
+"Chennai, Tamlinadu, IN": null,
 "Chicago": [
 41.85,
 -87.65
@@ -709,6 +746,10 @@
 ],
 "Ciudad Autónoma de Buenos Aires, Argentina": null,
 "Ciudad De Mexico, Mexico": null,
+"Cleveland, OH, United States": [
+41.499,
+-81.695
+],
 "Colombia, Remote": null,
 "Colorado, USA, Remote": null,
 "Columbus, OH, United States": [
@@ -754,6 +795,10 @@
 2.923,
 101.657
 ],
+"Cyberjaya, Selangor Darul Ehsan, MY": [
+2.923,
+101.657
+],
 "Cyberjaya, Selangor, MY": [
 2.923,
 101.657
@@ -788,10 +833,12 @@
 32.783,
 -96.807
 ],
+"Dallas-Fort Worth": null,
 "Darien, CT, US": [
 41.079,
 -73.469
 ],
+"Delhi, IN": null,
 "Delhi, India": [
 28.652,
 77.231
@@ -808,7 +855,11 @@
 "Denver, CO - Hybrid": null,
 "Denver, CO - Hybrid; New York, NY - Hybrid": null,
 "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid": null,
+"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid": null,
+"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid": null,
 "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
+"Denver, CO - Hybrid; San Francisco, CA - Hybrid": null,
+"Denver, CO - Hybrid; San Francisco, CA - Hybrid; Seattle, WA - Remote": null,
 "Denver, CO, United States of America": [
 39.739,
 -104.985
@@ -839,6 +890,10 @@
 -104.985
 ],
 "Denver, Colorado, USA; San Francisco, California, USA": [
+39.739,
+-104.985
+],
+"Denver, Colorado, USA; Sao Paulo, Brazil": [
 39.739,
 -104.985
 ],
@@ -905,7 +960,9 @@
 "Dublin, Ireland; Paris, France": null,
 "Dublin, London": null,
 "Dublin/London": null,
+"Dublin; Ireland": null,
 "Düsseldorf, DE": null,
+"Düsseldorf, NRW, DE": null,
 "EDINBURGH, MIDLOTHIAN, United Kingdom": [
 55.952,
 -3.196
@@ -934,15 +991,27 @@
 "Florida, USA, Remote": null,
 "Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote": null,
 "Florida, USA, Remote; North Carolina, USA, Remote": null,
+"Fort Worth, TX, United States": [
+32.725,
+-97.321
+],
 "France": [
 46.0,
 2.0
 ],
 "France, Remote; Spain, Remote; The Netherlands, Remote": null,
+"Frankfurt": [
+50.116,
+8.684
+],
 "Frankfurt a. Main, Germany": null,
 "Frankfurt am Main, DE": null,
 "Frankfurt am Main, HESSEN, DE": null,
 "Frankfurt, DE": null,
+"Franklin, TN, US": [
+35.925,
+-86.869
+],
 "Frisco, TX": [
 33.151,
 -96.824
@@ -971,6 +1040,10 @@
 ],
 "Germany, Remote": null,
 "Germany; Munich, Germany": null,
+"Gilroy, CA": [
+37.006,
+-121.568
+],
 "Glattbrugg, CH": [
 47.431,
 8.563
@@ -1045,6 +1118,10 @@
 28.763,
 -81.372
 ],
+"Heredia, CR": [
+9.999,
+-84.116
+],
 "Heredia, Costa Rica": [
 9.999,
 -84.116
@@ -1072,6 +1149,10 @@
 "Ho Chi Minh City, Vietnam, Vietnam": [
 10.823,
 106.63
+],
+"Hoboken, NJ, US": [
+40.744,
+-74.032
 ],
 "Hong Kong": [
 22.278,
@@ -1134,6 +1215,10 @@
 "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote": null,
 "Illinois, USA, Remote; Texas, USA, Remote": null,
 "Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote": null,
+"Illinois, United States": [
+38.287,
+-90.38
+],
 "Illinois; Massachusetts; New Jersey; New York": null,
 "Illinois; Massachusetts; New York; Texas": null,
 "In-Office": null,
@@ -1141,6 +1226,7 @@
 22.0,
 79.0
 ],
+"Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote": null,
 "Indianapolis, IN, United States of America": [
 39.768,
 -86.158
@@ -1192,6 +1278,7 @@
 40.728,
 -74.078
 ],
+"Kalang Avenue, Singapore, SG": null,
 "Kirkland, Washington, US": [
 47.681,
 -122.209
@@ -1203,6 +1290,11 @@
 "Korea": [
 6.825,
 -6.648
+],
+"Kowloon, Hong Kong": null,
+"Kuala Lumpur, KUALA LUMPUR, MY": [
+3.141,
+101.687
 ],
 "Kuala Lumpur, MY": [
 3.141,
@@ -1220,6 +1312,14 @@
 "Kyiv, Ukraine": [
 50.455,
 30.524
+],
+"København, DK": [
+55.651,
+12.598
+],
+"LEEDS, WEST YORKSHIRE, United Kingdom": [
+53.796,
+-1.548
 ],
 "LOCATION": [
 33.327,
@@ -1322,6 +1422,10 @@
 45.515,
 -73.468
 ],
+"Los Angeles": [
+34.052,
+-118.244
+],
 "Los Angeles, CA": [
 34.052,
 -118.244
@@ -1362,11 +1466,27 @@
 49.75,
 6.167
 ],
+"Lysaker, NO": [
+59.91,
+10.635
+],
+"MANCHESTER, LANCASHIRE, United Kingdom": [
+53.481,
+-2.237
+],
 "Madrid": [
 40.416,
 -3.703
 ],
 "Madrid, ES": [
+40.416,
+-3.703
+],
+"Madrid, MD, ES": [
+40.416,
+-3.703
+],
+"Madrid, Madrid, Spain": [
 40.416,
 -3.703
 ],
@@ -1392,6 +1512,10 @@
 53.481,
 -2.237
 ],
+"Manchester, NH, United States": [
+42.996,
+-71.455
+],
 "Manila, Philippines": [
 14.604,
 120.982
@@ -1399,6 +1523,10 @@
 "Manila, Philippines, Philippines": [
 14.604,
 120.982
+],
+"Marin City, CA, US": [
+37.869,
+-122.509
 ],
 "Marina del Rey, CA, US": [
 33.982,
@@ -1408,6 +1536,7 @@
 "Maryland, USA, Remote; Virginia, USA, Remote": null,
 "Maryland; Virginia; Washington, D.C.": null,
 "Maryland; Washington, DC": null,
+"Massachusetts Remote": null,
 "Massachusetts; New Jersey; New York; North Carolina; Pennsylvania": null,
 "McAllen, TX": [
 26.203,
@@ -1489,7 +1618,9 @@
 "Miami, San Francisco": null,
 "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote": null,
 "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote": null,
+"Mid Valley City, Lingkaran Syed Putra, KUALA LUMPUR, MY": null,
 "Mid Valley City, Lingkaran Syed Putra,, KUALA LUMPUR, MY": null,
+"Mid Valley, KUALA LUMPUR, MY": null,
 "Milan": [
 45.464,
 9.19
@@ -1501,6 +1632,18 @@
 "Milan, Italy": [
 45.464,
 9.19
+],
+"Milano, Lombardia, IT": [
+42.782,
+12.598
+],
+"Minneapolis": [
+44.98,
+-93.264
+],
+"Minneapolis, MN, United States": [
+44.98,
+-93.264
 ],
 "Minneapolis, Minnesota, US": [
 44.98,
@@ -1621,12 +1764,21 @@
 -86.784
 ],
 "Nashville, Tennessee, United States, Remote": null,
+"National Capital Region, Philippines": null,
 "New Jersey": [
 10.233,
 -61.633
 ],
 "New Jersey; New York City, New York; Remote - New York": null,
 "New Jersey; New York; Remote - Georgia; Remote - New York; Remote - Texas": null,
+"New Orleans, LA": [
+29.955,
+-90.075
+],
+"New Plymouth, Taranaki Region, NZ": [
+-39.067,
+174.083
+],
 "New York": [
 40.714,
 -74.006
@@ -1774,6 +1926,10 @@
 33.619,
 -117.929
 ],
+"Newport Beach, CALIFORNIA, US": [
+33.619,
+-117.929
+],
 "Newton, MA, US": [
 42.337,
 -71.209
@@ -1798,6 +1954,10 @@
 "Northeast - United States; Southeast - United States": null,
 "Northeast - United States; Southeast - United States; United States": null,
 "Northeast - United States; Southwest - United States": null,
+"Nottingham, England, GB": [
+52.954,
+-1.15
+],
 "Nottingham, GB": [
 52.954,
 -1.15
@@ -1851,6 +2011,10 @@
 26.706,
 -80.036
 ],
+"Palm Beach, FL, United States": [
+26.706,
+-80.036
+],
 "Palo Alto": [
 37.442,
 -122.143
@@ -1869,6 +2033,10 @@
 -122.143
 ],
 "Palo Alto; San Francisco": null,
+"Palos Verdes Estates, CA, US": [
+33.801,
+-118.392
+],
 "Paramus, NJ, US": [
 40.945,
 -74.075
@@ -1893,6 +2061,18 @@
 34.148,
 -118.145
 ],
+"Pasadena, CA, United States": [
+34.148,
+-118.145
+],
+"Pasadena, MD, United States": [
+39.119,
+-76.571
+],
+"Pensacola, FL": [
+30.421,
+-87.217
+],
 "Petah Tikva, IL": null,
 "Philadelphia, PA": [
 39.952,
@@ -1911,6 +2091,10 @@
 -75.164
 ],
 "Phoenix": [
+33.448,
+-112.074
+],
+"Phoenix, AZ, United States": [
 33.448,
 -112.074
 ],
@@ -1955,6 +2139,10 @@
 "Pune (M.H)": null,
 "Pune (MH)": null,
 "Pune, M.H": null,
+"Pune, Maharashtra, IN": [
+18.52,
+73.855
+],
 "Queensland, Australia": [
 -21.483,
 149.933
@@ -1984,6 +2172,7 @@
 "Remote - Australia": null,
 "Remote - Bangalore, India": null,
 "Remote - Bengaluru, India": null,
+"Remote - Bermuda": null,
 "Remote - Brazil": null,
 "Remote - Brazil; Sao Paulo, Brazil": null,
 "Remote - California": null,
@@ -1992,6 +2181,7 @@
 "Remote - California; Remote - New York; San Francisco, California": null,
 "Remote - California; San Francisco, California": null,
 "Remote - California; San Francisco, California; USCA": null,
+"Remote - California; United States": null,
 "Remote - Canada": null,
 "Remote - China": null,
 "Remote - Colorado": null,
@@ -2045,6 +2235,7 @@
 "Remote, US": null,
 "Remote, USA": null,
 "Remote, United States": null,
+"Remote- US": null,
 "Remote- USA": null,
 "Remote-Friendly (Travel Required) | Canada": null,
 "Remote-Friendly (Travel Required) | San Francisco, CA": null,
@@ -2078,6 +2269,14 @@
 33.788,
 -118.358
 ],
+"Rolling Hills, CA, US": [
+33.757,
+-118.358
+],
+"Rome, IT": [
+41.892,
+12.511
+],
 "Rome, Italy": [
 41.892,
 12.511
@@ -2085,6 +2284,10 @@
 "Roslyn, NY, US": [
 40.8,
 -73.651
+],
+"Rossford, OH, United States": [
+41.61,
+-83.564
 ],
 "Rye Brook, NY, US": [
 41.019,
@@ -2101,6 +2304,7 @@
 "SF, NYC, Seattle, Remote": null,
 "SF, SEA, NY, Remote-US": null,
 "SF, SEA, NYC, CHI": null,
+"SP, Brazil": null,
 "STOCKHOLM, STOCKHOLM, Sweden": [
 59.329,
 18.069
@@ -2115,6 +2319,14 @@
 ],
 "Saint Julian's, Malta": null,
 "Saint Louis, MO, United States of America": null,
+"Salt Lake City, UT": [
+40.761,
+-111.891
+],
+"Salt Lake City, UT, United States": [
+40.761,
+-111.891
+],
 "Salt Lake City, UT, United States of America": [
 40.761,
 -111.891
@@ -2122,6 +2334,10 @@
 "Salt Lake City, Utah, United States": [
 40.761,
 -111.891
+],
+"San Antonio, TX": [
+29.424,
+-98.494
 ],
 "San Antonio, TX, United States": [
 29.424,
@@ -2132,6 +2348,10 @@
 -117.165
 ],
 "San Diego, CA, US": [
+32.716,
+-117.165
+],
+"San Diego, CA, United States": [
 32.716,
 -117.165
 ],
@@ -2152,6 +2372,7 @@
 37.775,
 -122.419
 ],
+"San Francisco Bay Area, CA": null,
 "San Francisco Or New York": null,
 "San Francisco de Heredia, CR": null,
 "San Francisco or Seattle": null,
@@ -2289,6 +2510,14 @@
 -33.457,
 -70.648
 ],
+"Santiago, Region Metropolitana de Santiago, Chile": [
+-33.457,
+-70.648
+],
+"Santiago, SANTIAGO, CL": [
+-33.457,
+-70.648
+],
 "Sao Jose dos Campos": [
 -23.179,
 -45.887
@@ -2359,6 +2588,10 @@
 -122.332
 ],
 "Seattle, Washington; Denver, CO": null,
+"Selangor, MY": [
+3.35,
+101.25
+],
 "Seoul": [
 37.566,
 126.978
@@ -2452,6 +2685,10 @@
 42.698,
 23.324
 ],
+"South Beach, FL, US": [
+27.591,
+-80.344
+],
 "South Carolina, United States": [
 34.925,
 -85.268
@@ -2507,7 +2744,15 @@
 59.329,
 18.069
 ],
+"Studio City, CA, US": [
+34.149,
+-118.396
+],
 "Summit, NJ, US": [
+40.716,
+-74.365
+],
+"Summit, NJ, United States": [
 40.716,
 -74.365
 ],
@@ -2518,6 +2763,10 @@
 "Sweden": [
 62.0,
 15.0
+],
+"Switzerland": [
+47.0,
+8.014
 ],
 "Sydney": [
 -33.868,
@@ -2554,11 +2803,19 @@
 -33.868,
 151.207
 ],
+"Syracuse, NY": [
+43.048,
+-76.147
+],
 "São Carlos, BR": [
 -22.017,
 -47.891
 ],
 "São Carlos, SP, BR": [
+-22.017,
+-47.891
+],
+"São Carlos, SÃO PAULO, BR": [
 -22.017,
 -47.891
 ],
@@ -2575,6 +2832,10 @@
 -46.636
 ],
 "São Paulo, SP, BR": [
+-23.547,
+-46.636
+],
+"São Paulo, SÃO PAULO, BR": [
 -23.547,
 -46.636
 ],
@@ -2635,6 +2896,10 @@
 "Texas, USA, Remote": null,
 "Thailand, Remote": null,
 "The Netherlands, Remote": null,
+"Thousand Oaks, CA, US": [
+34.171,
+-118.838
+],
 "Tokyo": [
 35.69,
 139.692
@@ -2734,6 +2999,10 @@
 39.76,
 -98.5
 ],
+"Van Buren, AR, US": [
+35.437,
+-94.348
+],
 "Vancouver, BC, CA": null,
 "Vancouver, British Columbia, Canada": [
 49.25,
@@ -2804,6 +3073,10 @@
 38.895,
 -77.036
 ],
+"Washington, DC, United States": [
+38.895,
+-77.036
+],
 "Washington, DC, United States of America": [
 38.895,
 -77.036
@@ -2843,15 +3116,27 @@
 32.991,
 -97.195
 ],
+"Westport, CT, US": [
+41.141,
+-73.358
+],
 "Westwood, CA, US": [
 40.306,
 -121.006
+],
+"White Plains, NY, US": [
+41.034,
+-73.763
 ],
 "Wichita, KS": [
 37.692,
 -97.338
 ],
 "Wien, AT": [
+48.508,
+14.723
+],
+"Wien, Wien, AT": [
 48.508,
 14.723
 ],
@@ -2862,6 +3147,10 @@
 "Woodbury, NY, US": [
 40.826,
 -73.468
+],
+"Yorkville, CA, US": [
+38.898,
+-123.214
 ],
 "Zurich": [
 47.367,
