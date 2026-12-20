@@ -325,6 +325,7 @@ adyen:8469297,London,London,,,,,,,,stakeholders:2
 adyen:8470396,New York,New York,,,145000,195000,USD,text,5,stakeholders:6
 adyen:8471167,Amsterdam,Amsterdam,,,,,,,8,reconciliation:1;stakeholders:1
 adyen:8471454,Chicago,Chicago,,,,,,,,stakeholders:2;mna:1
+adyen:8474169,Chicago,Chicago,,,180000,243000,USD,text,,pricing:8;automation:7;reconciliation:2;treasury:1
 adyen:8474396,Chicago,Chicago,,,125000,170000,USD,text,5,leadership:2;stakeholders:2;risk:1
 adyen:8476636,Amsterdam,Amsterdam,,,,,,,8,stakeholders:3;mna:1
 affirm:7663434003,Remote US,Remote US,,,195000,255000,USD,text,4,stakeholders:3;python:1;sql:1
@@ -926,6 +927,7 @@ airbnb:8501812,"Paris, France",Paris,France,,48000,56000,EUR,listing,2,presentin
 airbnb:8501993,"Sao Paulo, Brazil",Sao Paulo,Brazil,,14000,17500,BRL,listing,2,stakeholders:3;presenting:1;quant:1
 airbnb:8502033,"Mexico City, Mexico",Mexico City,Mexico,,60000,75000,MXN,listing,2,stakeholders:5;presenting:1;quant:1;tax:1
 airbnb:8502065,Mexico,Mexico,,,60000,75000,MXN,listing,2,stakeholders:3;presenting:1;quant:1
+airbnb:8505589,"Tokyo, Japan",Tokyo,Japan,,,,,,10,stakeholders:11;budgeting:2
 airwallex:0014706e-279e-4a19-8d55-7dd5cdacc51b,"Shenzhen, Shenzhen, China",Shenzhen,Shenzhen,China,,,,,,presenting:1;tax:1
 airwallex:0041178d-9b99-4c6e-9ad0-d8399d77559f,"London, London, United Kingdom",London,London,United Kingdom,,,,,7,stakeholders:4;portfolio:1;pricing:1
 airwallex:0045fa10-c1a6-4e00-84c5-80e762ffb380,US - Remote,US - Remote,,United States,114000,185000,USD,listing,,stakeholders:5;leadership:1;risk:1
@@ -2495,6 +2497,7 @@ anthropic:5514560008,"San Francisco, CA",San Francisco,CA,,210000,260000,USD,lis
 anthropic:5515203008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,240000,380000,USD,listing,,presenting:1;python:1
 anthropic:5515271008,"Washington, DC",Washington,DC,,485000,625000,USD,listing,,automation:1;leadership:1;ml:1;presenting:1
 anthropic:5515668008,"San Francisco, CA",San Francisco,CA,,405000,485000,USD,listing,,ml:1;presenting:1
+anthropic:5515771008,"San Francisco, CA",San Francisco,CA,,210000,270000,USD,listing,8,sox:4;warehouse:4;audit:3;automation:3;sql:2;accounting:1;presenting:1;python:1;reconciliation:1
 aqr:7013706,"Greenwich, CT",Greenwich,CT,,225000,245000,USD,text,4,quant:8;statistics:2;excel:1;markets:1;portfolio:1;python:1;risk:1
 aqr:7475431,"Greenwich, CT",Greenwich,CT,,200000,215000,USD,text,,tax:8;portfolio:1
 aqr:7475434,"Greenwich, CT",Greenwich,CT,,85000,100000,USD,text,5,portfolio:1

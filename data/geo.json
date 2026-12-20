@@ -122,6 +122,10 @@
 33.749,
 -84.388
 ],
+"Atlanta, GA; Chicago, IL": [
+40.259,
+-89.233
+],
 "Atlanta, GEORGIA, US": [
 33.749,
 -84.388
@@ -457,6 +461,7 @@
 52.524,
 13.411
 ],
+"Berlin and Munich": null,
 "Berlin, Berlin, Germany": [
 52.524,
 13.411
@@ -655,6 +660,8 @@
 "CA - San Francisco; WA - Seattle": null,
 "CA - San Francisco; WA - Seattle; NY - New York City": null,
 "CA - San Francisco; WA - Seattle; UT - Cottonwood Heights": null,
+"CA-Toronto; CA-Remote": null,
+"CDMX": null,
 "Calabasas, CA, US": [
 34.158,
 -118.638
@@ -749,6 +756,8 @@
 41.85,
 -87.65
 ],
+"Chicago, Atlanta, Remote": null,
+"Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro": null,
 "Chicago, Atlanta, US-Remote, Toro": null,
 "Chicago, Austin": null,
 "Chicago, Greenwich, New York": null,
@@ -785,6 +794,7 @@
 -87.65
 ],
 "Chicago, IL; Atlanta, GA": null,
+"Chicago, IL; Atlanta, GA; Toronto, Canada": null,
 "Chicago, IL; Clearwater, FL; Westlake, TX": null,
 "Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY": null,
 "Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX": null,
@@ -844,6 +854,9 @@
 "Chicago, New York City, London": null,
 "Chicago, New York, Seattle": null,
 "Chicago, Remote": null,
+"Chicago, San Francisco, New York": null,
+"Chicago, Seattle, NYC, San Francisco, Remote": null,
+"Chicago, Toronto": null,
 "Chicago, US-Remote": null,
 "Chicago,IL": [
 41.85,
@@ -1110,6 +1123,8 @@
 53.333,
 -6.249
 ],
+"Dublin OR Paris": null,
+"Dublin or Germany (Berlin or Remote)": null,
 "Dublin, IE": [
 53.333,
 -6.249
@@ -1127,6 +1142,7 @@
 "Dublin, Ireland; London, United Kingdom": null,
 "Dublin, Ireland; Paris, France": null,
 "Dublin, London": null,
+"Dublin, London, Paris, Berlin, Sweden (Remote)": null,
 "Dublin/London": null,
 "Dublin; Dublin, Ireland": null,
 "Dublin; Ireland": null,
@@ -1460,6 +1476,10 @@
 34.75
 ],
 "Israel, Remote": null,
+"Istanbul": [
+41.014,
+28.95
+],
 "Istanbul, Türkiye": null,
 "Italy, Remote": null,
 "Jacksonville, FL": [
@@ -1486,6 +1506,7 @@
 35.685,
 139.753
 ],
+"Japan, Tokyo": null,
 "Jersey City, NJ, United States": [
 40.728,
 -74.078
@@ -1596,7 +1617,9 @@
 -0.126
 ],
 "London OR Dublin": null,
+"London or Dublin": null,
 "London, Dublin": null,
+"London, Dublin, UK-Remote": null,
 "London, ENGLAND, GB": [
 51.509,
 -0.126
@@ -1715,6 +1738,7 @@
 40.416,
 -3.703
 ],
+"Madrid, Barcelona": null,
 "Madrid, ES": [
 40.416,
 -3.703
@@ -2009,6 +2033,9 @@
 ],
 "NYC, Chicago, Seattle, San Francisco": null,
 "NYC, SF": null,
+"NYC, San Francisco, Chicago, Seattle, Atlanta": null,
+"NYC, Sea, SF, Tor": null,
+"NYC, Seattle, SF, Remote": null,
 "NYC-Privy": null,
 "Nashville": [
 36.166,
@@ -2061,6 +2088,7 @@
 40.714,
 -74.006
 ],
+"New York City - NY; San Francisco - CA": null,
 "New York City, NY": [
 40.714,
 -74.006
@@ -2108,12 +2136,15 @@
 "New York City, New York; San Francisco, California": null,
 "New York City, New York; San Francisco, California; Seattle, Washington": null,
 "New York City, New York; San Francisco, California; Seattle, Washington; United States": null,
+"New York City, San Francisco, Seattle": null,
+"New York City, Toronto, Chicago, EMEA, or Remote": null,
 "New York City; Palo Alto": null,
 "New York City; Palo Alto; San Francisco; Seattle; United States": null,
 "New York City; Palo Alto; United States": null,
 "New York City; San Francisco": null,
 "New York City; Seattle; United States": null,
 "New York City; United States": null,
+"New York Privy HQ": null,
 "New York or Houston": null,
 "New York | Stamford | West Palm Beach / Miami": null,
 "New York, Chicago, Seattle, San Francisco": null,
@@ -2151,12 +2182,14 @@
 40.714,
 -74.006
 ],
+"New York, NY; Chicago, IL": null,
 "New York, NY; Chicago, IL or San Francisco, CA": null,
 "New York, NY; Hamilton, NJ": null,
 "New York, NY; San Francisco, CA": null,
 "New York, NY; San Francisco, CA; Seattle, WA": null,
 "New York, NY; San Francisco, CA; Seattle, WA; Chicago, IL": null,
 "New York, NY; Santa Clara, CA; Seattle, WA": null,
+"New York, NY; Seattle, WA; San Francisco, CA; Chicago, IL; Atlanta, GA": null,
 "New York, NY; Stamford, CT": null,
 "New York, NY; Washington, DC": null,
 "New York, New York": [
@@ -2164,6 +2197,7 @@
 -74.006
 ],
 "New York, New York - Stamford, Connecticut": null,
+"New York, New York, Chicago, Atlanta, San Fransisco, US Remote": null,
 "New York, New York, US": [
 40.714,
 -74.006
@@ -2196,6 +2230,9 @@
 40.714,
 -74.006
 ],
+"New York, San Francisco, Chicago, Seattle": null,
+"New York, San Francisco, Seattle, Chicago": null,
+"New York, San Francisco, Seattle, Remote": null,
 "New York, Seattle": null,
 "New York, Seattle, South San Francisco HQ": null,
 "New York, US": [
@@ -2203,6 +2240,7 @@
 -74.006
 ],
 "New York, US - Remote (East Coast), Toronto": null,
+"New York, US, Canada, Remote": null,
 "New York, USA, Remote": null,
 "New York; Plano, Texas; San Francisco, California; Seattle, Washington": null,
 "New York; San Francisco": null,
@@ -2543,6 +2581,7 @@
 "Remote USA": null,
 "Remote United States": null,
 "Remote in the US": null,
+"Remote in the US, Chicago, Toronto": null,
 "Remote, California, United States": null,
 "Remote, Canada": null,
 "Remote, Poland": null,
@@ -2564,6 +2603,7 @@
 "Remote-Friendly, United States; San Francisco, CA | New York City, NY | Washington, DC": null,
 "Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "Remote-USA": null,
+"Remote/Hybrid": null,
 "Reykjavík, Reykjavík, Iceland": [
 64.135,
 -21.895
@@ -2621,17 +2661,27 @@
 47.606,
 -122.332
 ],
+"SEA, NYC": null,
 "SEA, SF, NY, Toronto": null,
+"SEA, SF, NYC": null,
 "SEA, SF, NYC, CHI": null,
+"SEA, San Francisco": null,
 "SF": null,
+"SF, NY, Remote": null,
 "SF, NY, SEA, Remote-US": null,
 "SF, NYC": null,
+"SF, NYC, CHI, ATL, SEA": null,
 "SF, NYC, CHI, US-Remote": null,
+"SF, NYC, SEA, CHI": null,
 "SF, NYC, Seattle, Remote": null,
 "SF, NYC, remote": null,
 "SF, SEA, NY, Remote-US": null,
+"SF, SEA, NYC": null,
 "SF, SEA, NYC, CHI": null,
+"SF, SEA, NYC, CHI, ATL": null,
+"SF-HQ, Chicago, New York, US-Remote": null,
 "SP, Brazil": null,
+"SSF, Seattle, NYC, Chicago, Toronto": null,
 "STOCKHOLM, STOCKHOLM, Sweden": [
 59.329,
 18.069
@@ -2722,6 +2772,10 @@
 "San Francisco, CA | Seattle, WA": null,
 "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "San Francisco, CA | Washington, DC": null,
+"San Francisco, CA, Chicago, IL, New York, NY": [
+37.775,
+-122.419
+],
 "San Francisco, CA, New York City, NY": [
 37.775,
 -122.419
@@ -2755,7 +2809,9 @@
 -122.419
 ],
 "San Francisco, CA; Chicago, IL & New York, NY": null,
+"San Francisco, CA; Chicago, IL; Seattle, WA; New York, NY": null,
 "San Francisco, CA; New York City, NY": null,
+"San Francisco, CA; New York City, NY; Seattle - WA; Cottonwood Heights - UT": null,
 "San Francisco, CA; New York, NY": null,
 "San Francisco, CA; New York, NY; Sandy, UT; Seattle, WA; Hamilton, NJ; Dallas, TX": null,
 "San Francisco, CA; New York, NY; Seattle, WA": null,
@@ -2785,20 +2841,35 @@
 "San Francisco, California; United States; West Coast - United States": null,
 "San Francisco, Chicago, New York City or Seattle": null,
 "San Francisco, NYC": null,
+"San Francisco, NYC, Seattle": null,
+"San Francisco, NYC, Seattle, Chicago, Remote": null,
 "San Francisco, New York": null,
 "San Francisco, New York City, Chicago, Seattle": null,
 "San Francisco, New York City, Seattle": null,
+"San Francisco, New York City, Seattle, Chicago, US-Remote": null,
 "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US": null,
 "San Francisco, New York, Seattle, Chicago, Remote, Toronto": null,
+"San Francisco, New-York, Seattle": null,
 "San Francisco, Seattle": null,
+"San Francisco, Seattle or NYC": null,
+"San Francisco, Seattle, Chicago or Remote": null,
 "San Francisco, Seattle, New York": null,
 "San Francisco, Seattle, New York City": null,
 "San Francisco, Seattle, New York, Chicago, Atlanta, Remote": null,
+"San Francisco, Seattle, New York, Chicago, Atlanta, Remote in the US": null,
 "San Francisco, Seattle, New York, Chicago, Remote in the US": null,
+"San Francisco, Seattle, New York, US - Remote": null,
+"San Francisco, Seattle, New York, US-Remote": null,
+"San Francisco, Seattle, Remote": null,
+"San Francisco, Seattle, US-Remote": null,
 "San Francisco, United States": [
 37.775,
 -122.419
 ],
+"San Francisco; Chicago": null,
+"San Francisco; New York": null,
+"San Francisco; New York City; Seattle": null,
+"San Francsico": null,
 "San Fransisco, California, USA": [
 37.775,
 -122.419
@@ -2899,10 +2970,14 @@
 ],
 "Seattle or San Francisco": null,
 "Seattle, New-York, San Francisco": null,
+"Seattle, San Francisco": null,
+"Seattle, San Francisco, Chicago,": null,
 "Seattle, San Francisco, Chicago, New York, Remote": null,
 "Seattle, San Francisco, New York": null,
+"Seattle, San Francisco, New York, Chicago": null,
 "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada": null,
 "Seattle, San Francisco, New York, US - Remote": null,
+"Seattle, San Francisco, Seattle, New York, Toronto": null,
 "Seattle, WA": [
 47.606,
 -122.332
@@ -3041,10 +3116,16 @@
 34.925,
 -85.268
 ],
+"South San Francisco HQ, New York, Remote US": null,
 "South San Francisco, CA": [
 37.655,
 -122.408
 ],
+"South San Francisco, CA , New York, NY": [
+37.655,
+-122.408
+],
+"South San Francisco, New York City, or Remote": null,
 "Southbank VIC, AU": null,
 "Southbank, VIC, AU": [
 -37.823,
@@ -3129,6 +3210,7 @@
 62.0,
 15.0
 ],
+"Sweden (Remote)": null,
 "Switzerland": [
 47.0,
 8.014
@@ -3137,6 +3219,7 @@
 -33.868,
 151.207
 ],
+"Sydney Or Mebourne": null,
 "Sydney Or Melbourne": null,
 "Sydney or Melbourne": null,
 "Sydney, AU": [
@@ -3151,6 +3234,7 @@
 -33.868,
 151.207
 ],
+"Sydney, Melbourne": null,
 "Sydney, NSW": null,
 "Sydney, NSW, AU": [
 -33.868,
@@ -3208,12 +3292,21 @@
 -23.547,
 -46.636
 ],
+"TOR": [
+43.653,
+-79.384
+],
+"TX - Frisco": null,
 "Taipei": [
 25.053,
 121.526
 ],
 "Taipei City, Taiwan": null,
 "Taipei, Taiwan": [
+25.053,
+121.526
+],
+"Taipei,Taiwan": [
 25.053,
 121.526
 ],
@@ -3304,11 +3397,13 @@
 -79.399
 ],
 "Toronto Canada, San Francisco, Remote in US, Remote in Canada": null,
+"Toronto or Chicago": null,
 "Toronto, CA": null,
 "Toronto, Canada": [
 43.706,
 -79.399
 ],
+"Toronto, Chicago, Atlanta": null,
 "Toronto, ON, CA": null,
 "Toronto, ON, Canada": [
 43.706,
@@ -3331,6 +3426,7 @@
 -79.399
 ],
 "Toronto, Seattle, San Francisco, New York": null,
+"Toronto, Vancouver, Canada-Remote": null,
 "Toronto; Vancouver": null,
 "Tysons": [
 38.919,
@@ -3350,17 +3446,35 @@
 1.967
 ],
 "US - California": null,
+"US - East Coast, New York, US - Remote": null,
 "US - Remote": null,
 "US / Canada": null,
+"US Hybrid": null,
 "US Remote": null,
 "US Remote East Coast": null,
+"US remote": null,
+"US-Chicago, US-Remote, US-Seattle, US-San Francisco": null,
+"US-Chicago, US-Seattle, US-San Francisco, US-Remote": null,
 "US-NY": null,
 "US-NYC": null,
+"US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote": null,
+"US-NYC; US-San Francisco; US-Seattle; US-Remote; US- Chicago; US-Atlanta; Canada-Toronto; Canada-Remote": null,
+"US-New York, US-Chicago": null,
 "US-Remote": null,
 "US-Remote, Chicago, Seattle, San Francisco": null,
+"US-Remote, US-Chicago, US-New York, US-San Francisco": null,
 "US-Remote; US-Chicago; US-Atlanta; CA-Toronto; CA-Remote": null,
+"US-SF": null,
+"US-SF, US-NY, US-Remote": null,
+"US-SF, US-NYC, US-Seattle, US-Remote": null,
 "US-SF, US-Seattle, US-West-Remote": null,
+"US-SF-HQ": null,
+"US-SF-HQ, US-NYC, US-CHI, US-SEA": null,
+"US-SF-HQ, US-SEA, US-CHI, US-NYC": null,
 "US-San Francisco": null,
+"US-San Francisco, US- New York, US-Chicago": null,
+"US-Seattle, US-Remote": null,
+"US: SF, NYC, Seattle and Remote": null,
 "USA": [
 38.674,
 29.406
@@ -3381,6 +3495,7 @@
 -2.695
 ],
 "United Kingdom, Remote": null,
+"United Kingdom; Ireland": null,
 "United States": [
 39.76,
 -98.5
@@ -3469,6 +3584,8 @@
 38.895,
 -77.036
 ],
+"Washington DC metro area": null,
+"Washington DC-metro area": null,
 "Washington, D.C.": null,
 "Washington, DC": [
 38.895,
@@ -3596,5 +3713,6 @@
 "na": [
 0.821,
 11.658
-]
+],
+"sf, nyc": null
 }
