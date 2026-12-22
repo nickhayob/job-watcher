@@ -52,6 +52,7 @@
 4.89
 ],
 "Amsterdam, Netherlands": null,
+"Amsterdam, Netherlands; London, United Kingdom; Paris, France": null,
 "Amsterdam, Noord-Holland, Netherlands": null,
 "Amsterdam, The Netherlands": [
 52.374,
@@ -115,6 +116,7 @@
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, Ontario - Remote": null,
+"Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote": null,
 "Atlanta, GA - Hybrid; Denver, CO - Hybrid; Phoenix, AZ - Hybrid": null,
 "Atlanta, GA - Hybrid; Scottsdale, AZ - Hybrid": null,
@@ -209,6 +211,10 @@
 "Austin, TX | Remote-Friendly, United States; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "Austin, TX | Remote-Friendly, United States; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "Austin, TX, US": [
+30.267,
+-97.743
+],
+"Austin, TX, United States": [
 30.267,
 -97.743
 ],
@@ -322,6 +328,7 @@
 41.389,
 2.159
 ],
+"Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, United Kingdom": null,
 "Barcelona; Cardiff, London or Remote (UK)": null,
 "Barcelona; Cardiff, London or Remote (UK); London": null,
 "Bay Area, CA, United States of America": null,
@@ -548,6 +555,7 @@
 "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC": null,
 "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA": null,
 "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC": null,
+"Boston, MA; New York City, NY; San Francisco, CA; Washington, DC": null,
 "Boston, MA; New York City, NY; Washington, DC": null,
 "Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC": null,
 "Boston, MA; San Francisco, CA | New York City, NY": [
@@ -604,6 +612,10 @@
 ],
 "Brazil - Remote": null,
 "Brazil; Mexico; Mexico City": null,
+"Brentwood, CA, US": [
+37.932,
+-121.696
+],
 "Brisbane": [
 -27.468,
 153.028
@@ -626,6 +638,10 @@
 "British Columbia, Canada; Calgary, Canada": null,
 "British Columbia; Ontario": null,
 "British Columbia; Ontario; United States": null,
+"Bronxville, NY, US": [
+40.938,
+-73.832
+],
 "Brooklyn, NY, United States": [
 40.65,
 -73.95
@@ -844,6 +860,7 @@
 41.85,
 -87.65
 ],
+"Chicago, Illinois, United States; Florida Remote; Georgia Remote; North Carolina Remote": null,
 "Chicago, Illinois, United States; New York, New York, United States; Washington D.C.": [
 41.85,
 -87.65
@@ -881,6 +898,7 @@
 "Chicago; New York; San Francisco": null,
 "Chicago; San Francisco": null,
 "Chile, Remote": null,
+"Chile, Remote; Colombia, Remote": null,
 "China": [
 35.0,
 105.0
@@ -2726,12 +2744,14 @@
 "SF, NYC, CHI, ATL, SEA": null,
 "SF, NYC, CHI, US-Remote": null,
 "SF, NYC, SEA, CHI": null,
+"SF, NYC, Seattle, Chicago, Remote": null,
 "SF, NYC, Seattle, Remote": null,
 "SF, NYC, remote": null,
 "SF, SEA, NY, Remote-US": null,
 "SF, SEA, NYC": null,
 "SF, SEA, NYC, CHI": null,
 "SF, SEA, NYC, CHI, ATL": null,
+"SF, SEA, NYC, Chicago, Toronto": null,
 "SF-HQ, Chicago, New York, US-Remote": null,
 "SP, Brazil": null,
 "SSF, Seattle, NYC, Chicago, Toronto": null,
@@ -2822,6 +2842,7 @@
 "San Francisco, CA | New York City, NY | Washington, DC": null,
 "San Francisco, CA | New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA": null,
 "San Francisco, CA | New York City, NY; Seattle, WA": null,
+"San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC": null,
 "San Francisco, CA | Seattle, WA": null,
 "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC": null,
 "San Francisco, CA | Washington, DC": null,
@@ -3580,6 +3601,10 @@
 -98.5
 ],
 "Unites States, UNITED STATES, US": null,
+"Uruguay": [
+-33.0,
+-56.0
+],
 "Van Buren, AR, US": [
 35.437,
 -94.348
