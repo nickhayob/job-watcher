@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-24T18:59:08Z",
+  "run_time": "2026-12-25T18:52:18Z",
   "first_run_date": "2026-11-23",
-  "days_with_success": 30,
-  "open": 10705,
-  "new_today": 76,
-  "removed_today": 127,
+  "days_with_success": 31,
+  "open": 10697,
+  "new_today": 4,
+  "removed_today": 12,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 724
+      "count": 721
     },
     {
       "name": "robinhood",
@@ -39,7 +39,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 282
+      "count": 283
     },
     {
       "name": "chime",
@@ -79,22 +79,22 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 720
+      "count": 719
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 378
+      "count": 375
     },
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 543
+      "count": 542
     },
     {
       "name": "okta",
       "ok": true,
-      "count": 318
+      "count": 314
     },
     {
       "name": "mongodb",
@@ -194,7 +194,7 @@
     {
       "name": "nium",
       "ok": true,
-      "count": 39
+      "count": 40
     },
     {
       "name": "wealthfront",
@@ -224,7 +224,7 @@
     {
       "name": "wealthsimple",
       "ok": true,
-      "count": 24
+      "count": 26
     },
     {
       "name": "airwallex",

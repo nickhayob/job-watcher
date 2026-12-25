@@ -3408,6 +3408,7 @@ brex:8999721002,"New York, New York, United States",New York,New York,United Sta
 brex:8999725002,"San Francisco, California, United States",San Francisco,California,United States,180800,226000,USD,text,5,accounting:2;automation:2;stakeholders:2;budgeting:1;forecasting:1
 brex:8999726002,"Seattle, Washington, United States",Seattle,Washington,United States,180800,226000,USD,text,5,accounting:2;automation:2;stakeholders:2;budgeting:1;forecasting:1
 brex:8999727002,"Vancouver, British Columbia, Canada",Vancouver,British Columbia,Canada,180800,226000,USD,text,5,accounting:2;automation:2;stakeholders:2;budgeting:1;forecasting:1
+brex:8999765002,"San Francisco, California, United States",San Francisco,California,United States,165884,207355,USD,text,,accounting:1;automation:1;stakeholders:1
 carta:5505536003,Rio de Janeiro,Rio de Janeiro,,,,,,,,
 carta:5505562003,Rio de Janeiro,Rio de Janeiro,,,,,,,,
 carta:5640725003,"Sandy, UT",Sandy,UT,,,,,,,automation:3;tax:2;valuation:2;accounting:1;audit:1;excel:1;modeling:1;python:1
@@ -11129,6 +11130,7 @@ nium:f28dfd96-414a-43f5-9f6a-1fe1c73dd0db,Singapore,Singapore,,SG,,,,,10,valuati
 nium:f37f91b1-9894-4516-a84d-9dc9cb22ec1e,Bangalore,Bangalore,,IN,,,,,,crypto:13;valuation:2
 nium:f77cd168-6c9e-44e8-8860-65c92518e355,Bangalore,Bangalore,,IN,,,,,3,audit:3;stakeholders:2;automation:1;sox:1
 nium:f794feb9-259c-4211-a99b-244c5d2074f0,Mumbai,Mumbai,,IN,,,,,9,automation:1;stakeholders:1
+nium:f9a03a19-4721-48cd-8c94-b2169d4a888f,Malta,Malta,,MT,,,,,5,automation:3;budgeting:2;leadership:2;python:1;stakeholders:1
 nium:fd524f85-0a73-4b68-b151-59c4b04fe49d,Bangalore,Bangalore,,IN,,,,,,stakeholders:3;budgeting:1;excel:1;powerpoint:1;presenting:1
 nium:ff074124-3eb2-42c7-bb86-44b1bc2f8bb3,San Francisco,San Francisco,,US,244000,305000,USD,listing,,treasury:8;crypto:4;pricing:2;quant:1;reconciliation:1
 notion:00960f3c-46b6-4ad5-ae6b-4175035b3cb9,"Seoul, South Korea, South Korea",Seoul,South Korea,South Korea,,,,,,stakeholders:4;automation:1;mna:1;pricing:1;valuation:1
@@ -11938,7 +11940,7 @@ oportun:4766365005,"León, Guanajuato, Mexico",León,Guanajuato,Mexico,,,,,,auto
 oportun:4766368005,Remote - MX,Remote - MX,,,,,,,,automation:1;budgeting:1;excel:1;powerbi:1;stakeholders:1
 oportun:4766683005,Remote - India,Remote - India,,,,,,,13,automation:3;audit:2;leadership:2;budgeting:1;python:1;stakeholders:1;statistics:1
 oportun:4766685005,Remote - MX,Remote - MX,,,,,,,10,automation:6;leadership:2;budgeting:1;statistics:1
-oportun:4766690005,"León, Guanajuato",León,Guanajuato,,,,,,10,automation:6;leadership:2;budgeting:1;statistics:1
+oportun:4766690005,"León, Guanajuato",León,Guanajuato,,,,,,,audit:5;reconciliation:5;automation:2;accounting:1;budgeting:1;tax:1
 oportun:4766693005,Remote - MX,Remote - MX,,,,,,,,automation:10;stakeholders:2;statistics:2;budgeting:1;python:1;sql:1
 oportun:4766696005,Remote - India,Remote - India,,,,,,,5,audit:1;budgeting:1;stakeholders:1
 palantir:00c2c97b-8514-4617-9883-e53e486b6dcd,"London, United Kingdom",London,United Kingdom,GB,,,,,,forecasting:2;stakeholders:2;python:1;sql:1
@@ -16528,6 +16530,8 @@ wealthsimple:70c7af08-e836-4719-8d11-3d64ce125bab,"New York City, New York, Unit
 wealthsimple:71cc353b-06af-4429-9e22-4d1270034d06,Remote (Canada),Remote (Canada),,Canada,154400,193000,CAD,listing,,audit:1;crypto:1;leadership:1;tax:1
 wealthsimple:7b8be733-8b6d-4135-b694-1574d02c4dc1,Remote (Canada),Remote (Canada),,Canada,126400,158000,CAD,listing,4,stakeholders:5;ml:3;statistics:2;warehouse:2;crypto:1;python:1;sql:1;tax:1
 wealthsimple:823abbcd-fbd3-4e35-b25c-def2b1764a22,"Toronto, Ontario, Canada",Toronto,Ontario,Canada,52000,55120,CAD,listing,,automation:3;crypto:1;tax:1;valuation:1
+wealthsimple:8327546e-d4f5-41c1-937e-203ce21b30b5,Remote (Canada),Remote (Canada),,Canada,118400,148000,CAD,listing,,budgeting:2;crypto:1;tax:1
+wealthsimple:832ea3b8-9efd-4407-b38c-18f9ba85907b,Remote (Canada),Remote (Canada),,Canada,118400,148000,CAD,listing,,crypto:1;tax:1
 wealthsimple:8da0f3ad-887f-4517-b150-9e92adb0f30c,Remote (Canada),Remote (Canada),,Canada,,,,,3,quant:5;statistics:2;crypto:1;python:1;stakeholders:1;tax:1;treasury:1
 wealthsimple:8f149a4c-f31f-4cee-b00f-3808523264e5,Remote (Canada),Remote (Canada),,Canada,64000,80000,USD,listing,5,tax:18;stakeholders:3;reconciliation:2;accounting:1;audit:1;automation:1;cpa:1;crypto:1;excel:1;sql:1
 wealthsimple:93453282-d95c-42a3-87e4-b13df7d9ec03,Remote (Canada),Remote (Canada),,Canada,,,,,,ml:2;crypto:1;tax:1

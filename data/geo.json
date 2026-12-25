@@ -319,6 +319,10 @@
 -8.333,
 115.0
 ],
+"Baltimore, MD": [
+39.29,
+-76.612
+],
 "Baltimore, MD, United States of America": [
 39.29,
 -76.612
@@ -584,6 +588,10 @@
 4.61,
 -74.082
 ],
+"Boise, ID": [
+43.614,
+-116.203
+],
 "Boston": [
 42.358,
 -71.06
@@ -729,6 +737,10 @@
 "Buenos Aires, Argentina": [
 -34.613,
 -58.377
+],
+"Buffalo, NY": [
+42.886,
+-78.878
 ],
 "Buffalo, NY; Rochester, NY": [
 42.886,
@@ -1007,6 +1019,10 @@
 "Columbia, MO": [
 38.952,
 -92.334
+],
+"Columbia, SC": [
+34.001,
+-81.035
 ],
 "Columbus": [
 39.961,
@@ -1745,6 +1761,10 @@
 "Kitsap, WA": [
 47.583,
 -122.708
+],
+"Knoxville, TN": [
+35.961,
+-83.921
 ],
 "Korea": [
 6.825,
@@ -2756,6 +2776,10 @@
 30.421,
 -87.217
 ],
+"Peoria, IL": [
+40.694,
+-89.589
+],
 "Petah Tikva, IL": null,
 "Phenix City, AL": [
 32.471,
@@ -2817,6 +2841,10 @@
 "Pomona, CA": [
 34.055,
 -117.752
+],
+"Portland, OR": [
+45.523,
+-122.676
 ],
 "Portland, OR, United States of America": [
 45.523,
@@ -3353,6 +3381,10 @@
 -23.547,
 -46.636
 ],
+"Savannah, GA": [
+32.084,
+-81.1
+],
 "Scarsdale, NY, US": [
 41.005,
 -73.785
@@ -3554,6 +3586,10 @@
 -4.0
 ],
 "Spain, Barcelona": null,
+"Spokane, WA": [
+47.66,
+-117.429
+],
 "Springfield, MO": [
 37.215,
 -93.298
@@ -4092,6 +4128,10 @@
 -118.362
 ],
 "West Palm Beach": [
+26.715,
+-80.053
+],
+"West Palm Beach, FL": [
 26.715,
 -80.053
 ],
