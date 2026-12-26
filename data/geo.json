@@ -224,6 +224,10 @@
 -36.849,
 174.763
 ],
+"Aurora, CO": [
+39.729,
+-104.832
+],
 "Aurora, IL": [
 41.761,
 -88.32
@@ -1333,6 +1337,10 @@
 40.963,
 -72.185
 ],
+"East Houston, TX": [
+29.83,
+-95.27
+],
 "Edinburg, TX": [
 26.302,
 -98.163
@@ -1381,6 +1389,10 @@
 "Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote": null,
 "Florida, USA, Remote; North Carolina, USA, Remote": null,
 "Florida; Georgia; North Carolina; Tennessee": null,
+"Fort Worth, TX": [
+32.725,
+-97.321
+],
 "Fort Worth, TX, United States": [
 32.725,
 -97.321
@@ -1406,6 +1418,10 @@
 "Franklin, TN, US": [
 35.925,
 -86.869
+],
+"Fredericksburg, VA": [
+38.303,
+-77.461
 ],
 "Frisco, TX": [
 33.151,
@@ -1704,6 +1720,10 @@
 ],
 "Istanbul, Türkiye": null,
 "Italy, Remote": null,
+"Jackson, MS": [
+32.299,
+-90.185
+],
 "Jacksonville, FL": [
 30.332,
 -81.656
@@ -1828,6 +1848,10 @@
 "Laredo, TX, United States": [
 27.506,
 -99.508
+],
+"Las Vegas, NV": [
+36.175,
+-115.137
 ],
 "Laurel, MD": [
 39.099,
@@ -2611,6 +2635,7 @@
 33.619,
 -117.929
 ],
+"Newport, RI": null,
 "Newton, MA, US": [
 42.337,
 -71.209
@@ -2735,6 +2760,10 @@
 33.801,
 -118.392
 ],
+"Panama City, FL": [
+30.159,
+-85.66
+],
 "Panamá Pacífico, PA": null,
 "Paramus, NJ, US": [
 40.945,
@@ -2813,6 +2842,10 @@
 "Phoenix, Arizona, US": [
 33.448,
 -112.074
+],
+"Pittsburgh, PA": [
+40.441,
+-79.996
 ],
 "Plano, TX": [
 33.02,
@@ -3336,6 +3369,10 @@
 "Santa Clara, California, US": [
 37.354,
 -121.955
+],
+"Santa Cruz, CA": [
+36.974,
+-122.031
 ],
 "Santa Fe, NM": [
 35.687,
@@ -4008,6 +4045,7 @@
 49.25,
 -123.119
 ],
+"Vancouver, BC": null,
 "Vancouver, BC, CA": null,
 "Vancouver, British Columbia, Canada": [
 49.25,

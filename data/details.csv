@@ -2572,6 +2572,7 @@ anthropic:5515838008,"Dublin, IE",Dublin,IE,,200000,255000,EUR,listing,,audit:6;
 anthropic:5515849008,"San Francisco, CA",San Francisco,CA,,400000,460000,USD,listing,,mna:2;automation:1;budgeting:1;leadership:1;ml:1;presenting:1
 anthropic:5515865008,"Dublin, IE",Dublin,IE,,280000,350000,EUR,listing,,automation:1;leadership:1;ml:1;presenting:1
 anthropic:5516268008,"San Francisco, CA; Seattle, WA",San Francisco,CA; Seattle,WA,1,2,USD,listing,,audit:9;automation:6;sox:3;cpa:2;presenting:1;stakeholders:1
+anthropic:5516474008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,180000,225000,USD,listing,5,audit:1;automation:1;presenting:1
 anthropic:5517542008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,255000,270000,USD,listing,,audit:6;automation:1;presenting:1
 anthropic:5517700008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,260000,325000,USD,listing,,automation:1;presenting:1
 anthropic:5517744008,"Washington, DC",Washington,DC,,295000,295000,USD,listing,,presenting:1
@@ -2584,6 +2585,7 @@ anthropic:5518026008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle,
 anthropic:5518785008,"New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",New York City,NY; San Francisco,WA,300000,390000,USD,listing,,forecasting:2;automation:1;leadership:1;presenting:1
 anthropic:5519123008,"San Francisco, CA; Seattle, WA",San Francisco,CA; Seattle,WA,190000,235000,USD,listing,,accounting:4;presenting:1;stakeholders:1
 anthropic:5519125008,"San Francisco, CA; Seattle, WA",San Francisco,CA; Seattle,WA,190000,235000,USD,listing,,accounting:4;presenting:1;stakeholders:1
+anthropic:5519906008,"Tokyo, Japan",Tokyo,Japan,,,,,,10,stakeholders:3;ml:1;presenting:1
 aqr:7013706,"Greenwich, CT",Greenwich,CT,,225000,245000,USD,text,4,quant:8;statistics:2;excel:1;markets:1;portfolio:1;python:1;risk:1
 aqr:7475431,"Greenwich, CT",Greenwich,CT,,200000,215000,USD,text,,tax:8;portfolio:1
 aqr:7475434,"Greenwich, CT",Greenwich,CT,,85000,100000,USD,text,5,portfolio:1
