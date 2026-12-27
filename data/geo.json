@@ -344,6 +344,7 @@
 "Bangalore, India": null,
 "Bangalore, India, India": null,
 "Bangalore, Karnataka, IN": null,
+"Bangalore, Karnataka, India": null,
 "Bangkok, TH": [
 13.754,
 100.501
@@ -846,6 +847,10 @@
 35.913,
 -79.056
 ],
+"Charleston, SC": [
+32.776,
+-79.933
+],
 "Charlotte, NC": [
 35.227,
 -80.843
@@ -1036,6 +1041,10 @@
 32.461,
 -84.988
 ],
+"Columbus, OH": [
+39.961,
+-82.999
+],
 "Columbus, OH, United States": [
 39.961,
 -82.999
@@ -1155,6 +1164,10 @@
 "Darien, CT, US": [
 41.079,
 -73.469
+],
+"Dayton, OH": [
+39.759,
+-84.192
 ],
 "Delhi, IN": null,
 "Delhi, India": [
@@ -1360,6 +1373,10 @@
 "Eugene, OR": [
 44.052,
 -123.087
+],
+"Evanston, IL": [
+42.041,
+-87.69
 ],
 "Evansville, IN": [
 37.975,
@@ -1844,6 +1861,10 @@
 "Lancaster, PA": [
 40.038,
 -76.306
+],
+"Laredo, TX": [
+27.506,
+-99.508
 ],
 "Laredo, TX, United States": [
 27.506,
@@ -2353,6 +2374,10 @@
 11.575
 ],
 "Munich, Germany; Zürich, Switzerland": null,
+"Myrtle Beach, SC": [
+33.689,
+-78.887
+],
 "N/A": null,
 "NC - Charlotte; CA - San Francisco; NY - New York City": null,
 "NY - New York City; UT - Cottonwood Heights; CA - San Francisco; WA - Seattle; TX - Frisco": null,
@@ -2935,6 +2960,10 @@
 -34.881
 ],
 "Region Metropolitana de Santiago, Chile": null,
+"Rehoboth, DE": [
+38.752,
+-75.188
+],
 "Remote": null,
 "Remote (Canada)": null,
 "Remote (UK)": null,
@@ -4217,6 +4246,10 @@
 "Wien, Wien, AT": [
 48.508,
 14.723
+],
+"Wilmington, DE": [
+39.746,
+-75.547
 ],
 "Wilmington, DE, United States": [
 39.746,

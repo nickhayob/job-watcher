@@ -2585,7 +2585,9 @@ anthropic:5518026008,"Boston, MA; New York City, NY; San Francisco, CA; Seattle,
 anthropic:5518785008,"New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",New York City,NY; San Francisco,WA,300000,390000,USD,listing,,forecasting:2;automation:1;leadership:1;presenting:1
 anthropic:5519123008,"San Francisco, CA; Seattle, WA",San Francisco,CA; Seattle,WA,190000,235000,USD,listing,,accounting:4;presenting:1;stakeholders:1
 anthropic:5519125008,"San Francisco, CA; Seattle, WA",San Francisco,CA; Seattle,WA,190000,235000,USD,listing,,accounting:4;presenting:1;stakeholders:1
+anthropic:5519901008,"San Francisco, CA | New York City, NY; Seattle, WA",San Francisco,CA | New York City,WA,265000,335000,USD,listing,5,stakeholders:2;forecasting:1;presenting:1;pricing:1;risk:1;tax:1
 anthropic:5519906008,"Tokyo, Japan",Tokyo,Japan,,,,,,10,stakeholders:3;ml:1;presenting:1
+anthropic:5519911008,"Dublin, IE",Dublin,IE,,210000,280000,EUR,listing,5,stakeholders:2;ml:1;presenting:1
 aqr:7013706,"Greenwich, CT",Greenwich,CT,,225000,245000,USD,text,4,quant:8;statistics:2;excel:1;markets:1;portfolio:1;python:1;risk:1
 aqr:7475431,"Greenwich, CT",Greenwich,CT,,200000,215000,USD,text,,tax:8;portfolio:1
 aqr:7475434,"Greenwich, CT",Greenwich,CT,,85000,100000,USD,text,5,portfolio:1
@@ -5149,7 +5151,7 @@ databricks:8495065002,"Seoul, South Korea; Singapore; Tokyo, Japan",Seoul,South 
 databricks:8495067002,"Tokyo, Japan",Tokyo,Japan,,,,,,,stakeholders:3;excel:1;forecasting:1;pricing:1
 databricks:8501186002,"Tokyo, Japan",Tokyo,Japan,,,,,,,stakeholders:2;excel:1;presenting:1
 databricks:8502991002,West Coast - United States,West Coast - United States,,,180000,247500,USD,listing,,ml:3;stakeholders:2;excel:1;presenting:1;python:1;quant:1;sql:1;warehouse:1
-databricks:8503068002,Remote - India,Remote - India,,,,,,,4,leadership:2;stakeholders:2;excel:1
+databricks:8503068002,Remote - India,Remote - India,,,,,,,4,stakeholders:2;excel:1;leadership:1
 databricks:8506402002,"Chicago, Illinois; New York City, New York; San Francisco, California",Chicago,Illinois; New York City,California,,,,,3,excel:1;mba:1;mna:1;stakeholders:1
 databricks:8508943002,"New York City, New York; San Francisco, California; Seattle, Washington",New York City,New York; San Francisco,Washington,150200,206450,USD,listing,10,excel:1;python:1;sql:1
 databricks:8509534002,"New York City, New York",New York City,New York,,190900,253750,USD,listing,10,excel:1;python:1;stakeholders:1
@@ -11111,6 +11113,7 @@ nium:7c8585a0-e501-4525-8ba9-5e6132962532,Malta,Malta,,MT,,,,,10,stakeholders:9;
 nium:7dc00fa0-2d1b-460e-be00-c8e8a181b105,Chennai,Chennai,,IN,,,,,6,reconciliation:2;stakeholders:2;audit:1;automation:1;excel:1;sql:1
 nium:8560290f-190d-465c-9abf-034e61f7f3ea,Mumbai,Mumbai,,IN,,,,,5,mna:7;stakeholders:4;risk:2;treasury:1
 nium:8704d80d-d5c6-4cf3-8fbb-dfe657dc3995,San Francisco,San Francisco,,US,123000,154000,USD,listing,12,audit:4;stakeholders:3;risk:2;automation:1;leadership:1;sox:1
+nium:8add67c4-fa1f-4987-acf0-b424bebb6a05,London,London,,GB,,,,,10,risk:2;valuation:2;audit:1;automation:1;crypto:1;sox:1;stakeholders:1
 nium:9170b2b6-c74c-4a0d-b58c-40bfc5f51271,Singapore,Singapore,,SG,,,,,12,audit:3;automation:2;crypto:2;ml:2;risk:2;valuation:2;leadership:1;stakeholders:1
 nium:96e4a5b4-3c8a-4a94-80a6-5370d1f26691,Malta,Malta,,MT,,,,,,audit:2;automation:2;leadership:2;valuation:2;crypto:1;python:1;stakeholders:1
 nium:9b416d47-9390-4f22-8d97-727a066d307c,Singapore,Singapore,,SG,,,,,,crypto:11;valuation:2
@@ -15095,6 +15098,7 @@ stripe:8156996,Chicago,Chicago,,,,,,,5,stakeholders:2;excel:1;pricing:1;sql:1
 stripe:8156998,"New York, San Francisco, Chicago, Seattle",New York,San Francisco,Seattle,,,,,10,stakeholders:4;leadership:2;automation:1;excel:1;forecasting:1;mna:1;presenting:1;pricing:1
 stripe:8157838,Toronto,Toronto,,,,,,,,leadership:1;stakeholders:1
 stripe:8158082,United States,United States,,,,,,,3,stakeholders:7
+stripe:8158943,Bengaluru,Bengaluru,,,,,,,,
 stripe:8159355,N/A,N/A,,,,,,,4,stakeholders:5
 stripe:8160699,San Francisco,San Francisco,,,,,,,5,stakeholders:4;sql:1
 stripe:8161567,N/A,N/A,,,,,,,5,leadership:3;ml:2

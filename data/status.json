@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-26T17:45:38Z",
+  "run_time": "2026-12-27T18:08:51Z",
   "first_run_date": "2026-11-23",
-  "days_with_success": 32,
-  "open": 10695,
-  "new_today": 2,
-  "removed_today": 5,
+  "days_with_success": 33,
+  "open": 10692,
+  "new_today": 4,
+  "removed_today": 10,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 721
+      "count": 722
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 218
     },
     {
       "name": "coinbase",
@@ -64,7 +64,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 307
     },
     {
       "name": "airbnb",
@@ -79,7 +79,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 719
+      "count": 716
     },
     {
       "name": "datadog",
@@ -89,7 +89,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 542
+      "count": 540
     },
     {
       "name": "okta",
@@ -124,7 +124,7 @@
     {
       "name": "monzo",
       "ok": true,
-      "count": 63
+      "count": 62
     },
     {
       "name": "betterment",
@@ -194,7 +194,7 @@
     {
       "name": "nium",
       "ok": true,
-      "count": 40
+      "count": 41
     },
     {
       "name": "wealthfront",
@@ -239,7 +239,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 367
+      "count": 366
     },
     {
       "name": "servicenow",
