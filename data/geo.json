@@ -761,6 +761,7 @@
 ],
 "CA - British Columbia": null,
 "CA - San Francisco": null,
+"CA - San Francisco HQ; WA - Seattle; NY - New York City": null,
 "CA - San Francisco, WA - Seattle, NY - New York City": null,
 "CA - San Francisco; NY - New York City": null,
 "CA - San Francisco; NY - New York City; WA - Seattle": null,
@@ -1384,6 +1385,7 @@
 ],
 "FL - Jacksonville; UT - Cottonwood Heights": null,
 "FL, United States": null,
+"FL-Jacksonville": null,
 "Fairfield, CT, US": [
 38.249,
 -122.04
@@ -2264,6 +2266,10 @@
 "Mobile, AL": [
 30.694,
 -88.043
+],
+"Modesto, CA": [
+37.639,
+-120.997
 ],
 "Moncton, New Brunswick, Canada": [
 46.095,
@@ -3728,6 +3734,10 @@
 "Stockholm, Sweden": [
 59.329,
 18.069
+],
+"Stockton, CA": [
+37.958,
+-121.291
 ],
 "Studio City, CA, US": [
 34.149,
