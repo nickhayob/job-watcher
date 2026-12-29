@@ -35,6 +35,10 @@
 42.653,
 -73.756
 ],
+"Albany, NY, United States": [
+42.653,
+-73.756
+],
 "Alberta, CAN | Remote-Friendly, Canada": null,
 "Alberta; British Columbia; Manitoba; Nova Scotia; Ontario; Quebec": null,
 "Alberta; British Columbia; Manitoba; Quebec; Toronto": null,
@@ -1386,6 +1390,10 @@
 "FL - Jacksonville; UT - Cottonwood Heights": null,
 "FL, United States": null,
 "FL-Jacksonville": null,
+"Fairfax, VA": [
+38.846,
+-77.306
+],
 "Fairfield, CT, US": [
 38.249,
 -122.04
@@ -2431,6 +2439,7 @@
 ],
 "Nashville, Tennessee, United States, Remote": null,
 "National Capital Region, Philippines": null,
+"Netherlands Remote": null,
 "New Delhi, India": [
 28.621,
 77.215
@@ -4313,5 +4322,9 @@
 0.821,
 11.658
 ],
-"sf, nyc": null
+"sf, nyc": null,
+"İstanbul, TR": [
+41.014,
+28.95
+]
 }
