@@ -856,6 +856,10 @@
 32.776,
 -79.933
 ],
+"Charleston, SC, United States of America": [
+32.776,
+-79.933
+],
 "Charlotte, NC": [
 35.227,
 -80.843
@@ -1113,6 +1117,7 @@
 40.62,
 -111.81
 ],
+"Cottonwood Heights, Utah, Remote": null,
 "Cottonwood Heights, Utah, United States": [
 40.62,
 -111.81
@@ -1165,6 +1170,7 @@
 32.783,
 -96.807
 ],
+"Dallas, Texas; New Jersey; New York": null,
 "Dallas-Fort Worth": null,
 "Darien, CT, US": [
 41.079,
@@ -1333,6 +1339,7 @@
 ],
 "Dublin, Ireland; Great Britain; Ireland; London": null,
 "Dublin, Ireland; Ireland": null,
+"Dublin, Ireland; London": null,
 "Dublin, Ireland; London, United Kingdom": null,
 "Dublin, Ireland; Paris, France": null,
 "Dublin, London": null,
@@ -1416,6 +1423,10 @@
 "Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote": null,
 "Florida, USA, Remote; North Carolina, USA, Remote": null,
 "Florida; Georgia; North Carolina; Tennessee": null,
+"Fort Lauderdale, FL, United States of America": [
+26.122,
+-80.143
+],
 "Fort Worth, TX": [
 32.725,
 -97.321
@@ -1800,6 +1811,10 @@
 "Kansas City, MO, United States": [
 39.1,
 -94.579
+],
+"Katy, TX": [
+29.786,
+-95.824
 ],
 "Kirkland, Washington, US": [
 47.681,
@@ -2770,6 +2785,10 @@
 45.411,
 -75.698
 ],
+"Oxnard, CA": [
+34.197,
+-119.177
+],
 "Palm Beach, FL, US": [
 26.706,
 -80.036
@@ -2869,6 +2888,10 @@
 "Philadelphia, Pennsylvania": [
 39.952,
 -75.164
+],
+"Philippines": [
+13.409,
+122.562
 ],
 "Philippines Remote": null,
 "Phoenix": [
@@ -4021,6 +4044,7 @@
 "US Remote": null,
 "US Remote East Coast": null,
 "US remote": null,
+"US, Remote": null,
 "US-Chicago, US-Remote, US-Seattle, US-San Francisco": null,
 "US-Chicago, US-Seattle, US-San Francisco, US-Remote": null,
 "US-NY": null,
