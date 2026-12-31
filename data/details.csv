@@ -679,8 +679,8 @@ airbnb:8056124,United States,United States,,,156000,193000,USD,listing,10,budget
 airbnb:8065789,United States,United States,,,200000,235000,USD,listing,5,ml:8;presenting:1;python:1;stakeholders:1;warehouse:1
 airbnb:8070705,United States,United States,,,179000,207000,USD,listing,6,accounting:17;stakeholders:10;automation:4;oracle:4;reconciliation:4;audit:2;fpa:2;sox:2;sql:2;tax:2;treasury:2;cpa:1;pricing:1
 airbnb:8074955,Remote- USA,Remote- USA,,,136000,160000,USD,listing,3,automation:7;stakeholders:2;oracle:1;python:1;sql:1;tableau:1
-airbnb:8080766,Canada,Canada,,,58000,64000,CAD,listing,3,stakeholders:7;automation:1
-airbnb:8080767,Canada,Canada,,,58000,64000,CAD,listing,,automation:1
+airbnb:8080766,"Montreal, Canada, Toronto, Canada, Vancouver, Canada",Montreal,Canada,Canada,58000,64000,CAD,listing,3,stakeholders:7;automation:1
+airbnb:8080767,"Montreal, Canada, Toronto, Canada, Vancouver, Canada",Montreal,Canada,Canada,58000,64000,CAD,listing,,automation:1
 airbnb:8081180,"Gurugram, India",Gurugram,India,,1960000,2800000,INR,listing,5,automation:5;stakeholders:4;valuation:2;python:1;sql:1;tableau:1
 airbnb:8095365,"Remote, USA",Remote,USA,,248000,310000,USD,listing,15,stakeholders:5;leadership:1
 airbnb:8107160,British Columbia,British Columbia,,,83000,88000,CAD,listing,6,stakeholders:7;automation:1
@@ -1773,7 +1773,7 @@ anthropic:5174755008,"San Francisco, CA | New York City, NY",San Francisco,CA | 
 anthropic:5176036008,"New York City, NY; San Francisco, CA",New York City,NY; San Francisco,CA,380000,450000,USD,listing,8,stakeholders:2;ml:1;mna:1;presenting:1;valuation:1
 anthropic:5182605008,"New York City, NY; San Francisco, CA; Seattle, WA",New York City,NY; San Francisco,WA,285000,380000,USD,listing,7,ml:2;presenting:2;stakeholders:2;statistics:2;automation:1;python:1;sql:1
 anthropic:5182887008,"New York City, NY; San Francisco, CA",New York City,NY; San Francisco,CA,290000,380000,USD,listing,,ml:2;valuation:2;mna:1;presenting:1;stakeholders:1
-anthropic:5183044008,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",London,UK; Ontario,CA,,,,,,leadership:14;ml:2;presenting:2;valuation:2;crypto:1;python:1
+anthropic:5183044008,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",London,UK; Ontario,CA,,,,,,leadership:17;ml:2;presenting:2;valuation:2;crypto:1;python:1
 anthropic:5183051008,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",London,UK; Ontario,CA,,,,,,leadership:10;ml:3;presenting:2;crypto:1;python:1
 anthropic:5183053008,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",London,UK; Ontario,CA,,,,,,leadership:5;presenting:2;python:1
 anthropic:5192805008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,240000,315000,USD,listing,3,stakeholders:3;valuation:2;leadership:1;ml:1;presenting:1;python:1
@@ -2994,6 +2994,7 @@ block:5505322008,"Bay Area, CA, United States of America",Bay Area,CA,United Sta
 block:5505326008,"Melbourne, Australia",Melbourne,Australia,,,,,,3,reconciliation:2;audit:1;automation:1;forecasting:1;sql:1
 block:5505502008,"Bay Area, CA, United States of America",Bay Area,CA,United States of America,36,55,USD,listing,3,audit:2;automation:1
 block:5506113008,"London, United Kingdom",London,United Kingdom,,,,,,1,audit:1;automation:1;forecasting:1
+block:5507709008,"Bay Area, CA, United States of America",Bay Area,CA,United States of America,111700,167500,USD,listing,4,audit:1;automation:1;forecasting:1
 block:5508143008,"Melbourne, Australia",Melbourne,Australia,,,,,,5,stakeholders:6;audit:1;automation:1;credit:1
 block:5508144008,"Sydney, Australia",Sydney,Australia,,,,,,5,stakeholders:6;audit:1;automation:1;credit:1
 block:5508421008,"Sydney, Australia",Sydney,Australia,,,,,,3,stakeholders:4;audit:1;automation:1;risk:1
@@ -3777,7 +3778,7 @@ cloudflare:8082544,Hybrid,Hybrid,,,,,,,10,warehouse:3;sql:2;stakeholders:1
 cloudflare:8083701,Hybrid,Hybrid,,,220000,303000,USD,text,3,stakeholders:3;automation:2;excel:1;leadership:1;python:1
 cloudflare:8084082,Hybrid,Hybrid,,,,,,,10,forecasting:3;mba:1;presenting:1;stakeholders:1;tableau:1
 cloudflare:8087792,Hybrid,Hybrid,,,156000,215000,USD,text,8,automation:2;leadership:1;reconciliation:1;stakeholders:1
-cloudflare:8088046,Hybrid,Hybrid,,,,,,,5,automation:5;python:3;excel:1;mna:1
+cloudflare:8088046,Hybrid,Hybrid,,,,,,,,automation:4;python:2
 cloudflare:8088751,Hybrid,Hybrid,,,,,,,,automation:2;sql:1
 cloudflare:8089031,Hybrid,Hybrid,,,,,,,5,stakeholders:2;sql:1
 cloudflare:8089141,Hybrid,Hybrid,,,269000,360000,USD,text,5,mna:2;forecasting:1;stakeholders:1;tableau:1
@@ -3962,7 +3963,7 @@ cloudflare:8248554,Hybrid,Hybrid,,,,,,,,stakeholders:4;mba:1;presenting:1
 cloudflare:8248563,Hybrid,Hybrid,,,,,,,3,python:1
 cloudflare:8248635,Hybrid,Hybrid,,,194000,266000,USD,text,,leadership:2;budgeting:1
 cloudflare:8248873,Hybrid,Hybrid,,,158000,218000,USD,text,8,stakeholders:5;automation:3;excel:1
-cloudflare:8248907,Hybrid,Hybrid,,,,,,,5,automation:4;pricing:3;stakeholders:3;python:2;looker:1;powerbi:1;sql:1;tableau:1
+cloudflare:8248907,Hybrid,Hybrid,,,,,,,5,automation:7;pricing:7;stakeholders:7;sql:2;looker:1;powerbi:1;tableau:1
 cloudflare:8250155,Hybrid,Hybrid,,,,,,,3,sql:2;automation:1
 cloudflare:8255561,Hybrid,Hybrid,,,,,,,5,stakeholders:4;automation:2;excel:1;presenting:1
 cloudflare:8256332,Hybrid,Hybrid,,,194000,266000,USD,text,,automation:4;stakeholders:3;forecasting:2;leadership:1;presenting:1;python:1
@@ -5912,6 +5913,7 @@ databricks:8979905002,Remote - Washington D.C.,Remote - Washington D.C.,,,292500
 databricks:8979921002,"Paris, France",Paris,France,,,,,,,excel:1;presenting:1;sql:1;stakeholders:1
 databricks:8979992002,United States,United States,,,172200,236775,USD,listing,,stakeholders:2;automation:1;excel:1
 databricks:8980004002,United States,United States,,,218400,300300,USD,listing,8,stakeholders:4;excel:1;ml:1;sql:1
+databricks:8980038002,"Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington",Bellevue,Washington; Mountain View,Washington,144700,199000,USD,listing,,reconciliation:11;accounting:5;audit:4;pricing:4;automation:3;variance:3;excel:2;sox:2;sql:2;leadership:1;netsuite:1;powerbi:1
 databricks:8980040002,"Mountain View, California; San Francisco, California",Mountain View,California; San Francisco,California,181500,249600,USD,listing,5,anaplan:8;stakeholders:4;automation:2;forecasting:2;excel:1
 databricks:8980148002,"Toronto, Canada",Toronto,Canada,,145000,217600,CAD,listing,5,stakeholders:2;excel:1;ml:1;python:1
 databricks:8980150002,"Toronto, Canada",Toronto,Canada,,,,,,3,stakeholders:5;excel:1;ml:1;python:1;valuation:1
@@ -5944,6 +5946,7 @@ databricks:8998188002,"Tokyo, Japan",Tokyo,Japan,,,,,,,ml:3;stakeholders:2;excel
 databricks:8998190002,"Tokyo, Japan",Tokyo,Japan,,,,,,,stakeholders:4;ml:3;presenting:3;excel:1;forecasting:1;leadership:1;python:1;sql:1
 databricks:8998855002,"Bengaluru, India",Bengaluru,India,,,,,,4,stakeholders:3;excel:1;fpa:1;netsuite:1;sql:1
 databricks:8999628002,"Tokyo, Japan",Tokyo,Japan,,,,,,2,warehouse:5;valuation:4;sql:3;excel:1;leadership:1;presenting:1;python:1;sap:1
+databricks:9004186002,Remote - India,Remote - India,,,,,,,3,stakeholders:4;leadership:2;excel:1;python:1
 datadog:1497543,"Boston, Massachusetts, USA",Boston,Massachusetts,USA,65000,70000,USD,listing,,leadership:1;mna:1;stakeholders:1
 datadog:1694375,"Denver, Colorado, USA",Denver,Colorado,USA,65000,70000,USD,listing,,leadership:1;mna:1;stakeholders:1
 datadog:3851927,"Boston, Massachusetts, USA; New York, New York, USA",Boston,Massachusetts,USA,192000,240000,USD,listing,6,leadership:1
@@ -6001,6 +6004,7 @@ datadog:7131495,"Washington, USA, Remote",Washington,USA,Remote,124000,165000,US
 datadog:7131726,"Jakarta, Indonesia",Jakarta,Indonesia,,,,,,,forecasting:2;leadership:1
 datadog:7132132,"District of Columbia, USA, Remote; North Carolina, USA, Remote",District of Columbia,USA,Remote,124000,165000,USD,listing,,stakeholders:4;leadership:1;mna:1
 datadog:7134079,"Texas, USA, Remote",Texas,USA,Remote,124000,165000,USD,listing,5,forecasting:1;leadership:1;pricing:1
+datadog:7137624,"Denver, Colorado, USA",Denver,Colorado,USA,50000,50000,USD,listing,,stakeholders:2;leadership:1
 datadog:7142205,"Seoul, South Korea",Seoul,South Korea,,,,,,,forecasting:2;leadership:1
 datadog:7155024,"California, USA, Remote",California,USA,Remote,124000,165000,USD,listing,5,forecasting:1;leadership:1;pricing:1
 datadog:7172466,"Boston, Massachusetts, USA",Boston,Massachusetts,USA,54000,72000,USD,listing,1,leadership:1;pricing:1;stakeholders:1
@@ -6419,7 +6423,7 @@ datadog:8443242,"Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remot
 datadog:8443249,"Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",Illinois,USA,Remote,150000,200000,USD,listing,3,leadership:3;stakeholders:3;forecasting:2;valuation:2
 datadog:8443291,"District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",District of Columbia,USA,Remote,113000,150000,USD,listing,10,pricing:4;stakeholders:1
 datadog:8443296,"New York, New York, USA",New York,New York,USA,232000,290000,USD,listing,5,leadership:2
-datadog:8443478,"The Netherlands, Remote",The Netherlands,Remote,,,,,,,presenting:2;valuation:2;leadership:1;python:1
+datadog:8443478,"Amsterdam, The Netherlands",Amsterdam,The Netherlands,,,,,,,presenting:2;valuation:2;leadership:1;python:1
 datadog:8444707,"New York, New York, USA",New York,New York,USA,125000,167000,USD,listing,7,leadership:1;mba:1;pricing:1;quant:1;stakeholders:1
 datadog:8445859,"Dublin, Ireland; London, United Kingdom",Dublin,Ireland; London,United Kingdom,,,,,8,stakeholders:4;leadership:2
 datadog:8448180,"Ontario, Canada, Remote",Ontario,Canada,Remote,,,,,7,leadership:3;stakeholders:3;valuation:3;presenting:1
@@ -6650,6 +6654,8 @@ drweng:8488767,London,London,,,,,,,,python:2;quant:2;crypto:1;markets:1;realesta
 drweng:8497710,London,London,,,,,,,5,automation:3;quant:2;risk:2;audit:1;crypto:1;excel:1;markets:1;python:1;realestate:1;reconciliation:1;sql:1;stakeholders:1;statistics:1;tableau:1
 drweng:8506824,Montreal,Montreal,,,,,,,2,crypto:1;markets:1;realestate:1
 drweng:8509498,Chicago,Chicago,,,75000,95000,USD,text,,crypto:1;excel:1;markets:1;mna:1;realestate:1;stakeholders:1
+drweng:8523294,London,London,,,,,,,,stakeholders:2;automation:1;crypto:1;markets:1;realestate:1
+drweng:8523366,Singapore,Singapore,,,,,,,5,crypto:5;markets:2;quant:2;treasury:2;automation:1;pricing:1;python:1;realestate:1
 drweng:981628,London,London,,,,,,,7,crypto:7;mna:1;realestate:1;treasury:1
 dvtrading:4018000005,"Chicago; Dubai, Dubai, United Arab Emirates; London; New York",Chicago; Dubai,Dubai,United Arab Emirates; London; New York,,,,,5,crypto:1;risk:1;treasury:1
 dvtrading:4219811005,New York,New York,,,,,,,,risk:3;excel:2;statistics:2;treasury:2;crypto:1;python:1;quant:1;sql:1
@@ -7800,6 +7806,18 @@ equinox:744000169417169,"Great Neck, NY, US",Great Neck,NY,US,,,,,,
 equinox:744000169417479,"Roslyn, NY, US",Roslyn,NY,US,,,,,,
 equinox:744000169427460,"New York, NY, US",New York,NY,US,,,,,,
 equinox:744000169437024,"New York, NY, US",New York,NY,US,,,,,,
+equinox:744000169438970,"New York, NY, US",New York,NY,US,,,,,,
+equinox:744000169439444,"Chicago, IL, US",Chicago,IL,US,,,,,,
+equinox:744000169439499,"Chicago, IL, US",Chicago,IL,US,,,,,,
+equinox:744000169440944,"Chicago, IL, US",Chicago,IL,US,,,,,,
+equinox:744000169532799,"Armonk, NY, US",Armonk,NY,US,,,,,,
+equinox:744000169532959,"Summit, NJ, US",Summit,NJ,US,,,,,,
+equinox:744000169533054,"Roslyn, NY, US",Roslyn,NY,US,,,,,,
+equinox:744000169533329,"Great Neck, NY, US",Great Neck,NY,US,,,,,,
+equinox:744000169534569,"Roslyn, NY, US",Roslyn,NY,US,,,,,,
+equinox:744000169542069,"Los Angeles, CA, US",Los Angeles,CA,US,,,,,,
+equinox:744000169543409,"Vancouver, BC, CA",Vancouver,BC,CA,,,,,,
+equinox:744000169544159,"Washington, DC, US",Washington,DC,US,,,,,,
 experian:744000014964005,"São Paulo, SÃO PAULO, BR",São Paulo,SÃO PAULO,BR,,,,,,
 experian:744000039634496,"São Paulo, SP, BR",São Paulo,SP,BR,,,,,,
 experian:744000047653877,"Recife, BR",Recife,,BR,,,,,,
@@ -8540,6 +8558,9 @@ experian:744000169196989,"İstanbul, TR",İstanbul,,TR,,,,,,
 experian:744000169231639,"Santiago, CL",Santiago,,CL,,,,,,
 experian:744000169393019,"Nottingham, GB",Nottingham,,GB,,,,,,
 experian:744000169419591,"United States, UNITED STATES, US",United States,UNITED STATES,US,,,,,,
+experian:744000169533897,"Costa Mesa, California, US",Costa Mesa,California,US,,,,,,
+experian:744000169535819,"Schaumburg, Illinois, US",Schaumburg,Illinois,US,,,,,,
+experian:744000169536269,"San Jose, California, US",San Jose,California,US,,,,,,
 gusto:6625049,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,,,,,10,stakeholders:3;leadership:2;automation:1
 gusto:7168696,"San Francisco, CA - Hybrid",San Francisco,CA - Hybrid,,245000,310000,USD,text,5,ml:5;statistics:5;stakeholders:4;quant:2;credit:1;python:1;risk:1
 gusto:7254336,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",Denver,CO - Hybrid; New York,Ontario - Remote,,,,,3,automation:4;leadership:4;stakeholders:4;markets:1
@@ -8659,7 +8680,7 @@ gusto:8435379,"Atlanta, GA - Remote; Denver, CO - Hybrid",Atlanta,GA - Remote; D
 gusto:8435397,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",Denver,CO - Hybrid; New York,Ontario - Remote,211000,249000,USD,text,,stakeholders:2;budgeting:1;presenting:1
 gusto:8457594,"Denver, CO - Hybrid",Denver,CO - Hybrid,,,,,,1,stakeholders:4
 gusto:8464195,"Denver, CO - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; San Francisco,CA - Hybrid,120000,150000,USD,text,5,stakeholders:8;presenting:1
-gusto:8473715,"Denver, CO - Hybrid; New York, NY - Hybrid",Denver,CO - Hybrid; New York,NY - Hybrid,211000,249000,USD,text,,stakeholders:4;pricing:2
+gusto:8473715,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; New York,CA - Hybrid,211000,249000,USD,text,,stakeholders:4;pricing:2
 gusto:8473728,"Denver, CO - Hybrid; San Francisco, CA - Hybrid",Denver,CO - Hybrid; San Francisco,CA - Hybrid,,,,,5,stakeholders:3;automation:1;leadership:1;sql:1;valuation:1;warehouse:1
 gusto:8473732,"Denver, CO - Hybrid; New York, NY - Hybrid",Denver,CO - Hybrid; New York,NY - Hybrid,177012,213250,USD,text,7,leadership:4;automation:3;stakeholders:3;audit:1;quant:1;reconciliation:1
 gusto:8473736,"Denver, CO - Hybrid",Denver,CO - Hybrid,,,,,,4,stakeholders:3;risk:1;sql:1
@@ -9901,6 +9922,7 @@ jpmorgan:210812242,"Central and Western, Hong Kong Island, Hong Kong",Central an
 jpmorgan:210812243,"Central and Western, Hong Kong Island, Hong Kong",Central and Western,Hong Kong Island,Hong Kong,,,,,,
 jpmorgan:210812256,"Bengaluru, Karnataka, India",Bengaluru,Karnataka,India,,,,,,
 jpmorgan:210812258,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,
+jpmorgan:210812261,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,automation:1
 jpmorgan:210812263,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,automation:1;stakeholders:1
 jpmorgan:210812286,"Sao Paulo, SP, Brazil",Sao Paulo,SP,Brazil,,,,,,
 jpmorgan:210812292,"Luxembourg, Luxembourg, Luxembourg",Luxembourg,Luxembourg,Luxembourg,,,,,,
@@ -9964,6 +9986,7 @@ jpmorgan:210813263,"New York, NY, United States",New York,NY,United States,,,,,,
 jpmorgan:210813321,"New York, NY, United States",New York,NY,United States,,,,,,quant:1
 jpmorgan:210813324,"Wilmington, DE, United States",Wilmington,DE,United States,,,,,,
 jpmorgan:210813325,"Plano, TX, United States",Plano,TX,United States,,,,,,credit:1;realestate:1
+jpmorgan:210813381,"Brooklyn, NY, United States",Brooklyn,NY,United States,,,,,,
 jpmorgan:210813391,"Ciudad Autónoma de Buenos Aires, Argentina",Ciudad Autónoma de Buenos Aires,Argentina,,,,,,,audit:1;stakeholders:1
 jpmorgan:210813408,"Columbus, OH, United States",Columbus,OH,United States,,,,,,
 jpmorgan:210813423,"Jersey City, NJ, United States",Jersey City,NJ,United States,,,,,,
@@ -10035,6 +10058,7 @@ jpmorgan:210814634,"San Diego, CA, United States",San Diego,CA,United States,,,,
 jpmorgan:210814653,"Plano, TX, United States",Plano,TX,United States,,,,,,credit:1
 jpmorgan:210814687,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,
 jpmorgan:210814688,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,
+jpmorgan:210814694,"Wilmington, DE, United States",Wilmington,DE,United States,,,,,,
 jpmorgan:210814703,"Bengaluru, Karnataka, India",Bengaluru,Karnataka,India,,,,,,
 jpmorgan:210814706,"Seoul, Korea, Republic of",Seoul,Korea,Republic of,,,,,,markets:1
 jpmorgan:210814714,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,tax:1
@@ -10083,6 +10107,7 @@ jpmorgan:210815834,"Bengaluru, Karnataka, India",Bengaluru,Karnataka,India,,,,,,
 jpmorgan:210815943,"Ciudad De Mexico, Mexico",Ciudad De Mexico,Mexico,,,,,,,audit:4;stakeholders:1
 jpmorgan:210816159,"Singapore, Singapore",Singapore,Singapore,,,,,,,automation:1;markets:1
 jpmorgan:210816165,Singapore,Singapore,,,,,,,,
+jpmorgan:210816199,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,
 jpmorgan:210816241,Argentina,Argentina,,,,,,,,treasury:1
 jpmorgan:210816254,"Minneapolis, MN, United States",Minneapolis,MN,United States,,,,,,credit:1
 jpmorgan:210816276,"Columbus, OH, United States",Columbus,OH,United States,,,,,,
@@ -10229,12 +10254,15 @@ jpmorgan:210820037,"Albany, NY, United States",Albany,NY,United States,,,,,,
 jpmorgan:210820071,Philippines,Philippines,,,,,,,,
 jpmorgan:210820259,"Singapore, Singapore",Singapore,Singapore,,,,,,,
 jpmorgan:210820264,"Metro Manila, National Capital Region, Philippines",Metro Manila,National Capital Region,Philippines,,,,,,
+jpmorgan:210820267,"Hyderabad, Telangana, India",Hyderabad,Telangana,India,,,,,,mna:1
 jpmorgan:210820277,"LONDON, LONDON, United Kingdom",LONDON,LONDON,United Kingdom,,,,,,
 jpmorgan:210820279,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,
 jpmorgan:210820298,"LONDON, LONDON, United Kingdom",LONDON,LONDON,United Kingdom,,,,,,
 jpmorgan:210820439,"Singapore, Singapore",Singapore,Singapore,,,,,,,
 jpmorgan:210820440,"Singapore, Singapore",Singapore,Singapore,,,,,,,
 jpmorgan:210820539,"Sao Paulo, SP, Brazil",Sao Paulo,SP,Brazil,,,,,,
+jpmorgan:210820542,"New York, NY, United States",New York,NY,United States,,,,,,
+jpmorgan:210820630,"Mumbai, Maharashtra, India",Mumbai,Maharashtra,India,,,,,,
 lendingtree:6619473,Remote,Remote,,,,,,,,credit:2
 lendingtree:6701519,"Charlotte, NC, United States",Charlotte,NC,United States,,,,,2,credit:5
 lendingtree:7694978,"Seattle, Washington, United States",Seattle,Washington,United States,,,,,,stakeholders:1
@@ -10491,6 +10519,7 @@ lyft:9003102002,"San Francisco, CA",San Francisco,CA,,118000,149000,USD,text,,sq
 lyft:9003104002,"San Francisco, CA",San Francisco,CA,,138000,162000,USD,text,,ml:1;python:1
 lyft:9003107002,"New York, NY",New York,NY,,138000,203000,USD,text,,forecasting:2;stakeholders:2;statistics:2;leadership:1;ml:1;python:1
 lyft:9003112002,"New York, NY",New York,NY,,138000,160000,USD,text,,python:1
+lyft:9003729002,"Toronto, Canada",Toronto,Canada,,,,,,5,stakeholders:4;leadership:2;ml:2;python:1;sql:1
 mongodb:5607962,Mexico City,Mexico City,,,,,,,3,mna:1;stakeholders:1
 mongodb:6530934,Brazil,Brazil,,,,,,,5,stakeholders:1
 mongodb:6582052,Stockholm,Stockholm,,,,,,,4,mna:2
@@ -11115,17 +11144,18 @@ mongodb:8500477,"Dublin, Ireland; London",Dublin,Ireland; London,,,,,,10,oracle:
 mongodb:8500534,Singapore,Singapore,,,,,,,3,presenting:1
 mongodb:8500971,Singapore,Singapore,,,,,,,3,automation:3;ml:1;presenting:1;python:1;sql:1
 mongodb:8501248,London,London,,,,,,,,stakeholders:5
+mongodb:8506530,"Dublin, Ireland",Dublin,Ireland,,,,,,,valuation:2
 mongodb:8507403,Gurugram,Gurugram,,,,,,,7,stakeholders:5;mna:2;presenting:1
 mongodb:8507425,Dublin,Dublin,,,,,,,2,stakeholders:2;excel:1;mba:1
 mongodb:8511228,Gurugram,Gurugram,,,,,,,5,automation:1;python:1
 mongodb:8511249,Bengaluru,Bengaluru,,,,,,,5,automation:1;python:1
 mongodb:8511886,San Francisco,San Francisco,,,176700,270000,USD,listing,,stakeholders:3;forecasting:1;ml:1;mna:1;valuation:1
-monzo:5018066,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:2;budgeting:1
-monzo:6036797,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,leadership:2;budgeting:1;stakeholders:1
-monzo:6180814,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;looker:1;presenting:1;python:1;quant:1;sql:1;stakeholders:1
-monzo:6369658,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;leadership:1;looker:1
-monzo:6394676,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:3;budgeting:1
-monzo:6635595,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1
+monzo:5018066,UK,UK,,,,,,,,stakeholders:2;budgeting:1
+monzo:6036797,UK,UK,,,,,,,,leadership:2;budgeting:1;stakeholders:1
+monzo:6180814,UK,UK,,,,,,,,budgeting:1;looker:1;presenting:1;python:1;quant:1;sql:1;stakeholders:1
+monzo:6369658,UK,UK,,,,,,,,budgeting:1;leadership:1;looker:1
+monzo:6394676,UK,UK,,,,,,,,stakeholders:3;budgeting:1
+monzo:6635595,UK,UK,,,,,,,,budgeting:1
 monzo:6635837,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;ml:1
 monzo:6636147,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;ml:1
 monzo:6656228,Barcelona,Barcelona,,,,,,,,budgeting:1
@@ -11136,14 +11166,14 @@ monzo:6758449,Barcelona,Barcelona,,,,,,,,budgeting:1
 monzo:7343996,Barcelona,Barcelona,,,,,,,,budgeting:1
 monzo:7732437,London,London,,,,,,,,leadership:2;budgeting:1
 monzo:7775842,London,London,,,,,,,,stakeholders:2;budgeting:1
-monzo:7825424,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;stakeholders:1
-monzo:7861991,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;credit:1;leadership:1;presenting:1;stakeholders:1
-monzo:7904498,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:5;audit:1;automation:1;budgeting:1
+monzo:7825424,UK,UK,,,,,,,,budgeting:1;stakeholders:1
+monzo:7861991,UK,UK,,,,,,,,budgeting:1;credit:1;leadership:1;presenting:1;stakeholders:1
+monzo:7904498,UK,UK,,,,,,,,stakeholders:5;audit:1;automation:1;budgeting:1
 monzo:7904675,UK,UK,,,,,,,,forecasting:8;python:3;sql:3;budgeting:2;credit:2;modeling:2;warehouse:2;anaplan:1;audit:1;gaap:1;looker:1;underwriting:1
-monzo:7966820,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;leadership:1;presenting:1;stakeholders:1
-monzo:7996955,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:14;underwriting:7;credit:2;python:2;warehouse:2;budgeting:1;pricing:1;sql:1;stakeholders:1;statistics:1
-monzo:8023162,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:4;statistics:4;python:3;credit:2;sql:2;underwriting:2;warehouse:2;budgeting:1;looker:1;stakeholders:1;tableau:1
-monzo:8025854,"Barcelona; Cardiff, London or Remote (UK)",Barcelona; Cardiff,London or Remote (UK),,,,,,,budgeting:1;stakeholders:1
+monzo:7966820,UK,UK,,,,,,,,budgeting:1;leadership:1;presenting:1;stakeholders:1
+monzo:7996955,UK,UK,,,,,,,,ml:14;underwriting:7;credit:2;python:2;warehouse:2;budgeting:1;pricing:1;sql:1;stakeholders:1;statistics:1
+monzo:8023162,UK,UK,,,,,,,,ml:4;statistics:4;python:3;credit:2;sql:2;underwriting:2;warehouse:2;budgeting:1;looker:1;stakeholders:1;tableau:1
+monzo:8025854,Barcelona; UK,Barcelona; UK,,,,,,,,budgeting:1;stakeholders:1
 monzo:8041029,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:11;budgeting:1;python:1;sql:1;stakeholders:1
 monzo:8050756,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:18;stakeholders:2;automation:1;budgeting:1;leadership:1;python:1;risk:1;sql:1
 monzo:8083280,London,London,,,,,,,5,automation:1;budgeting:1;stakeholders:1
@@ -11151,41 +11181,41 @@ monzo:8098919,London; Remote (UK),London; Remote (UK),,,,,,,,credit:2;ml:2;budge
 monzo:8098960,London; Remote (UK),London; Remote (UK),,,,,,,,stakeholders:4;credit:2;pricing:2;underwriting:2;budgeting:1;forecasting:1;looker:1;python:1;sql:1
 monzo:8103509,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:14;stakeholders:3;automation:1;budgeting:1;forecasting:1;leadership:1;python:1;sql:1
 monzo:8121191,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:20;forecasting:2;stakeholders:2;valuation:2;accounting:1;audit:1;budgeting:1;leadership:1;python:1;sql:1;tax:1
-monzo:8121253,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,presenting:2;stakeholders:2;budgeting:1;leadership:1
+monzo:8121253,UK,UK,,,,,,,,presenting:2;stakeholders:2;budgeting:1;leadership:1
 monzo:8143930,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,anaplan:9;fpa:5;budgeting:1;modeling:1;stakeholders:1
 monzo:8146871,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:4;ml:3;pricing:3;budgeting:1;forecasting:1
-monzo:8185694,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,leadership:2;budgeting:1;quant:1
+monzo:8185694,UK,UK,,,,,,,,leadership:2;budgeting:1;quant:1
 monzo:8188282,London,London,,,,,,,,forecasting:3;automation:2;budgeting:1;mna:1;stakeholders:1
 monzo:8195253,London; Remote (UK),London; Remote (UK),,,,,,,,risk:4;stakeholders:4;budgeting:1;mna:1
 monzo:8213285,London,London,,,,,,,,budgeting:1;leadership:1
 monzo:8222576,London,London,,,,,,,,automation:2;budgeting:1;stakeholders:1
-monzo:8223264,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;leadership:1;stakeholders:1
-monzo:8232732,"Barcelona; Cardiff, London or Remote (UK); London",Barcelona; Cardiff,London or Remote (UK); London,,,,,,,budgeting:1;forecasting:1;leadership:1;looker:1;ml:1;python:1;sql:1
+monzo:8223264,UK,UK,,,,,,,,budgeting:1;leadership:1;stakeholders:1
+monzo:8232732,Barcelona; London; UK,Barcelona; London; UK,,,,,,,,budgeting:1;forecasting:1;leadership:1;looker:1;ml:1;python:1;sql:1
 monzo:8236487,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,credit:12;risk:4;stakeholders:2;budgeting:1;forecasting:1;looker:1;powerbi:1;sql:1;tableau:1
-monzo:8258208,"Barcelona; Cardiff, London or Remote (UK)",Barcelona; Cardiff,London or Remote (UK),,,,,,,budgeting:1;forecasting:1;ml:1;pricing:1;stakeholders:1
+monzo:8258208,Barcelona; UK,Barcelona; UK,,,,,,,,budgeting:1;forecasting:1;ml:1;pricing:1;stakeholders:1
 monzo:8260843,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,automation:2;budgeting:1;python:1;risk:1
 monzo:8264501,Dublin,Dublin,,,,,,,,looker:2;underwriting:2;budgeting:1;credit:1;ml:1;python:1;sql:1;stakeholders:1
 monzo:8281671,London,London,,,,,,,,budgeting:1;forecasting:1;mna:1
-monzo:8288562,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:2;risk:2;budgeting:1;python:1;valuation:1
+monzo:8288562,UK,UK,,,,,,,,ml:2;risk:2;budgeting:1;python:1;valuation:1
 monzo:8324217,Remote (UK),Remote (UK),,,,,,,,budgeting:1;leadership:1;mna:1
 monzo:8330467,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,tax:24;pricing:4;audit:3;automation:3;treasury:2;accounting:1;budgeting:1;leadership:1;reconciliation:1;stakeholders:1
 monzo:8331241,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:2;budgeting:1;excel:1;leadership:1;risk:1
-monzo:8331328,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,forecasting:3;gaap:3;risk:3;credit:2;python:2;sql:2;statistics:2;warehouse:2;accounting:1;automation:1;budgeting:1;looker:1;ml:1;stakeholders:1;tableau:1
-monzo:8336327,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,accounting:6;automation:2;sap:2;sql:2;audit:1;budgeting:1;forecasting:1;pricing:1;reconciliation:1;tax:1;valuation:1
+monzo:8331328,UK,UK,,,,,,,,forecasting:3;gaap:3;risk:3;credit:2;python:2;sql:2;statistics:2;warehouse:2;accounting:1;automation:1;budgeting:1;looker:1;ml:1;stakeholders:1;tableau:1
+monzo:8336327,UK,UK,,,,,,,,accounting:6;automation:2;sap:2;sql:2;audit:1;budgeting:1;forecasting:1;pricing:1;reconciliation:1;tax:1;valuation:1
 monzo:8336434,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,audit:1;budgeting:1;leadership:1;stakeholders:1
-monzo:8336726,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:2;budgeting:1;ml:1
+monzo:8336726,UK,UK,,,,,,,,stakeholders:2;budgeting:1;ml:1
 monzo:8355095,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;stakeholders:1
 monzo:8355433,Dublin,Dublin,,,,,,,,stakeholders:4;budgeting:1;risk:1
 monzo:8355488,Remote (UK),Remote (UK),,,,,,,,risk:4;audit:3;stakeholders:2
 monzo:8365302,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,audit:2;budgeting:1;leadership:1;stakeholders:1
-monzo:8365388,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,forecasting:4;risk:2;budgeting:1;stakeholders:1
-monzo:8367351,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,forecasting:4;risk:2;budgeting:1;stakeholders:1
+monzo:8365388,UK,UK,,,,,,,,forecasting:4;risk:2;budgeting:1;stakeholders:1
+monzo:8367351,UK,UK,,,,,,,,forecasting:4;risk:2;budgeting:1;stakeholders:1
 monzo:8378844,London,London,,,,,,,2,accounting:7;sql:2;audit:1;automation:1;budgeting:1;forecasting:1;pricing:1;sap:1;tax:1;valuation:1
 monzo:8379323,Dublin,Dublin,,,,,,,5,treasury:6;forecasting:2;accounting:1;budgeting:1;cfa:1
 monzo:8385191,London,London,,,,,,,,automation:3;leadership:2;budgeting:1;forecasting:1
 monzo:8385203,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:4;automation:3;accounting:2;treasury:2;audit:1;budgeting:1;gaap:1;sox:1;variance:1
 monzo:8385865,London,London,,,,,,,,treasury:3;automation:2;budgeting:1;sql:1
-monzo:8392368,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;ml:1
+monzo:8392368,UK,UK,,,,,,,,budgeting:1;ml:1
 monzo:8392439,London,London,,,,,,,,stakeholders:2;budgeting:1;quant:1;reconciliation:1
 monzo:8392560,London,London,,,,,,,,budgeting:1;ml:1
 monzo:8392754,Barcelona,Barcelona,,,,,,,,budgeting:1
@@ -11197,7 +11227,7 @@ monzo:8411444,Dublin,Dublin,,,,,,,,stakeholders:2;budgeting:1;risk:1
 monzo:8414096,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,3,budgeting:3;stakeholders:1
 monzo:8414122,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,budgeting:1;stakeholders:1
 monzo:8416864,London,London,,,,,,,15,stakeholders:6;pricing:5;treasury:3;tax:2
-monzo:8419136,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,crypto:4;audit:1;automation:1;budgeting:1;leadership:1;stakeholders:1
+monzo:8419136,UK,UK,,,,,,,,crypto:4;audit:1;automation:1;budgeting:1;leadership:1;stakeholders:1
 monzo:8419431,London,London,,,,,,,,stakeholders:2;budgeting:1
 monzo:8433229,Dublin,Dublin,,,,,,,,automation:1;budgeting:1;stakeholders:1
 monzo:8437963,Dublin,Dublin,,,,,,,,stakeholders:3;excel:2;automation:1;budgeting:1
@@ -11208,10 +11238,10 @@ monzo:8446471,Remote (UK),Remote (UK),,,,,,,,stakeholders:3;budgeting:1;risk:1
 monzo:8463866,Remote (UK),Remote (UK),,,,,,,,mna:7;budgeting:1
 monzo:8468465,Remote (UK),Remote (UK),,,,,,,,automation:2;valuation:2;budgeting:1;looker:1
 monzo:8468515,Remote (UK),Remote (UK),,,,,,,,budgeting:1;risk:1
-monzo:8468562,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:2;budgeting:1;forecasting:1;risk:1
+monzo:8468562,UK,UK,,,,,,,,stakeholders:2;budgeting:1;forecasting:1;risk:1
 monzo:8468621,London,London,,,,,,,,automation:3;budgeting:1;leadership:1;risk:1;valuation:1
 monzo:8472795,London; Remote (UK),London; Remote (UK),,,,,,,,ml:2;stakeholders:2;valuation:2;budgeting:1;credit:1;looker:1;python:1;sql:1
-monzo:8472994,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,audit:1;automation:1;budgeting:1;risk:1;stakeholders:1
+monzo:8472994,UK,UK,,,,,,,,audit:1;automation:1;budgeting:1;risk:1;stakeholders:1
 monzo:8476088,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,stakeholders:2;budgeting:1;risk:1
 monzo:8485168,Dublin,Dublin,,,,,,,,modeling:6;forecasting:4;accounting:3;budgeting:3;fpa:2;gaap:2;stakeholders:2;excel:1;presenting:1;valuation:1;variance:1
 monzo:8485370,Remote (UK),Remote (UK),,,,,,,,budgeting:1;mna:1
@@ -11220,10 +11250,10 @@ monzo:8488070,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,
 monzo:8493840,Remote (UK),Remote (UK),,,,,,,,stakeholders:2;budgeting:1;leadership:1
 monzo:8493925,Dublin,Dublin,,,,,,,,leadership:2;stakeholders:2;budgeting:1;risk:1
 monzo:8494043,Remote (UK),Remote (UK),,,,,,,,automation:2;leadership:2;stakeholders:2;audit:1;budgeting:1;excel:1
-monzo:8494473,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,crypto:7;audit:2;stakeholders:2;automation:1;budgeting:1;leadership:1
+monzo:8494473,UK,UK,,,,,,,,crypto:7;audit:2;stakeholders:2;automation:1;budgeting:1;leadership:1
 monzo:8498522,Dublin,Dublin,,,,,,,,budgeting:1;mna:1
 monzo:8498913,London; Remote (UK),London; Remote (UK),,,,,,,,underwriting:4;ml:3;budgeting:1
-monzo:8500417,"Cardiff, London or Remote (UK)",Cardiff,London or Remote (UK),,,,,,,ml:2;budgeting:1;risk:1
+monzo:8500417,UK,UK,,,,,,,,ml:2;budgeting:1;risk:1
 monzo:8522138,Dublin,Dublin,,,,,,,,automation:1;budgeting:1;stakeholders:1
 nium:0579465c-e232-4cd9-b647-480a11a0e8f4,Malta,Malta,,MT,,,,,4,automation:2;crypto:2;sql:2;valuation:2;budgeting:1;stakeholders:1
 nium:0f064170-7681-4e6c-99e6-b2b131be2a37,Singapore,Singapore,,SG,,,,,,stakeholders:3;budgeting:1;excel:1;powerpoint:1;presenting:1
@@ -12016,6 +12046,7 @@ okta:8505865,Bengaluru,Bengaluru,,,,,,,2,stakeholders:3;automation:2;ml:1
 okta:8505874,Bengaluru,Bengaluru,,,,,,,5,automation:3;crypto:3;audit:1;leadership:1;ml:1;python:1;sql:1
 okta:8506507,Netherlands Remote,Netherlands Remote,,,,,,,,automation:4;stakeholders:2;ml:1;presenting:1
 okta:8508640,"San Francisco, CA, United States",San Francisco,CA,United States,184000,253000,USD,listing,8,stakeholders:3;audit:2;automation:2;budgeting:1;ml:1;warehouse:1
+okta:8510216,"Toronto, ON, Canada",Toronto,ON,Canada,,,,,5,forecasting:3;automation:2;leadership:1;ml:1;stakeholders:1
 okta:8511390,"San Francisco, CA, United States; US Remote West Coast",San Francisco,CA,United States; US Remote West Coast,204000,306000,USD,listing,8,automation:3;crypto:1;ml:1;presenting:1;python:1;stakeholders:1;valuation:1
 okta:8512465,Tokyo,Tokyo,,,,,,,,automation:2;presenting:2;forecasting:1;ml:1;mna:1;stakeholders:1
 oportun:4133342005,"León, Guanajuato, Mexico",León,Guanajuato,Mexico,,,,,,budgeting:1
@@ -12082,6 +12113,7 @@ oportun:4765135005,Remote - India,Remote - India,,,,,,,15,ml:8;leadership:4;stat
 oportun:4766312005,"Houston, TX",Houston,TX,,,,,,,budgeting:1
 oportun:4766321005,"Miami, FL",Miami,FL,,,,,,,budgeting:1
 oportun:4766359005,Remote - MX,Remote - MX,,,,,,,,automation:1;budgeting:1;excel:1;powerbi:1;stakeholders:1
+oportun:4766362005,"León, Guanajuato",León,Guanajuato,,,,,,,credit:2;budgeting:1;excel:1;leadership:1;powerpoint:1
 oportun:4766365005,"León, Guanajuato, Mexico",León,Guanajuato,Mexico,,,,,,automation:1;budgeting:1;excel:1;powerbi:1;stakeholders:1
 oportun:4766368005,Remote - MX,Remote - MX,,,,,,,,automation:1;budgeting:1;excel:1;powerbi:1;stakeholders:1
 oportun:4766683005,Remote - India,Remote - India,,,,,,,13,automation:3;audit:2;leadership:2;budgeting:1;python:1;stakeholders:1;statistics:1
@@ -13734,6 +13766,8 @@ robinhood:8512420,Singapore,Singapore,,,,,,,3,crypto:6;markets:5;risk:3;stakehol
 robinhood:8521254,"Menlo Park, CA",Menlo Park,CA,,51,60,USD,listing,3,automation:2
 robinhood:8521259,"US, Remote",US,Remote,,140000,165000,USD,listing,3,automation:2;crypto:2;stakeholders:2;leadership:1
 robinhood:8521264,"US, Remote",US,Remote,,187000,220000,USD,listing,5,automation:4;crypto:2;stakeholders:2;valuation:2;leadership:1;python:1
+robinhood:8521435,"New York, NY",New York,NY,,132000,155000,USD,listing,7,realestate:4;budgeting:2;leadership:1
+robinhood:8522739,"Denver, CO",Denver,CO,,28,33,USD,listing,,
 servicenow:744000094537795,"Tokyo, JP",Tokyo,,JP,,,,,,
 servicenow:744000107369741,"Mountain View, CALIFORNIA, US",Mountain View,CALIFORNIA,US,,,,,,
 servicenow:744000114175738,"Seoul, KR",Seoul,,KR,,,,,,
@@ -14772,7 +14806,7 @@ sofi:8002649003,United States,United States,,,,,,,2,stakeholders:4;warehouse:3;a
 sofi:8004041003,United States,United States,,,,,,,6,stakeholders:6;leadership:2;mba:1;presenting:1
 sofi:8004751003,"New York, New York",New York,New York,,,,,,,quant:2;stakeholders:2;sql:1;tableau:1
 sofi:8004952003,CA - San Francisco HQ; CA-Remote,CA - San Francisco HQ; CA-Remote,,,,,,,4,stakeholders:9;credit:2;budgeting:1;tableau:1;treasury:1;warehouse:1
-sofi:8008387003,CA - San Francisco; NY - New York City; WA- Seattle,CA - San Francisco; NY - New York City; WA- Seattle,,,,,,,5,stakeholders:3;quant:1
+sofi:8008387003,CA - San Francisco; NY - New York City; WA - Seattle,CA - San Francisco; NY - New York City; WA - Seattle,,,,,,,5,stakeholders:3;quant:1
 sofi:8008432003,CA - San Francisco; NY - New York City; WA - Seattle,CA - San Francisco; NY - New York City; WA - Seattle,,,,,,,8,stakeholders:4;leadership:2;quant:2;mba:1;presenting:1;valuation:1
 sofi:8011804003,NC - Charlotte; CA - San Francisco; NY - New York City,NC - Charlotte; CA - San Francisco; NY - New York City,,,,,,,12,credit:4;crypto:2;stakeholders:2;forecasting:1;pricing:1;tableau:1;warehouse:1
 sofi:8017312003,UT - Cottonwood Heights; FL-Jacksonville,UT - Cottonwood Heights; FL-Jacksonville,,,,,,,5,stakeholders:5;automation:4;tableau:2;audit:1;leadership:1;looker:1;powerbi:1;python:1;quant:1;sql:1;statistics:1;variance:1;warehouse:1
@@ -14855,7 +14889,7 @@ sofi:8236589003,WA - Seattle; CA - San Francisco; NY - New York City,WA - Seattl
 sofi:8237371003,United States,United States,,,,,,,10,valuation:10;underwriting:4;credit:3;automation:1;realestate:1
 sofi:8237375003,TX - Frisco,TX - Frisco,,,,,,,7,credit:4;audit:1
 sofi:8237964003,United States,United States,,,,,,,1,forecasting:1;mna:1;stakeholders:1;tableau:1;warehouse:1
-sofi:8238155003,CA - San Francisco HQ; WA - Seattle; NY - New York City,CA - San Francisco HQ; WA - Seattle; NY - New York City,,,,,,,1,
+sofi:8238155003,CA - San Francisco; WA - Seattle; NY - New York City,CA - San Francisco; WA - Seattle; NY - New York City,,,,,,,1,
 sofi:8240705003,WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; TX - Frisco,WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; TX - Frisco,,,,,,,,stakeholders:2;quant:1
 sofi:8240709003,WA - Seattle; CA - San Francisco,WA - Seattle; CA - San Francisco,,,,,,,9,stakeholders:3;automation:2;sql:2;credit:1;python:1;risk:1;warehouse:1
 sofi:8240800003,"New York, NY",New York,NY,,,,,,2,stakeholders:5;budgeting:2;credit:2;forecasting:2;mna:1;tableau:1;warehouse:1
@@ -16573,6 +16607,8 @@ toast:8508589,"Bangalore, Karnataka, India",Bangalore,Karnataka,India,,,,,,credi
 toast:8509524,"Stockton, CA",Stockton,CA,,128000,205000,USD,listing,,presenting:1
 toast:8509668,"Modesto, CA",Modesto,CA,,128000,205000,USD,listing,,presenting:1
 toast:8518090,"Melbourne, Australia",Melbourne,Australia,,,,,,,stakeholders:3;leadership:2;presenting:1
+toast:8522662,"Laredo, TX",Laredo,TX,,115000,185000,USD,listing,,
+toast:8522666,"Houston, TX",Houston,TX,,115000,185000,USD,listing,,
 upgrade:4710213005,Atlanta,Atlanta,,,,,,,5,mna:2;presenting:2;stakeholders:1;underwriting:1
 upgrade:4724366005,Canada (Remote),Canada (Remote),,,,,,,,automation:9;mna:1;sql:1;stakeholders:1
 upgrade:4724367005,Canada (Remote),Canada (Remote),,,150000,190000,USD,text,,automation:7;mna:1;python:1;sql:1;stakeholders:1
@@ -16685,6 +16721,7 @@ wealthfront:c90dc246-578c-42a0-a322-6400f47e97dc,"Palo Alto, CA",Palo Alto,CA,US
 wealthfront:cab92a5e-7cc5-48ea-9755-5f9f2fdcfad9,"Palo Alto, CA",Palo Alto,CA,US,,,,,10,tax:5;automation:4;markets:1
 wealthfront:eccc8bc6-81e4-4d43-af11-b246ba28c56e,"Palo Alto, CA",Palo Alto,CA,US,150000,189000,USD,text,6,automation:12;tax:5;leadership:2;stakeholders:2;markets:1
 wealthfront:f5a0963a-ca1a-4140-b9e6-dbf6072093fe,"Palo Alto, CA",Palo Alto,CA,US,150000,189000,USD,text,6,automation:13;tax:5;sql:4;leadership:2;markets:1;oracle:1
+wealthsimple:09009028-1f83-4e0a-9976-d1f7a5864db8,Remote (Canada),Remote (Canada),,Canada,160000,180000,CAD,listing,,automation:2;audit:1;crypto:1;risk:1;stakeholders:1;tax:1
 wealthsimple:0e6d37e8-f942-44bc-b968-34c5f983411f,Remote (Canada),Remote (Canada),,Canada,,,,,,crypto:1;tax:1
 wealthsimple:10e867d5-350d-4114-be79-898d4a755125,Remote (Canada),Remote (Canada),,Canada,154400,193000,CAD,listing,7,automation:4;python:3;leadership:2;crypto:1;stakeholders:1;tax:1
 wealthsimple:16932a79-ab82-4b86-9c81-84a5b7300568,Remote (Canada),Remote (Canada),,Canada,152000,190000,CAD,listing,,valuation:4;modeling:2;capiq:1;cfa:1;crypto:1;excel:1;factset:1;fpa:1;portfolio:1;powerpoint:1;presenting:1;tax:1

@@ -378,6 +378,8 @@
 "Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, United Kingdom": null,
 "Barcelona; Cardiff, London or Remote (UK)": null,
 "Barcelona; Cardiff, London or Remote (UK); London": null,
+"Barcelona; London; UK": null,
+"Barcelona; UK": null,
 "Bay Area, CA, United States of America": null,
 "Beijing": [
 39.907,
@@ -1102,6 +1104,10 @@
 -106.607
 ],
 "Costa Mesa, CA, US": [
+33.641,
+-117.919
+],
+"Costa Mesa, California, US": [
 33.641,
 -117.919
 ],
@@ -3395,6 +3401,10 @@
 37.775,
 -122.419
 ],
+"San Jose, California, US": [
+37.339,
+-121.895
+],
 "San Mateo, CA, US": [
 37.563,
 -122.326
@@ -3494,6 +3504,10 @@
 -73.785
 ],
 "Schaumburg, IL, US": [
+42.033,
+-88.083
+],
+"Schaumburg, Illinois, US": [
 42.033,
 -88.083
 ],
