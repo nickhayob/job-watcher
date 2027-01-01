@@ -1664,6 +1664,14 @@ akunacapital:8384832,Singapore,Singapore,,,,,,,,markets:4;quant:3;automation:2;t
 akunacapital:8384955,"Sydney, NSW",Sydney,NSW,,,,,,3,quant:5;ml:2;statistics:2;automation:1;markets:1;portfolio:1;pricing:1;python:1;treasury:1
 akunacapital:8403931,"Chicago, IL",Chicago,IL,,,,,,,python:3;automation:2;markets:1;quant:1;treasury:1
 akunacapital:8473866,"Chicago, IL",Chicago,IL,,,,,,3,quant:3;automation:2;markets:2;pricing:2;ml:1;python:1;sql:1;statistics:1;treasury:1
+akunacapital:8521561,"Chicago, IL",Chicago,IL,,,,,,3,automation:1;leadership:1;markets:1;python:1;stakeholders:1;treasury:1
+akunacapital:8521669,"Chicago, IL",Chicago,IL,,,,,,3,automation:1;markets:1;treasury:1
+akunacapital:8521673,"Chicago, IL",Chicago,IL,,,,,,5,automation:2;quant:2;leadership:1;markets:1;python:1;treasury:1
+akunacapital:8521698,"Chicago, IL",Chicago,IL,,,,,,,automation:2;quant:2;markets:1;python:1;stakeholders:1;statistics:1;treasury:1;valuation:1
+akunacapital:8521702,"Chicago, IL",Chicago,IL,,,,,,3,quant:6;statistics:2;automation:1;markets:1;ml:1;pricing:1;python:1;treasury:1
+akunacapital:8522339,"Chicago, IL",Chicago,IL,,,,,,2,markets:2;quant:2;treasury:2;automation:1;statistics:1
+akunacapital:8522347,"Chicago, IL",Chicago,IL,,,,,,2,treasury:2;automation:1;markets:1;pricing:1
+akunacapital:8522364,"Chicago, IL",Chicago,IL,,,,,,3,quant:6;ml:5;statistics:4;automation:1;markets:1;pricing:1;python:1;treasury:1
 anthropic:4017331008,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",Remote-Friendly (Travel-Required) | San Francisco,CA | Seattle,NY,350000,850000,USD,listing,,ml:2;presenting:1;python:1
 anthropic:4017544008,"San Francisco, CA | New York City, NY | Seattle, WA",San Francisco,CA | New York City,WA,500000,850000,USD,listing,,presenting:1;quant:1
 anthropic:4020350008,"San Francisco, CA | New York City, NY | Seattle, WA",San Francisco,CA | New York City,WA,280000,850000,USD,listing,,ml:7;presenting:1;quant:1
@@ -2563,6 +2571,7 @@ anthropic:5513387008,"Dublin, IE",Dublin,IE,,1,1,EUR,listing,3,valuation:4;prese
 anthropic:5513899008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,405000,485000,USD,listing,,automation:1;ml:1;presenting:1;valuation:1
 anthropic:5513924008,"San Francisco, CA | New York City, NY",San Francisco,CA | New York City,NY,320000,405000,USD,listing,5,automation:2;ml:1;presenting:1;python:1;risk:1;stakeholders:1
 anthropic:5514023008,"Lubbock, Texas",Lubbock,Texas,,270000,290000,USD,listing,,presenting:1
+anthropic:5514304008,"San Francisco, CA",San Francisco,CA,,1,2,USD,listing,,audit:10;sox:5;accounting:2;automation:1;cpa:1;gaap:1;mna:1;presenting:1;risk:1
 anthropic:5514347008,"San Francisco, CA; Seattle, WA",San Francisco,CA; Seattle,WA,310000,385000,USD,listing,15,audit:9;sox:7;accounting:5;reconciliation:3;stakeholders:3;automation:2;cpa:1;presenting:1;sql:1
 anthropic:5514362008,"San Francisco, CA; Seattle, WA",San Francisco,CA; Seattle,WA,190000,230000,USD,listing,8,automation:6;pricing:2;leadership:1;presenting:1;sql:1
 anthropic:5514376008,"New York City, NY; San Francisco, CA; Seattle, WA",New York City,NY; San Francisco,WA,140000,180000,USD,listing,3,presenting:1;stakeholders:1;valuation:1
@@ -7818,6 +7827,8 @@ equinox:744000169534569,"Roslyn, NY, US",Roslyn,NY,US,,,,,,
 equinox:744000169542069,"Los Angeles, CA, US",Los Angeles,CA,US,,,,,,
 equinox:744000169543409,"Vancouver, BC, CA",Vancouver,BC,CA,,,,,,
 equinox:744000169544159,"Washington, DC, US",Washington,DC,US,,,,,,
+equinox:744000169544669,"Bloomfield Hills, MI, US",Bloomfield Hills,MI,US,,,,,,
+equinox:744000169546239,"Glendale, CA, US",Glendale,CA,US,,,,,,
 experian:744000014964005,"São Paulo, SÃO PAULO, BR",São Paulo,SÃO PAULO,BR,,,,,,
 experian:744000039634496,"São Paulo, SP, BR",São Paulo,SP,BR,,,,,,
 experian:744000047653877,"Recife, BR",Recife,,BR,,,,,,
@@ -10314,7 +10325,7 @@ lyft:8688631002,"San Francisco, CA",San Francisco,CA,,176000,220000,USD,text,8,s
 lyft:8693500002,"Toronto, Canada",Toronto,Canada,,,,,,5,leadership:1;presenting:1;python:1
 lyft:8716218002,"Toronto, Canada",Toronto,Canada,,,,,,,leadership:1;ml:1;python:1;sql:1;stakeholders:1
 lyft:8733597002,"Toronto, Canada",Toronto,Canada,,,,,,3,ml:6;quant:1;stakeholders:1;statistics:1
-lyft:8733655002,"Nashville, TN",Nashville,TN,,88560,110700,USD,text,5,audit:2;leadership:2;stakeholders:1
+lyft:8733655002,"Nashville, TN",Nashville,TN,,88560,110700,USD,text,5,audit:1
 lyft:8734166002,"Toronto, Canada",Toronto,Canada,,,,,,2,forecasting:3;stakeholders:2;fpa:1;python:1;quant:1;sql:1
 lyft:8743132002,"San Francisco, CA",San Francisco,CA,,110857,138571,USD,text,4,stakeholders:2;forecasting:1
 lyft:8743231002,"Toronto, Canada",Toronto,Canada,,,,,,5,sql:4;ml:2;leadership:1;python:1;stakeholders:1;statistics:1;warehouse:1
@@ -14826,7 +14837,7 @@ sofi:8046555003,"Jacksonville, Florida, United States",Jacksonville,Florida,Unit
 sofi:8047470003,UT - Cottonwood Heights,UT - Cottonwood Heights,,,,,,,5,stakeholders:10;risk:1
 sofi:8047505003,UT - Cottonwood Heights; FL - Jacksonville,UT - Cottonwood Heights; FL - Jacksonville,,,,,,,3,stakeholders:7;audit:1;leadership:1;risk:1;tableau:1
 sofi:8050188003,"Cottonwood Heights, UT",Cottonwood Heights,UT,,,,,,5,tax:17;automation:6;accounting:3;audit:2;python:2;reconciliation:2;sox:2;cpa:1;excel:1;sql:1;tableau:1;warehouse:1
-sofi:8051251003,"Seattle, Washington",Seattle,Washington,,,,,,2,leadership:3;stakeholders:2;audit:1;sql:1
+sofi:8051251003,WA - Seattle,WA - Seattle,,,,,,,2,leadership:3;stakeholders:2;audit:1;sql:1
 sofi:8089590003,CA - San Francisco; WA - Seattle; UT - Cottonwood Heights,CA - San Francisco; WA - Seattle; UT - Cottonwood Heights,,,,,,,2,automation:9;leadership:3;python:1;stakeholders:1
 sofi:8089599003,CA - San Francisco; WA - Seattle,CA - San Francisco; WA - Seattle,,,,,,,3,automation:3;leadership:2;stakeholders:2;valuation:2;python:1
 sofi:8089606003,CA - San Francisco; WA - Seattle,CA - San Francisco; WA - Seattle,,,,,,,3,valuation:5;automation:2;leadership:1;stakeholders:1
@@ -16474,7 +16485,7 @@ toast:8464490,"Dublin, Ireland",Dublin,Ireland,,61000,98000,EUR,listing,5,pricin
 toast:8464506,"Boston, MA Remote -USA",Boston,MA Remote -USA,,58000,93000,USD,listing,,credit:6;underwriting:5;accounting:1;excel:1;reconciliation:1;stakeholders:1
 toast:8464614,"Des Moines, IA",Des Moines,IA,,128000,205000,USD,listing,1,presenting:1
 toast:8464802,"Pomona, CA",Pomona,CA,,128000,205000,USD,listing,,
-toast:8464931,"Pleasonton, CA",Pleasonton,CA,,148000,237000,USD,listing,1,presenting:1
+toast:8464931,"Pleasanton, CA",Pleasanton,CA,,148000,237000,USD,listing,1,presenting:1
 toast:8464941,"Whittier, CA",Whittier,CA,,128000,205000,USD,listing,,
 toast:8464992,"Dublin, Ireland",Dublin,Ireland,,81000,130000,EUR,listing,5,leadership:2;stakeholders:2;excel:1
 toast:8464994,"Dublin, Ireland",Dublin,Ireland,,42000,42000,EUR,listing,4,stakeholders:2;accounting:1

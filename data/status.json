@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T20:00:06Z",
+  "run_time": "2027-01-01T20:07:59Z",
   "first_run_date": "2026-11-23",
-  "days_with_success": 37,
-  "open": 10521,
-  "new_today": 37,
-  "removed_today": 79,
+  "days_with_success": 38,
+  "open": 10486,
+  "new_today": 11,
+  "removed_today": 48,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 215
+      "count": 201
     },
     {
       "name": "coinbase",
@@ -34,7 +34,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 173
+      "count": 172
     },
     {
       "name": "brex",
@@ -64,7 +64,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 288
+      "count": 283
     },
     {
       "name": "airbnb",
@@ -94,17 +94,17 @@
     {
       "name": "okta",
       "ok": true,
-      "count": 307
+      "count": 306
     },
     {
       "name": "mongodb",
       "ok": true,
-      "count": 431
+      "count": 426
     },
     {
       "name": "anthropic",
       "ok": true,
-      "count": 735
+      "count": 736
     },
     {
       "name": "point72",
@@ -114,7 +114,7 @@
     {
       "name": "ripple",
       "ok": true,
-      "count": 101
+      "count": 100
     },
     {
       "name": "payoneer",
@@ -229,7 +229,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 517
+      "count": 516
     },
     {
       "name": "rho",
@@ -249,12 +249,12 @@
     {
       "name": "equinox",
       "ok": true,
-      "count": 787
+      "count": 785
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 811
+      "count": 805
     }
   ]
 }
